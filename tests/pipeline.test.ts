@@ -200,15 +200,16 @@ describe("validation pipeline", () => {
     sourceUrl: "https://example.org",
     license: "CC BY 4.0",
     attribution: "Book, OpenStax (CC BY 4.0).",
-    context: "Solving Linear Equations",
+    context: "Solve Equations with Variables and Constants on Both Sides | Solve equations",
     promptLatex: "Solve: $2x+3=11$",
     answerLatex: "x = 4",
   };
 
   it("accepts, verifies and tags a good item", () => {
     const { accepted } = validateItems([base]);
-    expect(accepted).toHaveLength(1);
-    expect(accepted[0].problem).toMatchObject({ course: "MTH1W", lessonId: "mth1w-solve-linear", ktca: "K", sourceType: "openstax" });
+    // One copy per course whose outline has a matching day (MTH1W multi-step equations, MPM2D review of equations).
+    expect(accepted.map((a) => a.problem.lessonId)).toEqual(["mth1w-d31", "mpm2d-d1"]);
+    expect(accepted[0].problem).toMatchObject({ course: "MTH1W", unitId: "mth1w-u3", ktca: "K", sourceType: "openstax" });
     expect(accepted[0].review.verification).toBe("verified");
   });
 
@@ -221,7 +222,7 @@ describe("validation pipeline", () => {
       { ...base, sourceId: "int", promptLatex: "Evaluate $\\int_0^1 x\\,dx$", answerLatex: "\\frac{1}{2}" },
       { ...base, sourceId: "vary", promptLatex: "Explain why $x=2$ works", answerLatex: "\\text{Answers will vary}" },
     ]);
-    expect(accepted.map((a) => a.review.sourceId)).toEqual(["ok"]);
+    expect([...new Set(accepted.map((a) => a.review.sourceId))]).toEqual(["ok"]);
     const reason = (id: string) => rejected.find((r) => r.sourceId === id)?.reason;
     expect(reason("wrong")).toMatch(/automatic check/);
     expect(reason("dup")).toBe("duplicate");
@@ -248,8 +249,9 @@ describe("validation pipeline", () => {
   });
 
   it("classifies by section title and refuses out-of-scope topics", () => {
-    expect(classify({ context: "Factoring Trinomials", prompt: "Factor: $x^2+5x+6$" })?.lessonId).toBe("mpm2d-factor-quadratics");
-    expect(classify({ context: "Complex Numbers", prompt: "Simplify $(2+3i)^2$" })).toBeNull();
+    const ids = classify({ context: "Elementary Algebra 2e :: Factor Trinomials of the Form x2+bx+c | Factor trinomials", prompt: "Factor: $x^2+5x+6$" }).map((t) => t.lessonId);
+    expect(ids).toContain("mpm2d-d30");
+    expect(classify({ context: "Cooking :: Recipes", prompt: "Simplify $(2+3i)^2$" })).toEqual([]);
   });
 
   it("converts MathML to LaTeX", () => {

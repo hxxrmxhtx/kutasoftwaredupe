@@ -60,7 +60,10 @@ function autoTitle(lessons: string[]): string {
 function loadSaved(): Partial<Saved> {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? (JSON.parse(raw) as Saved) : {};
+    const saved: Partial<Saved> = raw ? (JSON.parse(raw) as Saved) : {};
+    // Sheets saved before the curriculum moved to daily lessons use old lesson ids: start fresh.
+    if (saved.lessons?.some((id) => !LESSON_INDEX[id])) return {};
+    return saved;
   } catch {
     return {};
   }

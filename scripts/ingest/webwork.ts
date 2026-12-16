@@ -129,7 +129,7 @@ function main(): void {
         if (!(err instanceof PgUnsupported)) throw err;
         const reason = err.message.split(":")[0];
         reasons.set(reason, (reasons.get(reason) ?? 0) + 1);
-        const tag = classify({ context, prompt: src, level: meta.level, keywords: meta.keywords });
+        const [tag] = classify({ context, prompt: src, level: meta.level });
         blueprints.push({
           path: rel,
           url,

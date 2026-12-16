@@ -18,13 +18,36 @@ export function answerToMixed(latex: string): string {
     const c = clean(m);
     if (c) parts.push(`$${c}$`);
   };
-  let rest = latex;
-  const re = /\\text\{([^{}]*)\}/;
-  for (let m = rest.match(re); m; m = rest.match(re)) {
-    pushMath(rest.slice(0, m.index));
-    parts.push(m[1].replace(/\$/g, "\\$"));
-    rest = rest.slice(m.index! + m[0].length);
+  // Only \text{} at brace depth 0 can leave math: one inside \frac{..}{..} or {..}^3 must stay.
+  let start = 0;
+  let depth = 0;
+  for (let i = 0; i < latex.length; i++) {
+    const ch = latex[i];
+    if (ch === "\\" && latex.startsWith("\\text{", i) && depth === 0) {
+      const close = latex.indexOf("}", i + 6);
+      const body = latex.slice(i + 6, close);
+      if (close > 0 && !body.includes("{")) {
+        pushMath(latex.slice(start, i));
+        // Escape bare "$" for Markdown; "\$" inside \text{} is already escaped.
+        parts.push(body.replace(/(^|[^\\])\$/g, "$1\\$"));
+        i = close;
+        start = close + 1;
+        continue;
+      }
+    }
+    const money = depth === 0 && ch === "\\" ? latex.slice(i).match(/^\\\$\d[\d,]*(\.\d+)?/) : null;
+    if (money) {
+      // A money amount ("\$541.32") reads as text and keeps "$" out of Markdown math.
+      pushMath(latex.slice(start, i));
+      parts.push(money[0]);
+      i += money[0].length - 1;
+      start = i + 1;
+      continue;
+    }
+    if (ch === "\\") i++; // skip the escaped character (\{, \}, \$ ...)
+    else if (ch === "{") depth++;
+    else if (ch === "}") depth--;
   }
-  pushMath(rest);
+  pushMath(latex.slice(start));
   return parts.join(" ").replace(/\s+/g, " ");
 }

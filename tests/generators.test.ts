@@ -3,6 +3,7 @@ import { GENERATORS } from "@/generators";
 import { runCheck } from "@/lib/verify";
 import { DIFFICULTIES } from "@/lib/types";
 import { LESSON_INDEX } from "@/data/curriculum";
+import { LESSON_SOURCES } from "@/generators/lessonSources";
 import { answerToMixed, mathErrors } from "@/lib/renderMath";
 
 const SEEDS = Array.from({ length: 150 }, (_, i) => i * 7919 + 1);
@@ -19,11 +20,16 @@ const UGLY: Array<[RegExp, string]> = [
 ];
 
 describe.each(Object.values(GENERATORS))("$lessonId", (gen) => {
-  it("is registered in the curriculum tree", () => {
+  it("serves a lesson in the curriculum tree", () => {
     const ref = LESSON_INDEX[gen.lessonId];
-    expect(ref).toBeDefined();
-    expect(ref.course.code).toBe(gen.course);
-    expect(ref.unit.id).toBe(gen.unitId);
+    if (ref) {
+      expect(ref.course.code).toBe(gen.course);
+      expect(ref.unit.id).toBe(gen.unitId);
+    } else {
+      // Older skill generators are keyed by a skill id and lent to daily lessons.
+      const users = Object.values(LESSON_SOURCES).filter((srcs) => srcs.some((s) => s.gen === gen.lessonId));
+      expect(users.length, `${gen.lessonId} is not used by any lesson`).toBeGreaterThan(0);
+    }
   });
 
   it.each(DIFFICULTIES)("%s: every answer verifies with mathjs", (difficulty) => {
@@ -52,6 +58,8 @@ describe.each(Object.values(GENERATORS))("$lessonId", (gen) => {
           expect(re.test(text), `${label} in ${a.id}: ${text}`).toBe(false);
         }
         expect(text).not.toMatch(/\\begin\{/);
+        // Outside math, "\%" would show its backslash.
+        if (text === a.promptLatex) expect(text.replace(/\$[^$]*\$/g, ""), `${a.id} \\% in text`).not.toMatch(/\\%/);
         // Balanced $ delimiters (ignoring escaped \$).
         expect(text.replace(/\\\$/g, "").split("$").length % 2, `unbalanced $ in ${text}`).toBe(1);
       }
