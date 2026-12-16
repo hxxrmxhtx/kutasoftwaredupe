@@ -22,7 +22,7 @@ import { KTCA_CATEGORIES, KTCA_LABEL, type KTCACategory } from "@/lib/types";
 import { ModeSettings } from "./ModeSettings";
 import { QuestionCard } from "./QuestionCard";
 
-const STORAGE_KEY = "openkuta.builder.v1";
+const STORAGE_KEY = "ppg.builder.v1";
 
 interface Header extends DocxHeader {
   titleTouched: boolean;

@@ -175,7 +175,7 @@ export async function worksheetToDocx<T extends "blob" | "nodebuffer" = "blob">(
   };
   const raw = (await toDocx(root, {
     plugins: [mathPlugin(), tablePlugin()],
-    docxProps: { title: ws.header.title || "Worksheet", creator: "OpenKuta" },
+    docxProps: { title: ws.header.title || "Worksheet", creator: "Practice Problem Generator" },
     sectionProps: { useTitle: false },
     outputType: "uint8array",
   })) as Uint8Array;

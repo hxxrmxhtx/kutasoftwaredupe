@@ -1,5 +1,5 @@
 /**
- * Universal OpenKuta schema. Every generator, bank shard, ingestion script and
+ * Universal schema. Every generator, bank shard, ingestion script and
  * scraper must produce objects that satisfy these types exactly.
  */
 export type Difficulty = "mild" | "medium" | "spicy";

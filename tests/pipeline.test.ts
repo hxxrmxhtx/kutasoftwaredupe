@@ -18,9 +18,9 @@ import { answerToLatex, extractHtmlItems, liftPlainMath, parseWorksheetText, typ
 const FIX = path.resolve("tests/fixtures/scrape");
 
 describe("robots.txt", () => {
-  const txt = `User-agent: *\nDisallow: /private/\nAllow: /private/open$\nCrawl-delay: 3\n\nUser-agent: OpenKutaBot\nDisallow: /no-bots`;
+  const txt = `User-agent: *\nDisallow: /private/\nAllow: /private/open$\nCrawl-delay: 3\n\nUser-agent: PracticeProblemBot\nDisallow: /no-bots`;
   it("uses the specific group when one names us", () => {
-    const r = parseRobots(txt, "OpenKutaBot/0.1");
+    const r = parseRobots(txt, "PracticeProblemBot/0.1");
     expect(isAllowed(r, "/no-bots/page")).toBe(false);
     expect(isAllowed(r, "/private/x")).toBe(true);
   });

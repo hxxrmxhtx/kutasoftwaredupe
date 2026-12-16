@@ -13,7 +13,7 @@ const DIFF_STYLE: Record<Difficulty, string> = {
   spicy: "border-rose-500 bg-rose-50 text-rose-800",
 };
 
-const STORAGE_KEY = "openkuta.practice.v1";
+const STORAGE_KEY = "ppg.practice.v1";
 
 interface Prefs {
   course: CourseCode;

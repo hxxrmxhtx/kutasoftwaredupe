@@ -1,4 +1,4 @@
-# OpenKuta
+# Practice Problem Generator
 
 A free, open-source worksheet generator for **Ontario Grades 9–12 math** (MTH1W, MPM2D, MCR3U, MHF4U, MCV4U, MDM4U).
 Teachers build lesson-specific worksheets with Mild / Medium / Spicy tiers, optional KTCA tagging and an answer key, then export an
@@ -119,7 +119,7 @@ npm test
 
 ### Licence note
 
-Most ingested content is **NonCommercial-ShareAlike**. OpenKuta is free and open source, so that fits. If you fork it for
+Most ingested content is **NonCommercial-ShareAlike**. Practice Problem Generator is free and open source, so that fits. If you fork it for
 a commercial product, remove the bank shards or re-run `promote.ts` with only commercially licensed sources.
 
 ## Roadmap
