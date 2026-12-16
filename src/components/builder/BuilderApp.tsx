@@ -196,6 +196,7 @@ export function BuilderApp() {
         promptLatex: item.problem.promptLatex,
         answerLatex: item.problem.answerLatex,
         marks: marksFor(item),
+        attribution: item.problem.attribution,
       })),
     })),
   });

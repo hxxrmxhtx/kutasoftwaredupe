@@ -13,7 +13,7 @@ const UGLY: Array<[RegExp, string]> = [
   [/- ?-\d/, "double negative"],
   [/\^1(?![0-9])/, "power of one"],
   [/\+ 0(?![0-9.])/, "plus zero"],
-  [/\^\{?0\}?(?![0-9.])(?!.*negative)/, "power zero"],
+  [/(?<!10)\^\{?0\}?(?![0-9.])/, "power zero"],
   [/NaN|undefined|Infinity|\[object/, "bad value"],
 ];
 

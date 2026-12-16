@@ -116,6 +116,11 @@ export function QuestionCard(props: Props) {
                   </span>
                   <span className="rounded bg-slate-200 px-1.5 text-[10px] font-medium text-slate-700">{item.problem.ktca}</span>
                   {item.edited && <span className="rounded bg-sky-100 px-1.5 text-[10px] text-sky-800">edited</span>}
+                  {item.problem.attribution && (
+                    <span className="rounded bg-amber-50 px-1.5 text-[10px] text-amber-800" title={item.problem.attribution}>
+                      {item.problem.sourceType === "openstax" ? "OpenStax" : item.problem.sourceType === "webwork" ? "WeBWorK" : "source"}
+                    </span>
+                  )}
                 </span>
               )}
               <div style={{ height: `${workspaceLines * 1.1}rem` }} aria-hidden />

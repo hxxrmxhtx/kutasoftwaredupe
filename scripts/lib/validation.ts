@@ -1,0 +1,159 @@
+/**
+ * Validation pipeline core (CLI: scripts/pipeline/validate.ts).
+ *
+ * Steps: normalize LaTeX -> reject unsupported macros / KaTeX errors -> require an
+ * answer -> dedupe by normalized hash (also against existing bank shards) ->
+ * auto-verify where the shape allows -> auto-tag course/unit/lesson/difficulty/KTCA.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import type { MathProblem } from "../../src/lib/types";
+import { tryAutoVerify } from "./autoVerify";
+import { classify } from "./classify";
+import { checkAnswer, checkPrompt, promptHash } from "./latexCheck";
+import type { AcceptedItem, RawItem, RejectedItem } from "./types";
+
+export interface ValidationResult {
+  accepted: AcceptedItem[];
+  rejected: RejectedItem[];
+}
+
+export function existingBankHashes(bankDir: string): Set<string> {
+  const hashes = new Set<string>();
+  if (!fs.existsSync(bankDir)) return hashes;
+  for (const course of fs.readdirSync(bankDir)) {
+    const dir = path.join(bankDir, course);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+      for (const p of JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as MathProblem[]) hashes.add(promptHash(p.promptLatex));
+    }
+  }
+  return hashes;
+}
+
+/** Answers a teacher cannot use as a key: open-ended, prose-only or out-of-course (complex roots). */
+export function lowValueAnswer(answer: string): string | null {
+  const plain = answer.replace(/\\text\{([^{}]*)\}/g, "$1").replace(/[$]/g, "").trim();
+  if (/answers? (will )?vary|answers may vary|explanations? (will )?vary|see (the )?(graph|figure|explanation)/i.test(plain))
+    return "open-ended answer";
+  if (/^\s*(\\text\{[^{}]*\}\s*)+$/.test(answer.replace(/\$/g, "")) && plain.split(/\s+/).length > 3) return "prose-only answer";
+  if (/(^|[^a-z\\])i($|[^a-z])/.test(answer.replace(/\\text\{[^{}]*\}/g, "").replace(/\\[a-zA-Z]+/g, "")) && /\d\s*i\b|[+-]\s*i\b|\bi\s*\\sqrt/.test(answer))
+    return "complex-number answer (not in Ontario 9-12)";
+  return null;
+}
+
+export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): ValidationResult {
+  const accepted: AcceptedItem[] = [];
+  const rejected: RejectedItem[] = [];
+  const reject = (r: RawItem, reason: string) =>
+    rejected.push({ sourceId: r.sourceId, sourceUrl: r.sourceUrl, reason, promptLatex: r.promptLatex, answerLatex: r.answerLatex });
+
+  for (const r of raw) {
+    if (r.needsMedia) {
+      reject(r, "needs a figure, table or graph");
+      continue;
+    }
+    if (!r.answerLatex || !r.answerLatex.trim()) {
+      reject(r, "missing answer");
+      continue;
+    }
+    if (!r.promptLatex.trim() || r.promptLatex.length > 900 || r.answerLatex.length > 400) {
+      reject(r, "empty or too long");
+      continue;
+    }
+    if (/[\u24d0-\u24e9]|\([a-d]\)\s/.test(r.promptLatex)) {
+      reject(r, "multi-part question");
+      continue;
+    }
+    const lowValue = lowValueAnswer(r.answerLatex);
+    if (lowValue) {
+      reject(r, lowValue);
+      continue;
+    }
+    if (!r.attribution || !r.license) {
+      reject(r, "missing licence / attribution");
+      continue;
+    }
+    const prompt = checkPrompt(r.promptLatex);
+    const answer = checkAnswer(r.answerLatex);
+    const problems = [...prompt.problems, ...answer.problems];
+    if (problems.length) {
+      reject(r, problems[0]);
+      continue;
+    }
+    const hash = promptHash(prompt.text);
+    if (seen.has(hash)) {
+      reject(r, "duplicate");
+      continue;
+    }
+    const verified = tryAutoVerify(prompt.text, answer.tex) ?? (r.verifiedBySource ? true : null);
+    if (verified === false) {
+      reject(r, "answer failed automatic check");
+      continue;
+    }
+    const tag = classify({
+      context: [r.context, r.hints?.subject, r.hints?.chapter, r.hints?.section].filter(Boolean).join(" | "),
+      prompt: prompt.text,
+      level: r.hints?.level,
+      keywords: r.hints?.keywords,
+    });
+    if (!tag) {
+      reject(r, "no matching Ontario lesson");
+      continue;
+    }
+    seen.add(hash);
+    const problem: MathProblem = {
+      id: `${r.sourceType}:${hash}`,
+      course: tag.course,
+      unitId: tag.unitId,
+      lessonId: tag.lessonId,
+      difficulty: tag.difficulty,
+      ktca: tag.ktca,
+      sourceType: r.sourceType,
+      promptLatex: prompt.text,
+      answerLatex: answer.tex,
+      attribution: r.attribution,
+    };
+    accepted.push({
+      problem,
+      review: {
+        sourceId: r.sourceId,
+        sourceUrl: r.sourceUrl,
+        verification: verified ? "verified" : "unchecked",
+        classifier: { score: tag.score, matched: tag.matched },
+        hash,
+      },
+    });
+  }
+  return { accepted, rejected };
+}
+
+export function reportMarkdown(title: string, res: ValidationResult, rawCount: number): string {
+  const count = <T,>(xs: T[], key: (x: T) => string) => {
+    const m = new Map<string, number>();
+    for (const x of xs) m.set(key(x), (m.get(key(x)) ?? 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1]);
+  };
+  const table = (rows: Array<[string, number]>) => rows.map(([k, v]) => `| ${k} | ${v} |`).join("\n");
+  const a = res.accepted;
+  return [
+    `# ${title}`,
+    "",
+    `Raw items: ${rawCount} · accepted: ${a.length} · rejected: ${res.rejected.length}`,
+    `Automatically verified answers: ${a.filter((x) => x.review.verification === "verified").length}`,
+    "",
+    "## Accepted by lesson",
+    "| lesson | items |\n|---|---|",
+    table(count(a, (x) => `${x.problem.course} ${x.problem.lessonId}`)),
+    "",
+    "## Accepted by difficulty / KTCA",
+    "| tag | items |\n|---|---|",
+    table([...count(a, (x) => x.problem.difficulty), ...count(a, (x) => `KTCA ${x.problem.ktca}`)]),
+    "",
+    "## Rejection reasons",
+    "| reason | items |\n|---|---|",
+    table(count(res.rejected, (x) => x.reason.replace(/:.*/, ""))),
+    "",
+  ].join("\n");
+}
+

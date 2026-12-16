@@ -23,21 +23,36 @@ function exactEqual(lhs: string, rhs: string, scope: Record<string, string>): bo
   } catch {
     // Expressions with roots/trig can't stay rational; fall back to floating point.
     const s = toScope(scope, float);
-    const a = float.evaluate(lhs, { ...s }) as number;
-    const b = float.evaluate(rhs, { ...s }) as number;
-    return Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a), Math.abs(b));
+    const a = float.evaluate(lhs, { ...s });
+    const b = float.evaluate(rhs, { ...s });
+    const diff = Number(float.abs(float.subtract(a, b)));
+    const size = Math.max(1, Number(float.abs(a)), Number(float.abs(b)));
+    return diff < 1e-9 * size;
   }
 }
 
 const SAMPLE_POINTS = ["2/3", "-5/7", "3", "11/4", "-2", "7/5", "13/3", "-9/8"];
 
+/** Is `expr` defined (finite) at this point? Points at poles / outside the domain are skipped. */
+function definedAt(expr: string, scope: Record<string, string>): boolean {
+  try {
+    const v = float.evaluate(expr, toScope(scope, float));
+    return typeof v === "number" ? Number.isFinite(v) : Number.isFinite(Number(float.abs(v)));
+  } catch {
+    return false;
+  }
+}
+
 function equivalent(a: string, b: string, vars: string[]): boolean {
+  let tested = 0;
   for (let i = 0; i < SAMPLE_POINTS.length; i++) {
     const scope: Record<string, string> = {};
     vars.forEach((v, j) => (scope[v] = SAMPLE_POINTS[(i + j * 3) % SAMPLE_POINTS.length].replace("-", "")));
+    if (!definedAt(a, scope) || !definedAt(b, scope)) continue;
     if (!exactEqual(a, b, scope)) return false;
+    tested++;
   }
-  return true;
+  return tested >= 5;
 }
 
 export function runCheck(check: Check): { ok: boolean; reason?: string } {

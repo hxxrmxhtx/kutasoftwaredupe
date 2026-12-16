@@ -28,7 +28,7 @@ export interface DocxHeader {
 export interface DocxSection {
   title: string;
   subtitle?: string;
-  questions: Array<{ number: number; promptLatex: string; answerLatex: string; marks?: number }>;
+  questions: Array<{ number: number; promptLatex: string; answerLatex: string; marks?: number; attribution?: string }>;
 }
 
 export interface DocxWorksheet {
@@ -75,6 +75,8 @@ function rewriteCommands(latex: string): string {
     .replace(/\\ge(?![a-zA-Z])/g, "\\geq")
     .replace(/\\ne(?![a-zA-Z])/g, "\\neq")
     .replace(/\\mid(?![a-zA-Z])/g, "|")
+    .replace(/\\parallel(?![a-zA-Z])/g, "∥")
+    .replace(/\\(?:bar|overline)\{([^{}]*)\}/g, "$1\u0304")
     .replace(/\\mathbb\{R\}/g, "ℝ")
     .replace(/\\(?:mathbf|mathrm|boldsymbol)\{([^{}]*)\}/g, "$1")
     .replace(/\\(?:vec|overrightarrow)\{([^{}]*)\}/g, "\\hat{$1}");
@@ -121,6 +123,7 @@ export function worksheetToMarkdown(ws: DocxWorksheet): { header: string; body: 
   if (h.instructions.trim()) headerLines.push(`*${mdEscape(h.instructions.trim())}*`);
 
   const body: string[] = [];
+  const sources = new Map<string, number[]>();
   const key: string[] = [`# Answer Key`, `${mdEscape(h.title || "Worksheet")}`];
   for (const sec of ws.sections) {
     if (sec.title) {
@@ -134,7 +137,12 @@ export function worksheetToMarkdown(ws: DocxWorksheet): { header: string; body: 
       body.push(...rest);
       for (let i = 0; i < ws.workspaceLines; i++) body.push(NBSP);
       key.push(`**${q.number}.** ${answerMd(q.answerLatex)}`);
+      if (q.attribution) sources.set(q.attribution, [...(sources.get(q.attribution) ?? []), q.number]);
     }
+  }
+  if (sources.size) {
+    key.push(`## Sources`);
+    for (const [src, nums] of sources) key.push(`*Question${nums.length > 1 ? "s" : ""} ${nums.join(", ")}:* ${mdEscape(src)}`);
   }
   return { header: headerLines.join("\n\n"), body: body.join("\n\n"), key: key.join("\n\n") };
 }

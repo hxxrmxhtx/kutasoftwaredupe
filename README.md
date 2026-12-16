@@ -14,20 +14,23 @@ npm test           # unit + generator verification + Word export tests
 npm run build      # production build (all pages are static, so it fits Vercel's free tier)
 ```
 
-## What's in this first slice
+## What's inside
 
 | Area | Where |
 | --- | --- |
 | Universal schema (`MathProblem`, `ProceduralGenerator`, …) | `src/lib/types.ts` |
 | Curriculum tree: Course → Unit → Lesson | `src/data/curriculum.ts` |
 | LaTeX formatting helpers (`formatPolynomial`, `formatFraction`, `formatLinear`, …) | `src/lib/mathFormat.ts` |
-| Tier 1 procedural generators (13 lessons across all 6 courses) | `src/generators/<course>/*.ts` |
+| Tier 1 procedural generators (28 lessons: every lesson in the tree) | `src/generators/<course>/*.ts` |
 | Static problem bank shards, lazy-loaded per unit | `src/data/bank/<COURSE>/<unit>.json`, registered in `src/data/bank/index.ts` |
 | Shared problem engine (builder + practice) | `src/engine/problemEngine.ts` |
 | Worksheet modes (Daily, Tiered, KTCA, Custom), keep/swap logic | `src/engine/worksheet.ts` |
 | Word export (mdast2docx + @m2d/math → native OMML equations) | `src/lib/exportDocx.ts` |
 | Teacher builder UI | `src/components/builder/` (route `/builder`) |
 | Student practice UI | `src/components/practice/` (route `/practice`) |
+| Tier 2 importers: OpenStax CNXML, WeBWorK OPL | `scripts/ingest/` |
+| Tier 3 polite web/PDF scraper | `scripts/scrape/` |
+| Validation, tagging and promotion into the bank | `scripts/pipeline/` |
 
 ### Teacher builder
 
@@ -61,12 +64,61 @@ vector-arrow accent. Generators stick to the supported subset; teacher edits are
 3. Register it in `src/generators/index.ts` and make sure the lesson id exists in `src/data/curriculum.ts`.
 4. Run `npm run verify`.
 
+## Data pipeline (Tier 2 and Tier 3)
+
+All of this runs on your machine with Node (`npx tsx`) and never at runtime: the app only reads the JSON shards that
+`promote.ts` writes. Downloads go to `scripts/.cache/` and outputs to `scripts/output/` (both gitignored apart from the
+reports).
+
+```bash
+# Tier 2: OpenStax (sparse clones of the CNXML bundles; no images are downloaded)
+npx tsx scripts/ingest/openstax.ts
+npx tsx scripts/pipeline/validate.ts scripts/output/openstax/raw.json --out scripts/output/openstax
+
+# Tier 2: WeBWorK Open Problem Library (choose institution folders; default Rochester,PCC)
+npx tsx scripts/ingest/webwork.ts --dirs Rochester,PCC --seeds 2
+npx tsx scripts/pipeline/validate.ts scripts/output/webwork/raw.json --out scripts/output/webwork
+
+# Tier 3: polite scraping of sources you enable in scripts/scrape/sources.json
+npx tsx scripts/scrape/run.ts --source fixture-html          # local fixture, no network
+npx tsx scripts/scrape/run.ts --offline                      # re-parse from cache only
+npx tsx scripts/pipeline/validate.ts scripts/output/scrape/<name>/raw.json --out scripts/output/scrape/<name>
+
+# Review accepted.json (delete entries or add "skip": true), then merge into the bank
+npx tsx scripts/pipeline/promote.ts scripts/output/webwork/accepted.json scripts/output/openstax/accepted.json --per-lesson 60
+npm test
+```
+
+- **Validation** (`validate.ts`) normalizes LaTeX and rejects macros that KaTeX or `@m2d/math` can't handle. It also rejects
+  items that need a figure, have no answer, have several parts, have open-ended or complex-number answers, or duplicate an
+  item already seen (normalized hash, including items already in the bank). Where it can, it checks the answer by
+  substitution with mathjs and rejects wrong ones. Course, unit, lesson, difficulty and KTCA come from rule classifiers in
+  `scripts/lib/classify.ts`. Each run writes `accepted.json`, `rejected.json` and `report.md`.
+- **WeBWorK**: `scripts/lib/pg.ts` safely runs the simple single-answer subset of PG (random values, arithmetic, retry
+  loops, one text block, one numeric answer) through mathjs, never Perl or `eval`. So these answers come from the problem's
+  own formulas. Every other file in scope goes to `blueprints.json` with its random variables and answer lines, as a
+  list of templates to port into TypeScript generators. Level 1-2 maps to mild, 3 to medium and 4-5 to spicy.
+- **Scraper**: before any request it reads robots.txt (an unreachable robots.txt means the site is not crawled). It sends
+  at most 1 request per second per host, or slower if the site sets a Crawl-delay. Every page is cached on disk, crawls
+  resume from `state.json`, and the licence and URL are logged on every item. Math comes from KaTeX
+  `annotation[encoding="application/x-tex"]`, MathJax `script[type^="math/tex"]` and MathML; the rendered spans are never
+  read. JS-built pages render in headless Chrome (playwright-core, `render: true`). PDFs go through
+  `scripts/scrape/pdf_extract.py` (pdfplumber). Real sources stay `enabled: false` until someone has checked the licence
+  and terms of use.
+- **Current bank**: 1,036 items. 930 come from OpenStax: Elementary Algebra 2e, Intermediate Algebra 2e, Algebra and
+  Trigonometry 2e, Precalculus 2e, Prealgebra 2e, and Calculus Volumes 1 and 3 (all CC BY-NC-SA 4.0). 106 come from the
+  WeBWorK OPL (CC BY-NC-SA 3.0). Each lesson is capped at 60 items. The builder shows a source badge on each item, and the Word answer key ends
+  with a Sources list.
+
+### Licence note
+
+Most ingested content is **NonCommercial-ShareAlike**. OpenKuta is free and open source, so that fits. If you fork it for
+a commercial product, remove the bank shards or re-run `promote.ts` with only commercially licensed sources.
+
 ## Roadmap
 
-- **Tier 2 ingestion** (`scripts/ingest/`): OpenStax CNXML bundles and the WeBWorK Open Problem Library → JSON bank shards with
-  attribution.
-- **Tier 3 scraping** (`scripts/scrape/`): polite, cached Playwright/Cheerio pipeline for open OER word problems, with the
-  validation pipeline in `scripts/pipeline/validate.ts`.
-- More generators for the lessons marked “soon” in the tree.
+- Port the most common WeBWorK blueprints (see `scripts/output/webwork/summary.md`) into new generators.
+- Hand-review the bank items and tune the classifier (it is rule based and errs on the side of rejecting).
+- Enable real Tier 3 sources once their licences and terms of use have been checked.
 
 Content from CC-licensed sources must carry the `attribution` field and keep its licence terms.

@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "name": "fixture-html",
+      "enabled": false,
+      "notes": "Local fixture used by tests and for trying the pipeline offline. Run with --source fixture-html.",
+      "license": "CC BY 4.0",
+      "attributionTemplate": "{title}, {site} ({license}). {url}",
+      "site": "OpenKuta test fixture",
+      "kind": "html",
+      "startUrls": ["file:///REPO/tests/fixtures/scrape/linear.html"],
+      "maxPages": 5,
+      "html": { "item": ".exercise", "prompt": ".problem", "answer": ".answer", "context": "h1" }
+    },
+    {
+      "name": "fixture-pdf",
+      "enabled": false,
+      "notes": "Local worksheet PDF fixture (numbered problems, answer key after an 'Answers' heading).",
+      "license": "CC BY 4.0",
+      "attributionTemplate": "{title}, {site} ({license}). {url}",
+      "site": "OpenKuta test fixture",
+      "kind": "pdf",
+      "startUrls": ["file:///REPO/tests/fixtures/scrape/worksheet.pdf"],
+      "hints": { "section": "Solving linear equations" },
+      "pdf": { "answerHeading": "Answers" }
+    },
+    {
+      "name": "example-oer-site",
+      "enabled": false,
+      "notes": "Template for a real open-licensed site. Before enabling: confirm the licence on every page you crawl (CC BY / BY-SA / BY-NC-SA only), read robots.txt and the terms of use, set selectors from a saved page, and run once with --offline after the first fetch.",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attributionTemplate": "{title}, {site} ({license}). {url}",
+      "site": "Example OER",
+      "kind": "html",
+      "render": true,
+      "waitForSelector": ".katex, mjx-container, script[type^='math/tex']",
+      "startUrls": ["https://example.org/algebra/linear-equations/exercises"],
+      "follow": { "pattern": "^https://example\\.org/algebra/.+/exercises$" },
+      "maxPages": 40,
+      "html": { "item": ".exercise", "prompt": ".problem", "answer": ".solution", "context": "h1" }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+import katex from "katex";
+import { createHash } from "node:crypto";
+import { splitMath } from "../../src/lib/renderMath";
+
+/**
+ * LaTeX commands that render in KaTeX AND convert to native Word equations via
+ * @m2d/math (directly or through toDocxSafeLatex). Anything else is either
+ * rewritten here or causes the item to be rejected.
+ */
+export const ALLOWED_COMMANDS = new Set([
+  "frac", "sqrt", "cdot", "times", "div", "pm", "mp", "leq", "geq", "neq", "approx", "le", "ge", "ne", "infty", "to", "implies",
+  "pi", "theta", "alpha", "beta", "gamma", "delta", "Delta", "lambda", "mu", "sigma", "Sigma", "omega", "phi", "rho", "in", "cup", "cap",
+  "sin", "cos", "tan", "sec", "csc", "cot", "log", "ln", "lim", "exp", "max", "min",
+  "text", "circ", "angle", "triangle", "parallel", "sim", "vec", "hat", "overline", "bar",
+  "left", "right", "{", "}", "%", "$", "#", "&", " ", "ldots", "cdots", "dots", "quad", "qquad", ",", ";", "!", "binom", "dfrac", "tfrac",
+  "Rightarrow", "rightarrow", "mid", "lbrace", "rbrace",
+]);
+
+/** Light rewrites applied to stored LaTeX so it stays clean in both KaTeX and Word. */
+export function normalizeLatex(latex: string): string {
+  return latex
+    .replace(/[−–]/g, "-")
+    .replace(/\\(?:displaystyle|textstyle|limits|nolimits)(?![a-zA-Z])\s*/g, "")
+    .replace(/\\(?:mathrm|mathit|mathbf|operatorname)\{([^{}]*)\}/g, (_m, t: string) => (/^(sin|cos|tan|log|ln)$/.test(t) ? `\\${t}` : t))
+    .replace(/\\dfrac|\\tfrac/g, "\\frac")
+    .replace(/\\(?:quad|qquad)(?![a-zA-Z])/g, "\\ ")
+    .replace(/\\[,;!:]/g, " ")
+    .replace(/\\Rightarrow(?![a-zA-Z])/g, "\\implies")
+    .replace(/\\rightarrow(?![a-zA-Z])/g, "\\to")
+    .replace(/\\[lr]vert(?![a-zA-Z])\s*/g, "|")
+    .replace(/\\gt(?![a-zA-Z])/g, ">")
+    .replace(/\\lt(?![a-zA-Z])/g, "<")
+    .replace(/\\mbox\{/g, "\\text{")
+    .replace(/\\(?:Big|big|Bigg|bigg)[lr]?(?![a-zA-Z])\s*/g, "")
+    .replace(/\\lbrace/g, "\\{")
+    .replace(/\\rbrace/g, "\\}")
+    // An unmatched opening brace of a system ("\{x+y=3,\ x-y=1") renders badly: drop it.
+    .replace(/^\\\{\s*(?!.*\\\})/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function unsupportedCommands(latex: string): string[] {
+  const bad = new Set<string>();
+  for (const m of latex.matchAll(/\\([a-zA-Z]+|.)/g)) {
+    if (!ALLOWED_COMMANDS.has(m[1])) bad.add(`\\${m[1]}`);
+  }
+  if (/\\begin\{/.test(latex)) bad.add("\\begin");
+  return [...bad];
+}
+
+export function katexError(latex: string): string | null {
+  try {
+    katex.renderToString(latex, { throwOnError: true, strict: "ignore" });
+    return null;
+  } catch (e) {
+    return e instanceof Error ? e.message : String(e);
+  }
+}
+
+/** Normalize every math span of a Markdown + LaTeX prompt; report problems. */
+export function checkPrompt(prompt: string): { text: string; problems: string[] } {
+  const problems: string[] = [];
+  const text = splitMath(prompt)
+    .map((seg) => {
+      if (seg.type === "text") return seg.value.replace(/\$/g, "\\$");
+      const tex = normalizeLatex(seg.value);
+      problems.push(...unsupportedCommands(tex).map((c) => `unsupported macro ${c}`));
+      const err = katexError(tex);
+      if (err) problems.push(`KaTeX: ${err}`);
+      return seg.type === "display" ? `$$${tex}$$` : `$${tex}$`;
+    })
+    .join("")
+    .replace(/[ \t]+/g, " ")
+    .trim();
+  return { text, problems };
+}
+
+export function checkAnswer(answer: string): { tex: string; problems: string[] } {
+  const tex = normalizeLatex(answer);
+  const problems = unsupportedCommands(tex).map((c) => `unsupported macro ${c}`);
+  const err = katexError(tex);
+  if (err) problems.push(`KaTeX: ${err}`);
+  return { tex, problems };
+}
+
+/** Hash of the prompt with spacing, case and LaTeX spacing commands removed: catches near-duplicates. */
+export function promptHash(prompt: string): string {
+  const norm = prompt
+    .toLowerCase()
+    .replace(/\\left|\\right|\\[,;!: ]/g, "")
+    .replace(/[\s$]+/g, "")
+    .replace(/[.。]+$/, "");
+  return createHash("sha1").update(norm).digest("hex").slice(0, 16);
+}

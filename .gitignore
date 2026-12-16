@@ -43,3 +43,8 @@ next-env.d.ts
 # scratch + scraper cache
 .scratch/
 scripts/.cache/
+# pipeline outputs (regenerate with the ingest / validate scripts); keep the reports
+scripts/output/**
+!scripts/output/*/
+!scripts/output/*/report.md
+!scripts/output/*/summary.md
