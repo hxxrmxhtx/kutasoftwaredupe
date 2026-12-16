@@ -11,6 +11,7 @@ import {
   buildWorksheet,
   DEFAULT_CONFIG,
   ktcaTotals,
+  planSlots,
   sectionsFor,
   swapItem,
   type ModeConfig,
@@ -80,6 +81,7 @@ export function BuilderApp() {
   const [items, setItems] = useState<WorksheetItem[]>(saved.items ?? []);
   const [showTags, setShowTags] = useState(true);
   const [showKey, setShowKey] = useState(false);
+  const [shortBy, setShortBy] = useState(0);
   const [newUid, setNewUid] = useState<string | null>(null);
   const [exporting, setExporting] = useState(false);
   const itemsRef = useRef(items);
@@ -100,7 +102,9 @@ export function BuilderApp() {
 
   const rebuild = useCallback(async (nextLessons: string[], nextConfig: ModeConfig, keepLocked = true) => {
     await ensureBanks(nextLessons);
-    setItems(buildWorksheet(nextConfig, nextLessons, randomSeed(), keepLocked ? itemsRef.current : []));
+    const built = buildWorksheet(nextConfig, nextLessons, randomSeed(), keepLocked ? itemsRef.current : []);
+    setShortBy(nextLessons.length ? Math.max(0, planSlots(nextConfig).length - built.length) : 0);
+    setItems(built);
   }, []);
 
   const updateLessons = (next: string[]) => {
@@ -344,6 +348,12 @@ export function BuilderApp() {
                   </SortableContext>
                 </section>
               ))}
+              {shortBy > 0 && items.length > 0 && (
+                <p className="mt-6 text-sm text-amber-700 print:hidden">
+                  {shortBy} {shortBy === 1 ? "question was" : "questions were"} left out so nothing repeats: these lessons don&apos;t
+                  have enough different problems yet. Add another lesson or write your own.
+                </p>
+              )}
               {items.length === 0 && <p className="mt-6 text-sm text-slate-500">No questions. Increase the counts in Mode or add your own.</p>}
             </DndContext>
           )}

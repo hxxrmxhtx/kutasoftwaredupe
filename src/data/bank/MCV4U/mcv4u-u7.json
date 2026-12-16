@@ -108,15 +108,15 @@
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53902"
   },
   {
-    "id": "openstax:8d595783f4339bbc",
+    "id": "openstax:fcc303a683b2e54d",
     "course": "MCV4U",
     "unitId": "mcv4u-u7",
     "lessonId": "mcv4u-d61",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Consider the vectors $u = 4i-3j $ and $v = 3i+2j $ \n\n- Find the component form of vector $w = {\\text{proj}}_uv $ that represents the projection of $v $ onto $u $. \n\n- Write the decomposition $v = w+q $ of vector $v $ into the orthogonal components $w $ and $q $, where $w $ is the projection of $v $ onto $u $ and $q $ is a vector orthogonal to the direction of $u$.",
-    "answerLatex": "\\text{a. } w = [\\frac{24}{25},-\\frac{18}{25}] \\text{ b. } q = [\\frac{51}{25},\\frac{68}{25}] ,\\ v = w+q = [\\frac{24}{25},-\\frac{18}{25}]+[\\frac{51}{25},\\frac{68}{25}]",
+    "promptLatex": "Find the work done by force $F = [5,6,-2]$ (measured in Newtons) that moves a particle from point $P(3,-1,0)$ to point $Q(2,3,1)$ along a straight line (the distance is measured in meters).",
+    "answerLatex": "17N\\cdot m",
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53902"
   },
   {
@@ -297,18 +297,6 @@
     "sourceType": "openstax",
     "promptLatex": "Find the measure of the angle between the three-dimensional vectors a and b. Express the answer in radians rounded to two decimal places, if it is not possible to express it exactly: $a = [3,-1,2]$ $b = [1,-1,-2]$",
     "answerLatex": "\\theta = \\frac{\\pi }{2}",
-    "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53902"
-  },
-  {
-    "id": "openstax:fcc303a683b2e54d",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u7",
-    "lessonId": "mcv4u-d61",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find the work done by force $F = [5,6,-2]$ (measured in Newtons) that moves a particle from point $P(3,-1,0)$ to point $Q(2,3,1)$ along a straight line (the distance is measured in meters).",
-    "answerLatex": "17N\\cdot m",
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53902"
   },
   {

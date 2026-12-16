@@ -240,15 +240,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53612"
   },
   {
-    "id": "openstax:b7a5142f5fdc0602",
+    "id": "openstax:bedc84aabb6d1b13",
     "course": "MCV4U",
     "unitId": "mcv4u-u3",
     "lessonId": "mcv4u-e7",
     "difficulty": "spicy",
-    "ktca": "T",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Show that the function $f(x,y) = 3x-4y^2$ is differentiable at point $(-1,2)$",
-    "answerLatex": "f(-1,2) = -19, f_x(-1,2) = 3,f_y(-1,2) = -16,E(x,y) = -4{(y-2)}^2 ,\\ \\lim_{(x,y)\\to (x_0,y_0)} \\frac{E(x,y)}{\\sqrt{{(x-x_0)}^2+{(y-y_0)}^2}} = \\lim_{(x,y)\\to (-1,2)} \\frac{-4{(y-2)}^2}{\\sqrt{{(x+1)}^2+{(y-2)}^2}},\\ \\leq \\lim_{(x,y)\\to (-1,2)} \\frac{-4({(x+1)}^2+{(y-2)}^2)}{\\sqrt{{(x+1)}^2+{(y-2)}^2}},\\ = \\lim_{(x,y)\\to (-1,2)} - 4 \\sqrt{{(x+1)}^2+{(y-2)}^2},\\ = 0",
+    "promptLatex": "Find the differential $dz $ of the function $f(x,y) = 4y^2+x^2y-2xy $ and use it to approximate $\\Delta z $ at point $(1,-1)$ Use $\\Delta x = 0.03$ and $\\Delta y = -0.02$ What is the exact value of $\\Delta z?$",
+    "answerLatex": "d z = 0.18,\\ \\Delta z = f (1.03,-1.02) - f (1,-1) = 0.180682",
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53937"
   },
   {
@@ -288,15 +288,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53612"
   },
   {
-    "id": "openstax:bedc84aabb6d1b13",
+    "id": "openstax:79a6f023b61cb61e",
     "course": "MCV4U",
     "unitId": "mcv4u-u3",
     "lessonId": "mcv4u-e7",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Find the differential $dz $ of the function $f(x,y) = 4y^2+x^2y-2xy $ and use it to approximate $\\Delta z $ at point $(1,-1)$ Use $\\Delta x = 0.03$ and $\\Delta y = -0.02$ What is the exact value of $\\Delta z?$",
-    "answerLatex": "d z = 0.18,\\ \\Delta z = f (1.03,-1.02) - f (1,-1) = 0.180682",
+    "promptLatex": "Show that $f(x,y) = e^{xy}x $ is differentiable at point $(1,0)$",
+    "answerLatex": "\\text{Using the definition of differentiability, we have } e^{xy}x\\approx x+y",
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53937"
   },
   {
@@ -334,18 +334,6 @@
     "promptLatex": "Find all points 0<c<2 predicted by the Mean Value Theorem satisfying f(2)−f(0)=f′(c)(2−0): $f(x) = \\cos (2\\pi x)$",
     "answerLatex": "c = \\frac{1}{2},1,\\frac{3}{2}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53612"
-  },
-  {
-    "id": "openstax:79a6f023b61cb61e",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u3",
-    "lessonId": "mcv4u-e7",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Show that $f(x,y) = e^{xy}x $ is differentiable at point $(1,0)$",
-    "answerLatex": "\\text{Using the definition of differentiability, we have } e^{xy}x\\approx x+y",
-    "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53937"
   },
   {
     "id": "openstax:b74d0d582ba8d66b",
@@ -682,5 +670,17 @@
     "promptLatex": "Use Newton’s method to approximate $\\sqrt{3}$ by letting $f(x) = x^2-3$ and $x_0 = 3$ Find $x_1$ and $x_2$",
     "answerLatex": "x_1 = 2,x_2 = 1.75",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53620"
+  },
+  {
+    "id": "openstax:f5199c5bc599ad2c",
+    "course": "MCV4U",
+    "unitId": "mcv4u-u3",
+    "lessonId": "mcv4u-e7",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{\\sin x-\\tan x}{x^3}$",
+    "answerLatex": "-\\frac{1}{2}",
+    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   }
 ]

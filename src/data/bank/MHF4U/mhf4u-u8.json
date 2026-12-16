@@ -36,18 +36,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51265"
   },
   {
-    "id": "openstax:e777f271f3f6a825",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u8",
-    "lessonId": "mhf4u-d71",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Given $f(x) = x^2+2x $ and $g(x) = 6-x^2$ find $f+g, f-g, fg $ and $\\frac{f}{g}$",
-    "answerLatex": "(f+g)(x) = 2x+6 \\text{ domain: } (-\\infty,\\infty) ,\\ (f-g)(x) = 2x^2+2x-6 \\text{ domain: } (-\\infty,\\infty) ,\\ (fg)(x) = -x^4-2x^3+6x^2+12x \\text{ domain: } (-\\infty,\\infty) ,\\ (\\frac{f}{g})(x) = \\frac{x^2+2x}{6-x^2} \\text{ domain: } (-\\infty,-\\sqrt{6})\\cup (-\\sqrt{6},\\sqrt{6})\\cup (\\sqrt{6},\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51265"
-  },
-  {
     "id": "openstax:2562d3c11ba23c11-mhf4u",
     "course": "MHF4U",
     "unitId": "mhf4u-u8",
@@ -72,18 +60,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51265"
   },
   {
-    "id": "openstax:877982b9c177e219",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u8",
-    "lessonId": "mhf4u-d71",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Given $f(x) = 2x^2+4x $ and $g(x) = \\frac{1}{2x}$ find $f+g, f-g, fg $ and $\\frac{f}{g}$",
-    "answerLatex": "(f+g)(x) = \\frac{4x^3+8x^2+1}{2x} \\text{ domain: } (-\\infty,0)\\cup (0,\\infty) ,\\ (f-g)(x) = \\frac{4x^3+8x^2-1}{2x} \\text{ domain: } (-\\infty,0)\\cup (0,\\infty) ,\\ (fg)(x) = x+2 \\text{ domain: } (-\\infty,0)\\cup (0,\\infty) ,\\ (\\frac{f}{g})(x) = 4x^3+8x^2 \\text{ domain: } (-\\infty,0)\\cup (0,\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51265"
-  },
-  {
     "id": "openstax:d6e35c4d5f7498fb-mhf4u",
     "course": "MHF4U",
     "unitId": "mhf4u-u8",
@@ -105,18 +81,6 @@
     "sourceType": "openstax",
     "promptLatex": "For $f(x) = \\frac{1}{x}$ and $g(x) = \\sqrt{x-1}$ write the domain of $(f\\circ g)(x)$ in interval notation.",
     "answerLatex": "(1,\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51265"
-  },
-  {
-    "id": "openstax:289390dab1131ae5",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u8",
-    "lessonId": "mhf4u-d71",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Given $f(x) = 3x^2$ and $g(x) = \\sqrt{x-5}$ find $f+g, f-g, fg $ and $\\frac{f}{g}$",
-    "answerLatex": "(f+g)(x) = 3x^2+\\sqrt{x-5} \\text{ domain: } [5,\\infty) ,\\ (f-g)(x) = 3x^2-\\sqrt{x-5} \\text{ domain: } [5,\\infty) ,\\ (fg)(x) = 3x^2\\sqrt{x-5} \\text{ domain: } [5,\\infty) ,\\ (\\frac{f}{g})(x) = \\frac{3x^2}{\\sqrt{x-5}} \\text{ domain: } (5,\\infty)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51265"
   },
   {

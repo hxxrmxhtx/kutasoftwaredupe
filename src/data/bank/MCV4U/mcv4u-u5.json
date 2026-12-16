@@ -720,18 +720,6 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53581"
   },
   {
-    "id": "openstax:07188b4d816c048a",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u5",
-    "lessonId": "mcv4u-e12",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "A tank contains $3$ kilograms of salt dissolved in $75$ liters of water. A salt solution of $0.4 \\text{kg salt/L}$ is pumped into the tank at a rate of $6 \\text{L/min}$ and is drained at the same rate. Solve for the salt concentration at time $t$ Assume the tank is well mixed at all times.",
-    "answerLatex": "\\text{Initial value problem: } \\frac{du}{dt} = 2.4-\\frac{2u}{25}, u(0) = 3 ,\\ \\text{Solution:} u(t) = 30-27e^{-2t/25} ,\\ \\text{Concentration: }30-27e^{-\\frac{2t}{25}}",
-    "attribution": "Calculus Volume 2, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-2/pages/m53704"
-  },
-  {
     "id": "openstax:5fa038aced26fa08",
     "course": "MCV4U",
     "unitId": "mcv4u-u5",

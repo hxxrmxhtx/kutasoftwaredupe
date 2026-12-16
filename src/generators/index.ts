@@ -35,6 +35,11 @@ import { discriminant } from "./mpm2d/discriminant";
 import { finiteDifferences, instantaneousRate } from "./mhf4u/ratesAndDifferences";
 import { combiningRules, motionProblems, derivativeExp, lines2dVector, lines2dScalar, ratesWithLimits } from "./mcv4u/calculusExtra";
 import { factorials, additiveCounting, subsets, pascal, circular, probabilityPermutations } from "./mdm4u/countingExtra";
+import { specialLines, countingIntro, travelProblems, natureOfRoots, numberGeometry, discriminantZeros, quadraticApplications, amplitudeShift, periodPhase } from "./thin/junior";
+import { powerFunctions, solvePolynomials, tangentGraph, logGraphs, changeOfBase, productFunctions, quotientFunctions } from "./thin/mhf4u";
+import { limits, increasingDecreasing, localExtremes, concavity, inflection, derivativeBx, derivativeSinCos, inverseTrigDerivatives, forces, projectionsWork, crossApplications, planeScalar, linePlane, distancePoint } from "./thin/mcv4u";
+import { countingPrinciple, likeObjects, vennDiagrams, conditionalProbability, probabilityCombinations, randomVariables, expectedValue, zScores, workingBackwards, linearRegression, residuals } from "./thin/mdm4u";
+import { permutationRestrictions, combinationConditions, tangentProblems, twoAngles, equationFromZeros, transformLines, numberOfSolutions, areaAmbiguous } from "./thin/extra";
 import { uniformDistribution, binomialDistribution, hypergeometricDistribution, normalDistribution } from "./mdm4u/distributions";
 
 /** Every procedural generator, keyed by lessonId. */
@@ -76,6 +81,12 @@ export const GENERATORS: Record<string, CheckedGenerator> = Object.fromEntries(
     combiningRules, motionProblems, derivativeExp, lines2dVector, lines2dScalar, ratesWithLimits,
     factorials, additiveCounting, subsets, pascal, circular, probabilityPermutations,
     uniformDistribution, binomialDistribution, hypergeometricDistribution, normalDistribution,
+    // Thin-lesson pass: lessons the banks covered too thinly to fill a sheet.
+    specialLines, countingIntro, travelProblems, natureOfRoots, numberGeometry, discriminantZeros, quadraticApplications, amplitudeShift, periodPhase,
+    powerFunctions, solvePolynomials, tangentGraph, logGraphs, changeOfBase, productFunctions, quotientFunctions,
+    limits, increasingDecreasing, localExtremes, concavity, inflection, derivativeBx, derivativeSinCos, inverseTrigDerivatives, forces, projectionsWork, crossApplications, planeScalar, linePlane, distancePoint,
+    permutationRestrictions, combinationConditions, tangentProblems, twoAngles, equationFromZeros, transformLines, numberOfSolutions, areaAmbiguous,
+    countingPrinciple, likeObjects, vennDiagrams, conditionalProbability, probabilityCombinations, randomVariables, expectedValue, zScores, workingBackwards, linearRegression, residuals,
     centralTendency,
   ].map((g) => [g.lessonId, g]),
 );

@@ -1572,18 +1572,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82538"
   },
   {
-    "id": "openstax:e2a05a6287faffd8",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u3",
-    "lessonId": "mhf4u-d25",
-    "difficulty": "spicy",
-    "ktca": "C",
-    "sourceType": "openstax",
-    "promptLatex": "Describe the local and end behavior of the functions: $f(x) = \\frac{2x^2-32}{6x^2+13x-5}$",
-    "answerLatex": "\\text{Local behavior: } x\\to {\\frac{1}{3}}^+,f(x)\\to -\\infty,x\\to {\\frac{1}{3}}^- ,\\ f(x)\\to \\infty,x\\to {-\\frac{5}{2}}^+,f(x)\\to \\infty,x\\to {-\\frac{5}{2}}^-,f(x)\\to -\\infty \\text{ End behavior: } x\\to \\pm \\infty, f(x)\\to \\frac{1}{3}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51279"
-  },
-  {
     "id": "openstax:580e7220e59bf863",
     "course": "MHF4U",
     "unitId": "mhf4u-u3",

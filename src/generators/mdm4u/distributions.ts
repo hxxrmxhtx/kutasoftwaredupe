@@ -85,7 +85,7 @@ export const hypergeometricDistribution = defineGenerator(meta("mdm4u-d33", "Hyp
     const ev = (n * a) / (a + b);
     return {
       ktca: "T",
-      promptLatex: `A committee of ${n} is chosen at random from ${a} teachers and ${b} students. Find the probability that exactly ${x} teachers are chosen (four decimal places), and the expected number of teachers.`,
+      promptLatex: `A committee of ${n} is chosen at random from ${a} teachers and ${b} students. Find the probability that exactly ${x} ${x === 1 ? "teacher is" : "teachers are"} chosen (four decimal places), and the expected number of teachers.`,
       answerLatex: `\\approx ${prob.toFixed(4)}, E(X) = ${formatFraction(n * a, a + b)}`,
       check: { kind: "all", checks: [
         { kind: "numeric", expr, expected: r4(prob), tol: TOL4 },

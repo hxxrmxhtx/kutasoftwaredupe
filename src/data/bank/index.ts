@@ -242,7 +242,6 @@ export const BANK_LESSONS: Record<string, string> = {
   "mhf4u-d67": "mhf4u-u7",
   "mhf4u-e14": "mhf4u-u7",
   "mhf4u-d70": "mhf4u-u8",
-  "mhf4u-d71": "mhf4u-u8",
   "mhf4u-d72": "mhf4u-u8",
   "mpm2d-d1": "mpm2d-u1",
   "mpm2d-d10": "mpm2d-u1",

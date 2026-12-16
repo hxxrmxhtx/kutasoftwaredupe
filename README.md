@@ -113,7 +113,7 @@ npm test
   read. JS-built pages render in headless Chrome (playwright-core, `render: true`). PDFs go through
   `scripts/scrape/pdf_extract.py` (pdfplumber). Real sources stay `enabled: false` until someone has checked the licence
   and terms of use.
-- **Current bank**: 5,439 items in 231 daily lessons. 5,361 come from OpenStax (Elementary Algebra 2e, Algebra and
+- **Current bank**: 5,397 items in 275 daily lessons. 5,319 come from OpenStax (Elementary Algebra 2e, Algebra and
   Trigonometry 2e, Intermediate Algebra 2e, Prealgebra 2e, Precalculus 2e, Calculus Volumes 1 to 3, Introductory
   Statistics 2e, Introductory Business Statistics 2e and others, all CC BY-NC-SA 4.0). 70 come from the WeBWorK OPL
   (CC BY-NC-SA 3.0) and 8 are hand-written. Each lesson is capped at 40 items. Validation rejects items that

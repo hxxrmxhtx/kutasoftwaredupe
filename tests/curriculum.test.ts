@@ -4,6 +4,7 @@ import { GENERATORS } from "@/generators";
 import { LESSON_SOURCES } from "@/generators/lessonSources";
 import { ensureBanks, generateProblem, lessonIsAvailable } from "@/engine/problemEngine";
 import { DIFFICULTIES } from "@/lib/types";
+import { buildWorksheet, DEFAULT_CONFIG } from "@/engine/worksheet";
 
 const lessons = CURRICULUM.flatMap((c) => c.units.flatMap((u) => u.lessons));
 
@@ -42,6 +43,25 @@ describe("Ontario course outline", () => {
         expect(p!.lessonId).toBe(l.id);
         expect(p!.course).toBe(LESSON_INDEX[l.id].course.code);
       }
+    }
+  });
+
+  it("a worksheet never repeats a question, even when a lesson runs out of different problems", { timeout: 120_000 }, async () => {
+    const available = lessons.filter((l) => lessonIsAvailable(l.id));
+    await ensureBanks(available.map((l) => l.id));
+    for (const l of available) {
+      for (const mode of ["daily", "tiered", "ktca"] as const) {
+        const items = buildWorksheet({ ...DEFAULT_CONFIG, mode }, [l.id], 7);
+        const prompts = items.map((i) => i.problem.promptLatex);
+        expect(new Set(prompts).size, `${l.id} ${mode}`).toBe(prompts.length);
+      }
+    }
+  });
+
+  it("generators carry the unit their lesson belongs to", () => {
+    for (const g of Object.values(GENERATORS)) {
+      const ref = LESSON_INDEX[g.lessonId];
+      if (ref) expect(g.unitId, g.lessonId).toBe(ref.unit.id);
     }
   });
 });
