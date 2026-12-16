@@ -96,18 +96,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49448"
   },
   {
-    "id": "openstax:81679fde2fc687be",
-    "course": "MDM4U",
-    "unitId": "mdm4u-u1",
-    "lessonId": "mdm4u-d5",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find the following numbers: \n\n- The number of permutations of 12 objects taken 3 at a time \n\n- The number of permutations of 8 objects taken 5 at a time \n\n- The number of permutations of 32 objects taken 2 at a time",
-    "answerLatex": "\\text{- } {}_{12}P_3 = \\frac{12!}{(12-3)!} = \\frac{12!}{9!} = \\frac{12\\times 11\\times 10\\times 9!}{9!} = 12\\times 11\\times 10 = 1,320 \\text{ - } {}_8P_5 = \\frac{8!}{(8-5)!} = \\frac{8\\times 7\\times 6\\times 5\\times 4\\times 3!}{3!} = 8\\times 7\\times 6\\times 5\\times 4 = 6,720 \\text{ - } {}_{32}P_2 = \\frac{32!}{(32-2)!} = \\frac{32\\times 31\\times 30!}{30!} = 32\\times 31 = 992",
-    "attribution": "Contemporary Mathematics, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/contemporary-mathematics/pages/m00086"
-  },
-  {
     "id": "openstax:5067017f393e8aaa",
     "course": "MDM4U",
     "unitId": "mdm4u-u1",

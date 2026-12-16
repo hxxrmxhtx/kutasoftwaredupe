@@ -60,18 +60,6 @@
     "attribution": "WeBWorK Open Problem Library, Rochester/setTrig07Identity/srw7_3_71.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setTrig07Identity/srw7_3_71.pg"
   },
   {
-    "id": "openstax:f950d0829e6de452-mhf4u",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d46",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Verify the identity $\\csc \\theta \\cos \\theta \\tan \\theta = 1$",
-    "answerLatex": "\\csc \\theta \\cos \\theta \\tan \\theta = (\\frac{1}{\\sin \\theta })\\cos \\theta (\\frac{\\sin \\theta }{\\cos \\theta }),\\ = \\frac{\\cos \\theta }{\\sin \\theta }(\\frac{\\sin \\theta }{\\cos \\theta }),\\ = \\frac{\\sin \\theta \\cos \\theta }{\\sin \\theta \\cos \\theta },\\ = 1",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
-  },
-  {
     "id": "openstax:d23f8c9f258bf36a",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
@@ -96,15 +84,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:709fafe27231935b",
+    "id": "openstax:9063d772e53d1512",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Write $\\tan \\frac{\\pi }{9}$ in terms of its cofunction.",
-    "answerLatex": "\\text{The cofunction of } \\tan \\theta = \\cot (\\frac{\\pi }{2}-\\theta) \\text{ Thus, } \\tan (\\frac{\\pi }{9}) = \\cot (\\frac{\\pi }{2}-\\frac{\\pi }{9}),\\ = \\cot (\\frac{9\\pi }{18}-\\frac{2\\pi }{18}),\\ = \\cot (\\frac{7\\pi }{18})",
+    "promptLatex": "Write $\\sin \\frac{\\pi }{7}$ in terms of its cofunction.",
+    "answerLatex": "\\cos (\\frac{5\\pi }{14})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
@@ -166,18 +154,6 @@
     "promptLatex": "Solve exactly on [0,2π): $2 \\sin (3\\theta) = 1$",
     "answerLatex": "\\frac{\\pi }{18},\\frac{5\\pi }{18},\\frac{13\\pi }{18},\\frac{17\\pi }{18},\\frac{25\\pi }{18},\\frac{29\\pi }{18}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
-    "id": "openstax:39491072061eebef-mhf4u",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d46",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Verify the identity $\\frac{{\\sin }^2\\theta -1}{\\tan \\theta \\sin \\theta -\\tan \\theta } = \\frac{\\sin \\theta +1}{\\tan \\theta }$",
-    "answerLatex": "\\frac{{\\sin }^2\\theta -1}{\\tan \\theta \\sin \\theta -\\tan \\theta } = \\frac{(\\sin \\theta +1)(\\sin \\theta -1)}{\\tan \\theta (\\sin \\theta -1)},\\ = \\frac{\\sin \\theta +1}{\\tan \\theta }",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
   },
   {
     "id": "openstax:14abd09cf28cc4dc-mhf4u",
@@ -252,27 +228,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:77c953793389d56a",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d42",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Show that $\\frac{\\cot \\theta }{\\csc \\theta } = \\cos \\theta$",
-    "answerLatex": "\\frac{\\cot \\theta }{\\csc \\theta } = \\frac{\\frac{\\cos \\theta }{\\sin \\theta }}{\\frac{1}{\\sin \\theta }},\\ = \\frac{\\cos \\theta }{\\sin \\theta }\\cdot \\frac{\\sin \\theta }{1},\\ = \\cos \\theta",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
-  },
-  {
-    "id": "openstax:83c79ca88a0dc5a0-mhf4u",
+    "id": "openstax:6f9c750a707428e7-mhf4u",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d46",
     "difficulty": "spicy",
-    "ktca": "C",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "After examining the reciprocal identity for $\\sec t$ explain why the function is undefined at certain points.",
-    "answerLatex": "\\text{When } \\cos t = 0 \\text{ then } \\sec t = \\frac{1}{0} \\text{ which is undefined}",
+    "promptLatex": "Prove or disprove the identity: ${\\csc }^2x(1+{\\sin }^2x) = {\\cot }^2x$",
+    "answerLatex": "\\text{False}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
   },
   {
@@ -348,6 +312,18 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
+    "id": "openstax:7dc1ffc026270758",
+    "course": "MHF4U",
+    "unitId": "mhf4u-u5",
+    "lessonId": "mhf4u-d42",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Find all solutions exactly that exist on the interval [ 0,2π ): $2 \\sin \\theta = -1$",
+    "answerLatex": "\\frac{7\\pi }{6},\\frac{11\\pi }{6}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
+  },
+  {
     "id": "openstax:3053e85b9a9144b9-mhf4u",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
@@ -372,15 +348,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:9063d772e53d1512",
+    "id": "openstax:8834ccf33a8e1fb5",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Write $\\sin \\frac{\\pi }{7}$ in terms of its cofunction.",
-    "answerLatex": "\\cos (\\frac{5\\pi }{14})",
+    "promptLatex": "Verify the identity: $\\tan (\\pi -\\theta) = -\\tan \\theta$",
+    "answerLatex": "\\tan (\\pi -\\theta) = \\frac{\\tan (\\pi)-\\tan \\theta }{1+\\tan (\\pi)\\tan \\theta },\\ = \\frac{0-\\tan \\theta }{1+0\\cdot \\tan \\theta },\\ = -\\tan \\theta",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
@@ -444,18 +420,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:3dab0dd58663b9a6-mhf4u",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d46",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use algebraic techniques to verify the identity: $\\frac{\\cos \\theta }{1+\\sin \\theta } = \\frac{1-\\sin \\theta }{\\cos \\theta }$ \n\n(Hint: Multiply the numerator and denominator on the left side by $1-\\sin \\theta.)$",
-    "answerLatex": "\\frac{\\cos \\theta }{1+\\sin \\theta }(\\frac{1-\\sin \\theta }{1-\\sin \\theta }) = \\frac{\\cos \\theta (1-\\sin \\theta)}{1-{\\sin }^2\\theta },\\ = \\frac{\\cos \\theta (1-\\sin \\theta)}{{\\cos }^2\\theta },\\ = \\frac{1-\\sin \\theta }{\\cos \\theta }",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
-  },
-  {
     "id": "openstax:eae2e3f609d766e6-mhf4u",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
@@ -516,14 +480,14 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:6f9c750a707428e7-mhf4u",
+    "id": "openstax:ab252ba1ff2fd9e7-mhf4u",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d46",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove or disprove the identity: ${\\csc }^2x(1+{\\sin }^2x) = {\\cot }^2x$",
+    "promptLatex": "Prove or disprove the identity: $\\frac{\\tan x}{\\sec x}\\sin (-x) = {\\cos }^2x$",
     "answerLatex": "\\text{False}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
   },
@@ -540,28 +504,28 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:7025bb33a855a9b3",
+    "id": "openstax:575b64270455f1a9",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d45",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the given identity: $\\frac{\\sin (2\\theta)}{1+\\cos (2\\theta)}{\\tan }^2\\theta = {\\tan }^3 \\theta$",
-    "answerLatex": "\\frac{\\sin (2\\theta)}{1+\\cos (2\\theta)}{\\tan }^2\\theta = \\frac{2\\sin (\\theta)\\cos (\\theta)}{1+{\\cos }^2\\theta -{\\sin }^2\\theta }{\\tan }^2\\theta =,\\ \\frac{2\\sin (\\theta)\\cos (\\theta)}{2{\\cos }^2\\theta }{\\tan }^2\\theta = \\frac{\\sin (\\theta)}{\\cos \\theta }{\\tan }^2\\theta =,\\ \\tan (\\theta){\\tan }^2\\theta = {\\tan }^3 \\theta",
+    "promptLatex": "Prove the identities: $\\tan (2x) = \\frac{2 \\sin x \\cos x}{2{\\cos }^2x-1}$",
+    "answerLatex": "\\frac{2\\sin x\\cos x}{2{\\cos }^2x-1} = \\frac{\\sin (2x)}{\\cos (2x)} = \\tan (2x)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
   {
-    "id": "openstax:81c0d162dd6b57c9",
+    "id": "openstax:d5bb85e777813587",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the identities: $\\cos (16x) = ({\\cos }^2(4x)-{\\sin }^2(4x)-\\sin (8x))({\\cos }^2(4x)-{\\sin }^2(4x)+\\sin (8x))$",
-    "answerLatex": "({\\cos }^2(4x)-{\\sin }^2(4x)-\\sin (8x))({\\cos }^2(4x)-{\\sin }^2(4x)+\\sin (8x)) =,\\ = (\\cos (8x)-\\sin (8x))(\\cos (8x)+\\sin (8x)),\\ = {\\cos }^2(8x)-{\\sin }^2(8x),\\ = \\cos (16x)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
+    "promptLatex": "Prove the identity: $\\sin x+\\sin (3x) = 4 \\sin x {\\cos }^2x$",
+    "answerLatex": "\\sin x+\\sin (3x) = 2 \\sin (\\frac{4x}{2})\\cos (-\\frac{2x}{2}) =,\\ 2 \\sin (2x)\\cos x = 2(2 \\sin x \\cos x)\\cos x =,\\ 4 \\sin x {\\cos }^2 x",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
     "id": "openstax:cf8a741580e97a8b",
@@ -576,15 +540,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:8833b1797dc5c689",
+    "id": "openstax:5683aec7c58be585",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d42",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Find all solutions exactly that exist on the interval [ 0,2π ): ${\\csc }^2t = 3$",
-    "answerLatex": "{\\sin }^{-1}(\\frac{\\sqrt{3}}{3}) , \\pi -{\\sin }^{-1}(\\frac{\\sqrt{3}}{3}) , \\pi +{\\sin }^{-1}(\\frac{\\sqrt{3}}{3}) , 2\\pi -{\\sin }^{-1}(\\frac{\\sqrt{3}}{3})",
+    "promptLatex": "Find all solutions exactly that exist on the interval [ 0,2π ): $9 \\sin \\omega -2 = 4 {\\sin }^2\\omega$",
+    "answerLatex": "{\\sin }^{-1}(\\frac{1}{4}),\\pi -{\\sin }^{-1}(\\frac{1}{4})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
@@ -624,15 +588,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:8834ccf33a8e1fb5",
+    "id": "openstax:48f518e9b96d1044",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Verify the identity: $\\tan (\\pi -\\theta) = -\\tan \\theta$",
-    "answerLatex": "\\tan (\\pi -\\theta) = \\frac{\\tan (\\pi)-\\tan \\theta }{1+\\tan (\\pi)\\tan \\theta },\\ = \\frac{0-\\tan \\theta }{1+0\\cdot \\tan \\theta },\\ = -\\tan \\theta",
+    "promptLatex": "Rewrite in terms of sinx and cosx: $\\sin (x-\\frac{3\\pi }{4})$",
+    "answerLatex": "-\\frac{\\sqrt{2}}{2}\\sin x-\\frac{\\sqrt{2}}{2}\\cos x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
@@ -696,18 +660,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:cf5b31faea55df3e",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the values of the six trigonometric functions if the conditions provided hold: $\\cos (2\\theta) = \\frac{3}{5}$ and $90^\\circ \\leq \\theta \\leq 180^\\circ$",
-    "answerLatex": "\\cos \\theta = -\\frac{2\\sqrt{5}}{5},\\sin \\theta = \\frac{\\sqrt{5}}{5},\\tan \\theta = -\\frac{1}{2},\\csc \\theta = \\sqrt{5},\\sec \\theta = -\\frac{\\sqrt{5}}{2},\\cot \\theta = -2",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
-  },
-  {
     "id": "openstax:d7a9ad3ec573387b",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
@@ -717,6 +669,18 @@
     "sourceType": "openstax",
     "promptLatex": "Algebraically determine all solutions of the trigonometric equation exactly, then verify the results by graphing the equation and finding the zeros. Use an interval of [0,2π): $2 {\\tan }^2x+7 \\tan x+6 = 0$",
     "answerLatex": "\\pi +{\\tan }^{-1}(-2) , \\pi +{\\tan }^{-1}(-\\frac{3}{2}) , 2\\pi +{\\tan }^{-1}(-2) , 2\\pi +{\\tan }^{-1}(-\\frac{3}{2})",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
+  },
+  {
+    "id": "openstax:6067115c984f7ad8",
+    "course": "MHF4U",
+    "unitId": "mhf4u-u5",
+    "lessonId": "mhf4u-d45",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find $\\sin (2\\theta),\\cos (2\\theta)$ and $\\tan (2\\theta)$ given $\\sec \\theta = -\\frac{5}{3}$ and $\\theta $ is in the interval $[\\frac{\\pi }{2},\\pi ]$",
+    "answerLatex": "-\\frac{24}{25},-\\frac{7}{25},\\frac{24}{7}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
@@ -732,51 +696,27 @@
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49399"
   },
   {
-    "id": "openstax:ab252ba1ff2fd9e7-mhf4u",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d46",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove or disprove the identity: $\\frac{\\tan x}{\\sec x}\\sin (-x) = {\\cos }^2x$",
-    "answerLatex": "\\text{False}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
-  },
-  {
-    "id": "openstax:6fe4bb07490f20ce",
+    "id": "openstax:7e3ebdc04a13e465",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the identities provided: $\\frac{\\cos (x+h)-\\cos x}{h} = \\cos x\\frac{\\cos h-1}{h}-\\sin x\\frac{\\sin h}{h}$",
-    "answerLatex": "\\frac{\\cos (x+h)-\\cos x}{h} =,\\ \\frac{\\cos x\\text{cosh}-\\sin x\\text{sinh}-\\cos x}{h} =,\\ \\frac{\\cos x(\\text{cosh}-1)-\\sin x\\text{sinh}}{h} = \\cos x\\frac{\\cos h-1}{h}-\\sin x\\frac{\\sin h}{h}",
+    "promptLatex": "Prove or disprove the statements: $\\tan (u-v) = \\frac{\\tan u-\\tan v}{1+\\tan u \\tan v}$",
+    "answerLatex": "\\text{True}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:eca10a3a8e298678",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identities: $\\sin (2x) = \\frac{2 \\tan x}{1+{\\tan }^2x}$",
-    "answerLatex": "\\frac{2\\tan x}{1+{\\tan }^2x} = \\frac{\\frac{2\\sin x}{\\cos x}}{1+\\frac{{\\sin }^2x}{{\\cos }^2x}} = \\frac{\\frac{2\\sin x}{\\cos x}}{\\frac{{\\cos }^2x+{\\sin }^2x}{{\\cos }^2x}} =,\\ \\frac{2\\sin x}{\\cos x}. \\frac{{\\cos }^2x}{1} = 2 \\sin x \\cos x = \\sin (2 x)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
-  },
-  {
-    "id": "openstax:d5bb85e777813587",
+    "id": "openstax:92b8dfb53478488d",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $\\sin x+\\sin (3x) = 4 \\sin x {\\cos }^2x$",
-    "answerLatex": "\\sin x+\\sin (3x) = 2 \\sin (\\frac{4x}{2})\\cos (-\\frac{2x}{2}) =,\\ 2 \\sin (2x)\\cos x = 2(2 \\sin x \\cos x)\\cos x =,\\ 4 \\sin x {\\cos }^2 x",
+    "promptLatex": "Prove the identity: $\\frac{\\cos (3x)+\\cos x}{\\cos (3x)-\\cos x} = -\\cot (2x)\\cot x$",
+    "answerLatex": "\\frac{\\cos (3x)+\\cos x}{\\cos (3x)-\\cos x} = \\frac{2 \\cos (2x)\\cos x}{-2 \\sin (2x)\\sin x} = -\\cot (2x)\\cot x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -792,15 +732,27 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:7dc1ffc026270758",
+    "id": "openstax:afd210d45c06b8ad",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d42",
     "difficulty": "spicy",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Determine if the given identities are equivalent: ${\\sin }^2x+{\\sec }^2x-1 = \\frac{(1-{\\cos }^2x)(1+{\\cos }^2x)}{{\\cos }^2x}$",
+    "answerLatex": "\\text{Yes}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
+  },
+  {
+    "id": "openstax:0675e92786df7179",
+    "course": "MHF4U",
+    "unitId": "mhf4u-u5",
+    "lessonId": "mhf4u-d45",
+    "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Find all solutions exactly that exist on the interval [ 0,2π ): $2 \\sin \\theta = -1$",
-    "answerLatex": "\\frac{7\\pi }{6},\\frac{11\\pi }{6}",
+    "promptLatex": "Prove the identity: $\\cot x \\cos (2x) = -\\sin (2x)+\\cot x$",
+    "answerLatex": "\\cot x\\cos (2x) = \\cot x(1-2{\\sin }^2x),\\ = \\cot x-\\frac{\\cos x}{\\sin x}(2){\\sin }^2x,\\ = -2\\sin x\\cos x+\\cot x,\\ = -\\sin (2x)+\\cot x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
@@ -828,15 +780,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:48f518e9b96d1044",
+    "id": "openstax:e81ce26f545c57dd",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite in terms of sinx and cosx: $\\sin (x-\\frac{3\\pi }{4})$",
-    "answerLatex": "-\\frac{\\sqrt{2}}{2}\\sin x-\\frac{\\sqrt{2}}{2}\\cos x",
+    "promptLatex": "Rewrite in terms of sinx and cosx: $\\cos (x+\\frac{2\\pi }{3})$",
+    "answerLatex": "-\\frac{1}{2}\\cos x-\\frac{\\sqrt{3}}{2}\\sin x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
@@ -900,18 +852,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:6067115c984f7ad8",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find $\\sin (2\\theta),\\cos (2\\theta)$ and $\\tan (2\\theta)$ given $\\sec \\theta = -\\frac{5}{3}$ and $\\theta $ is in the interval $[\\frac{\\pi }{2},\\pi ]$",
-    "answerLatex": "-\\frac{24}{25},-\\frac{7}{25},\\frac{24}{7}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
     "id": "openstax:f8a3262c1f2f26ee",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
@@ -924,51 +864,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:3e2ebd0cb9bc5454-mhf4u",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d46",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Determine whether the identity is true or false. If false, find an appropriate equivalent expression: $3 {\\sin }^2\\theta +4 {\\cos }^2\\theta = 3+{\\cos }^2\\theta$",
-    "answerLatex": "\\text{True } 3 {\\sin }^2\\theta +4 {\\cos }^2\\theta = 3 {\\sin }^2\\theta +3 {\\cos }^2\\theta +{\\cos }^2\\theta = 3({\\sin }^2\\theta +{\\cos }^2\\theta)+{\\cos }^2\\theta = 3+{\\cos }^2\\theta",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51288"
-  },
-  {
-    "id": "openstax:7e3ebdc04a13e465",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d43",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove or disprove the statements: $\\tan (u-v) = \\frac{\\tan u-\\tan v}{1+\\tan u \\tan v}$",
-    "answerLatex": "\\text{True}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
-  },
-  {
-    "id": "openstax:575b64270455f1a9",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identities: $\\tan (2x) = \\frac{2 \\sin x \\cos x}{2{\\cos }^2x-1}$",
-    "answerLatex": "\\frac{2\\sin x\\cos x}{2{\\cos }^2x-1} = \\frac{\\sin (2x)}{\\cos (2x)} = \\tan (2x)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
-  },
-  {
-    "id": "openstax:2934fa30f23f0534",
+    "id": "openstax:6b6b61d6a6f9c791",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $2 \\tan x \\cos (3x) = \\sec x(\\sin (4x)-\\sin (2x))$",
-    "answerLatex": "2 \\tan x \\cos (3x) = \\frac{2 \\sin x \\cos (3x)}{\\cos x} = \\frac{2(.5(\\sin (4x)-\\sin (2x)))}{\\cos x} =,\\ \\frac{1}{\\cos x} (\\sin (4x)-\\sin (2x)) = \\sec x (\\sin (4x)-\\sin (2x))",
+    "promptLatex": "Prove the identity: $\\frac{\\cos (2y)-\\cos (4y)}{\\sin (2y)+\\sin (4y)} = \\tan y$",
+    "answerLatex": "\\frac{\\cos (2y)-\\cos (4y)}{\\sin (2y)+\\sin (4y)} = -\\frac{2 \\sin (3y)\\sin (-y)}{2 \\sin (3y)\\cos y} =,\\ \\frac{2 \\sin (3y)\\sin (y)}{2 \\sin (3y)\\cos y} = \\tan y",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -984,16 +888,16 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:5683aec7c58be585",
+    "id": "openstax:8833b1797dc5c689",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d42",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Find all solutions exactly that exist on the interval [ 0,2π ): $9 \\sin \\omega -2 = 4 {\\sin }^2\\omega$",
-    "answerLatex": "{\\sin }^{-1}(\\frac{1}{4}),\\pi -{\\sin }^{-1}(\\frac{1}{4})",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
+    "promptLatex": "Find all solutions exactly that exist on the interval [ 0,2π ): ${\\csc }^2t = 3$",
+    "answerLatex": "{\\sin }^{-1}(\\frac{\\sqrt{3}}{3}),\\pi -{\\sin }^{-1}(\\frac{\\sqrt{3}}{3}),\\pi +{\\sin }^{-1}(\\frac{\\sqrt{3}}{3}),2\\pi -{\\sin }^{-1}(\\frac{\\sqrt{3}}{3})",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49399"
   },
   {
     "id": "openstax:87c43b5aa4911ef4-mhf4u",
@@ -1020,15 +924,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:e81ce26f545c57dd",
+    "id": "openstax:cc04945859ab02d3",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite in terms of sinx and cosx: $\\cos (x+\\frac{2\\pi }{3})$",
-    "answerLatex": "-\\frac{1}{2}\\cos x-\\frac{\\sqrt{3}}{2}\\sin x",
+    "promptLatex": "Simplify the given expression: $\\sec (\\frac{\\pi }{2}-\\theta)$",
+    "answerLatex": "\\csc \\theta",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
@@ -1092,39 +996,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:abd76565eb263730",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the values of the six trigonometric functions if the conditions provided hold: $\\cos (2\\theta) = \\frac{3}{5}$ and ${90}^{\\circ }\\leq \\theta \\leq {180}^{\\circ }$",
-    "answerLatex": "\\cos \\theta = -\\frac{2\\sqrt{5}}{5},\\sin \\theta = \\frac{\\sqrt{5}}{5},\\tan \\theta = -\\frac{1}{2},\\csc \\theta = \\sqrt{5},\\sec \\theta = -\\frac{\\sqrt{5}}{2},\\cot \\theta = -2",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49396"
-  },
-  {
-    "id": "openstax:2b2b78c6b66c6d14",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identities: $\\sin (3x) = 3 \\sin x{\\cos }^2x-{\\sin }^3x$",
-    "answerLatex": "\\sin (x+2x) = \\sin x\\cos (2x)+\\sin (2x)\\cos x,\\ = \\sin x({\\cos }^2x-{\\sin }^2x)+2\\sin x\\cos x\\cos x,\\ = \\sin x{\\cos }^2x-{\\sin }^3x+2\\sin x{\\cos }^2x,\\ = 3\\sin x{\\cos }^2x-{\\sin }^3x",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
-  },
-  {
-    "id": "openstax:92b8dfb53478488d",
+    "id": "openstax:4092ea3a757decd1",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $\\frac{\\cos (3x)+\\cos x}{\\cos (3x)-\\cos x} = -\\cot (2x)\\cot x$",
-    "answerLatex": "\\frac{\\cos (3x)+\\cos x}{\\cos (3x)-\\cos x} = \\frac{2 \\cos (2x)\\cos x}{-2 \\sin (2x)\\sin x} = -\\cot (2x)\\cot x",
+    "promptLatex": "Prove the identity: $\\cos x-\\cos (3x) = 4 {\\sin }^2x\\cos x$",
+    "answerLatex": "\\cos x - \\cos (3x) = - 2 \\sin (2 x) \\sin (- x) =,\\ 2 (2 \\sin x \\cos x) \\sin x = 4 {\\sin }^2 x \\cos x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1140,18 +1020,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
-    "id": "openstax:afd210d45c06b8ad",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d42",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Determine if the given identities are equivalent: ${\\sin }^2x+{\\sec }^2x-1 = \\frac{(1-{\\cos }^2x)(1+{\\cos }^2x)}{{\\cos }^2x}$",
-    "answerLatex": "\\text{Yes}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
     "id": "openstax:88826d9def48da6c",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
@@ -1164,15 +1032,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
-    "id": "openstax:cc04945859ab02d3",
+    "id": "openstax:511ee376f7a8ed9b",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-d43",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify the given expression: $\\sec (\\frac{\\pi }{2}-\\theta)$",
-    "answerLatex": "\\csc \\theta",
+    "promptLatex": "Simplify the given expression: $\\tan (\\frac{\\pi }{2}-x)$",
+    "answerLatex": "\\cot x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
@@ -1260,15 +1128,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
   {
-    "id": "openstax:6b6b61d6a6f9c791",
+    "id": "openstax:86cabe38c649c72b",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $\\frac{\\cos (2y)-\\cos (4y)}{\\sin (2y)+\\sin (4y)} = \\tan y$",
-    "answerLatex": "\\frac{\\cos (2y)-\\cos (4y)}{\\sin (2y)+\\sin (4y)} = -\\frac{2 \\sin (3y)\\sin (-y)}{2 \\sin (3y)\\cos y} =,\\ \\frac{2 \\sin (3y)\\sin (y)}{2 \\sin (3y)\\cos y} = \\tan y",
+    "promptLatex": "Prove the identity: $\\tan (\\frac{\\pi }{4}-t) = \\frac{1-\\tan t}{1+\\tan t}$",
+    "answerLatex": "\\tan (\\frac{\\pi }{4}-t) = \\frac{\\tan (\\frac{\\pi }{4})-\\tan t}{1+\\tan (\\frac{\\pi }{4})\\tan (t)} = \\frac{1-\\tan t}{1+\\tan t}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1282,30 +1150,6 @@
     "promptLatex": "Find all solutions exactly to the equations on the interval [0,2π): ${\\sin }^2x(1-{\\sin }^2x)+{\\cos }^2x(1-{\\sin }^2x) = 0$",
     "answerLatex": "\\frac{\\pi }{2},\\frac{3\\pi }{2}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
-    "id": "openstax:0675e92786df7179",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $\\cot x \\cos (2x) = -\\sin (2x)+\\cot x$",
-    "answerLatex": "\\cot x\\cos (2x) = \\cot x(1-2{\\sin }^2x),\\ = \\cot x-\\frac{\\cos x}{\\sin x}(2){\\sin }^2x,\\ = -2\\sin x\\cos x+\\cot x,\\ = -\\sin (2x)+\\cot x",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
-    "id": "openstax:511ee376f7a8ed9b",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d43",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Simplify the given expression: $\\tan (\\frac{\\pi }{2}-x)$",
-    "answerLatex": "\\cot x",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51289"
   },
   {
     "id": "openstax:87838bc84a00246f",
@@ -1356,27 +1200,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
   {
-    "id": "openstax:aa0af8b8c0ae8568",
+    "id": "openstax:b7c01c661f82fcf7",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Verify the identity $\\tan \\theta \\cot \\theta -{\\cos }^2\\theta = {\\sin }^2\\theta$",
-    "answerLatex": "\\tan \\theta \\cot \\theta -{\\cos }^2\\theta = (\\frac{\\sin \\theta }{\\cos \\theta })(\\frac{\\cos \\theta }{\\sin \\theta })-{\\cos }^2\\theta,\\ = 1-{\\cos }^2\\theta,\\ = {\\sin }^2\\theta",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
-  },
-  {
-    "id": "openstax:4092ea3a757decd1",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-e9",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $\\cos x-\\cos (3x) = 4 {\\sin }^2x\\cos x$",
-    "answerLatex": "\\cos x - \\cos (3x) = - 2 \\sin (2 x) \\sin (- x) =,\\ 2 (2 \\sin x \\cos x) \\sin x = 4 {\\sin }^2 x \\cos x",
+    "promptLatex": "Evaluate the product for the following using a sum or difference of two functions. Evaluate exactly: $\\sin (-345^\\circ)\\sin (-15^\\circ)$",
+    "answerLatex": "\\frac{1}{4}(\\sqrt{3}-2)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1390,18 +1222,6 @@
     "promptLatex": "Find all exact solutions on the interval [ 0,2π ): $2 {\\sin }^2x-\\sin x = 0$",
     "answerLatex": "0,\\frac{\\pi }{6},\\frac{5\\pi }{6},\\pi",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
-    "id": "openstax:b0f0222755cd3ca3",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-d45",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identity given: $\\frac{1+\\cos (2\\theta)}{\\sin (2\\theta)}{\\tan }^2\\theta = \\tan \\theta$",
-    "answerLatex": "\\frac{\\sin (2\\theta)}{1+\\cos (2\\theta)} {\\tan }^2 \\theta = \\frac{2\\sin (\\theta)\\cos (\\theta)}{1+{\\cos }^2\\theta -{\\sin }^2\\theta } {\\tan }^2 \\theta =,\\ \\frac{2\\sin (\\theta)\\cos (\\theta)}{2{\\cos }^2\\theta } {\\tan }^2 \\theta = \\frac{\\sin (\\theta)}{\\cos \\theta } {\\tan }^2 \\theta =,\\ \\tan \\theta {\\tan }^2 \\theta = {\\tan }^3 \\theta",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49396"
   },
   {
     "id": "openstax:7e9353537a93436a",
@@ -1452,27 +1272,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
   {
-    "id": "openstax:b7c01c661f82fcf7",
+    "id": "openstax:bb5d7e9a2d2c8cbd",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the product for the following using a sum or difference of two functions. Evaluate exactly: $\\sin (-345^\\circ)\\sin (-15^\\circ)$",
-    "answerLatex": "\\frac{1}{4}(\\sqrt{3}-2)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
-  },
-  {
-    "id": "openstax:86cabe38c649c72b",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u5",
-    "lessonId": "mhf4u-e9",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Prove the identity: $\\tan (\\frac{\\pi }{4}-t) = \\frac{1-\\tan t}{1+\\tan t}$",
-    "answerLatex": "\\tan (\\frac{\\pi }{4}-t) = \\frac{\\tan (\\frac{\\pi }{4})-\\tan t}{1+\\tan (\\frac{\\pi }{4})\\tan (t)} = \\frac{1-\\tan t}{1+\\tan t}",
+    "promptLatex": "Evaluate the product for the following using a sum or difference of two functions. Evaluate exactly: $\\sin (-45^\\circ)\\sin (-15^\\circ)$",
+    "answerLatex": "\\frac{1}{4}(\\sqrt{3}-1)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1524,15 +1332,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
   {
-    "id": "openstax:bb5d7e9a2d2c8cbd",
+    "id": "openstax:0bcad24ac0d41eb6",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the product for the following using a sum or difference of two functions. Evaluate exactly: $\\sin (-45^\\circ)\\sin (-15^\\circ)$",
-    "answerLatex": "\\frac{1}{4}(\\sqrt{3}-1)",
+    "promptLatex": "Rewrite the sum as a product of two functions. Leave in terms of sine and cosine: $\\sin (-1^\\circ)+\\sin (-2^\\circ)$",
+    "answerLatex": "2 \\sin (-1.5^\\circ)\\cos (0.5^\\circ)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1584,15 +1392,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
   {
-    "id": "openstax:0bcad24ac0d41eb6",
+    "id": "openstax:afbccc2dce21e1c2",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
-    "ktca": "K",
+    "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite the sum as a product of two functions. Leave in terms of sine and cosine: $\\sin (-1^\\circ)+\\sin (-2^\\circ)$",
-    "answerLatex": "2 \\sin (-1.5^\\circ)\\cos (0.5^\\circ)",
+    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos (58^\\circ)+\\cos (12^\\circ)$",
+    "answerLatex": "2 \\cos (35^\\circ)\\cos (23^\\circ),1.5081",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1644,15 +1452,15 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
   {
-    "id": "openstax:afbccc2dce21e1c2",
+    "id": "openstax:07f1b32015f7cad6",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos (58^\\circ)+\\cos (12^\\circ)$",
-    "answerLatex": "2 \\cos (35^\\circ)\\cos (23^\\circ),1.5081",
+    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos (44^\\circ)-\\cos (22^\\circ)$",
+    "answerLatex": "-2 \\sin (33^\\circ)\\sin (11^\\circ),-0.2078",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1668,15 +1476,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
   {
-    "id": "openstax:07f1b32015f7cad6",
+    "id": "openstax:687516632900d46e",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos (44^\\circ)-\\cos (22^\\circ)$",
-    "answerLatex": "-2 \\sin (33^\\circ)\\sin (11^\\circ),-0.2078",
+    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\sin (-14^\\circ)\\sin (85^\\circ)$",
+    "answerLatex": "\\frac{1}{2}(\\cos (99^\\circ)-\\cos (71^\\circ)),-0.2410",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
@@ -1692,16 +1500,16 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
   {
-    "id": "openstax:687516632900d46e",
+    "id": "openstax:ef113f385abdadc0",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
-    "ktca": "A",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\sin (-14^\\circ)\\sin (85^\\circ)$",
-    "answerLatex": "\\frac{1}{2}(\\cos (99^\\circ)-\\cos (71^\\circ)),-0.2410",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
+    "promptLatex": "Use to find the desired quantities: $\\sin (\\frac{\\beta }{2}),\\cos (\\frac{\\beta }{2}),\\tan (\\frac{\\beta }{2}),\\sin (\\frac{\\alpha }{2}),\\cos (\\frac{\\alpha }{2}),\\text{and }\\tan (\\frac{\\alpha }{2})$",
+    "answerLatex": "\\frac{\\sqrt{2}}{10},\\frac{7\\sqrt{2}}{10},\\frac{1}{7},\\frac{3}{5},\\frac{4}{5},\\frac{3}{4}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
     "id": "openstax:8232be1eb8bf6457",
@@ -1716,16 +1524,16 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
   {
-    "id": "openstax:ef113f385abdadc0",
+    "id": "openstax:c07b7fddd96004dc",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
-    "ktca": "K",
+    "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Use to find the desired quantities: $\\sin (\\frac{\\beta }{2}),\\cos (\\frac{\\beta }{2}),\\tan (\\frac{\\beta }{2}),\\sin (\\frac{\\alpha }{2}),\\cos (\\frac{\\alpha }{2}),\\text{and }\\tan (\\frac{\\alpha }{2})$",
-    "answerLatex": "\\frac{\\sqrt{2}}{10},\\frac{7\\sqrt{2}}{10},\\frac{1}{7},\\frac{3}{5},\\frac{4}{5},\\frac{3}{4}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
+    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos ({58}^{\\circ })+\\cos ({12}^{\\circ })$",
+    "answerLatex": "2 \\cos ({35}^{\\circ })\\cos ({23}^{\\circ }),1.5081",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49397"
   },
   {
     "id": "openstax:0ae3fa36a44e7e54",
@@ -1740,15 +1548,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
-    "id": "openstax:c07b7fddd96004dc",
+    "id": "openstax:465ab0e41d840102",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos ({58}^{\\circ })+\\cos ({12}^{\\circ })$",
-    "answerLatex": "2 \\cos ({35}^{\\circ })\\cos ({23}^{\\circ }),1.5081",
+    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos ({44}^{\\circ })-\\cos ({22}^{\\circ })$",
+    "answerLatex": "-2 \\sin ({33}^{\\circ })\\sin ({11}^{\\circ }), -0.2078",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49397"
   },
   {
@@ -1764,15 +1572,39 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   },
   {
-    "id": "openstax:465ab0e41d840102",
+    "id": "openstax:c3fdbb7d7fe7e03c",
     "course": "MHF4U",
     "unitId": "mhf4u-u5",
     "lessonId": "mhf4u-e9",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\cos ({44}^{\\circ })-\\cos ({22}^{\\circ })$",
-    "answerLatex": "-2 \\sin ({33}^{\\circ })\\sin ({11}^{\\circ }), -0.2078",
+    "promptLatex": "Rewrite the sum as a product of two functions or the product as a sum of two functions. Give your answer in terms of sines and cosines. Then evaluate the final answer numerically, rounded to four decimal places: $\\sin (-{14}^{\\circ })\\sin ({85}^{\\circ })$",
+    "answerLatex": "\\frac{1}{2}(\\cos ({99}^{\\circ })-\\cos ({71}^{\\circ })), -0.2410",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49397"
+  },
+  {
+    "id": "openstax:bb9061b2e1c723df",
+    "course": "MHF4U",
+    "unitId": "mhf4u-u5",
+    "lessonId": "mhf4u-e9",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use the product-to-sum formula to evaluate $\\cos \\frac{11\\pi }{12} \\cos \\frac{\\pi }{12}$",
+    "answerLatex": "\\frac{-2-\\sqrt{3}}{4}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
+  },
+  {
+    "id": "openstax:a6b1b4bb60408212",
+    "course": "MHF4U",
+    "unitId": "mhf4u-u5",
+    "lessonId": "mhf4u-e9",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use the sum-to-product formula to write the sum as a product: $\\sin (3\\theta)+\\sin (\\theta)$",
+    "answerLatex": "2\\sin (2\\theta)\\cos (\\theta)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51291"
   }
 ]

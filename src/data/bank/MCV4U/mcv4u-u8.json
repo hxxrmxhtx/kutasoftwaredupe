@@ -108,15 +108,15 @@
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53897"
   },
   {
-    "id": "openstax:fe48f4942afd8588",
+    "id": "openstax:06daa35b3d28c26e",
     "course": "MCV4U",
     "unitId": "mcv4u-u8",
     "lessonId": "mcv4u-d68",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Points P and Q are given. Let L be the line passing through points P and Q: $P(-3,5,9)$ $Q(4,-7,2)$",
-    "answerLatex": "\\text{a. } r = [-3,5,9]+t[7,-12,-7] ,\\ t\\in ℝ \\text{ b. } x = -3+7t,y = 5-12t,z = 9-7t ,\\ t\\in ℝ \\text{ c. } \\frac{x+3}{7} = \\frac{y-5}{-12} = \\frac{z-9}{-7} \\text{ d. } x = -3+7t,y = 5-12t,z = 9-7t ,\\ t\\in [0,1]",
+    "promptLatex": "Point P and vector v are given. Let L be the line passing through point P with direction v: $P(1,-2,3)$ $v = [1,2,3]$",
+    "answerLatex": "\\text{a. } x = 1+t,y = -2+2t,z = 3+3t ,\\ t\\in ℝ \\text{ b. } \\frac{x-1}{1} = \\frac{y+2}{2} = \\frac{z-3}{3} \\text{ c. } (0,-4,0)",
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53870"
   },
   {
@@ -142,30 +142,6 @@
     "promptLatex": "Find an equation of the sphere in standard form that satisfies the given conditions: Diameter $PQ $ where $P(-1,5,7)$ and $Q(-5,2,9)$",
     "answerLatex": "{(x+3)}^2+{(y-3.5)}^2+{(z-8)}^2 = \\frac{29}{4}",
     "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53897"
-  },
-  {
-    "id": "openstax:440733bf7476eddc",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u8",
-    "lessonId": "mcv4u-d68",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Points P and Q are given. Let L be the line passing through points P and Q: $P(-1,0,5)$ $Q(4,0,3)$",
-    "answerLatex": "\\text{a. } r = [-1,0,5]+t[5,0,-2] ,\\ t\\in ℝ \\text{ b. } x = -1+5t,y = 0,z = 5-2t ,\\ t\\in ℝ \\text{ c. } \\frac{x+1}{5} = \\frac{z-5}{-2},y = 0 \\text{ d. } x = -1+5t,y = 0,z = 5-2t ,\\ t\\in [0,1]",
-    "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53870"
-  },
-  {
-    "id": "openstax:06daa35b3d28c26e",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u8",
-    "lessonId": "mcv4u-d68",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Point P and vector v are given. Let L be the line passing through point P with direction v: $P(1,-2,3)$ $v = [1,2,3]$",
-    "answerLatex": "\\text{a. } x = 1+t,y = -2+2t,z = 3+3t ,\\ t\\in ℝ \\text{ b. } \\frac{x-1}{1} = \\frac{y+2}{2} = \\frac{z-3}{3} \\text{ c. } (0,-4,0)",
-    "attribution": "Calculus Volume 3, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-3/pages/m53870"
   },
   {
     "id": "openstax:d56c9e5d299f37ab",

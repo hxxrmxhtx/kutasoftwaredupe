@@ -468,18 +468,6 @@
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81304"
   },
   {
-    "id": "openstax:ee99e90c20f4bbdb-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u7",
-    "lessonId": "mth1w-d61",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Calculate the mean.",
-    "answerLatex": "\\text{Mean: 16 + 17 + 19 + 20 + 20 + 21 + 23 + 24 + 25 + 25 + 25 + 26 + 26 + 27 + 27 + 27 + 28 + 29 + 30 + 32 + 33 + 33 + 34 + 35 + 37 + 39 + 40 = 738; } \\frac{738}{27} \\text{ = 27.33}",
-    "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m53802"
-  },
-  {
     "id": "openstax:b01bef8c3f590a4d-mth1w",
     "course": "MTH1W",
     "unitId": "mth1w-u7",

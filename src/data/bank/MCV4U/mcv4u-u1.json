@@ -216,30 +216,6 @@
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49454"
   },
   {
-    "id": "openstax:bfbaf6a19a903d2e-mcv4u",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u1",
-    "lessonId": "mcv4u-d4",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Use direct substitution to show that each limit leads to the indeterminate form 0/0. Then, evaluate the limit: $\\lim_{x\\to 4}\\frac{x^2-16}{x-4}$",
-    "answerLatex": "\\lim_{x\\to 4}\\frac{x^2-16}{x-4} = \\frac{16-16}{4-4} = \\frac{0}{0} \\text{ then, } \\lim_{x\\to 4}\\frac{x^2-16}{x-4} = \\lim_{x\\to 4}\\frac{(x+4)(x-4)}{x-4} = 8",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53492"
-  },
-  {
-    "id": "openstax:4510cc9bbacd7d77-mcv4u",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u1",
-    "lessonId": "mcv4u-d5",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Use direct substitution to show that each limit leads to the indeterminate form 0/0. Then, evaluate the limit: $\\lim_{t\\to 9}\\frac{t-9}{\\sqrt{t}-3}$",
-    "answerLatex": "\\lim_{x\\to 9}\\frac{t-9}{\\sqrt{t}-3} = \\frac{9-9}{3-3} = \\frac{0}{0} \\text{ then, } \\lim_{t\\to 9}\\frac{t-9}{\\sqrt{t}-3} = \\lim_{t\\to 9}\\frac{t-9}{\\sqrt{t}-3}\\frac{\\sqrt{t}+3}{\\sqrt{t}+3} = \\lim_{t\\to 9}(\\sqrt{t}+3) = 6",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53492"
-  },
-  {
     "id": "openstax:12f9f65515b122a5",
     "course": "MCV4U",
     "unitId": "mcv4u-u1",
@@ -444,18 +420,6 @@
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49454"
   },
   {
-    "id": "openstax:e85bf6e28604830d-mcv4u",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u1",
-    "lessonId": "mcv4u-d4",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Use direct substitution to show that each limit leads to the indeterminate form 0/0. Then, evaluate the limit: $\\lim_{x\\to 6}\\frac{3x-18}{2x-12}$",
-    "answerLatex": "\\lim_{x\\to 6}\\frac{3x-18}{2x-12} = \\frac{18-18}{12-12} = \\frac{0}{0} \\text{ then, } \\lim_{x\\to 6}\\frac{3x-18}{2x-12} = \\lim_{x\\to 6}\\frac{3(x-6)}{2(x-6)} = \\frac{3}{2}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53492"
-  },
-  {
     "id": "openstax:743b78d8430b1769",
     "course": "MCV4U",
     "unitId": "mcv4u-u1",
@@ -658,18 +622,6 @@
     "promptLatex": "Determine whether or not the given function f is continuous everywhere. If it is continuous everywhere it is defined, state for what range it is continuous. If it is discontinuous, state where it is discontinuous: $f(x) = \\frac{|x-2|}{x^2-2x}$",
     "answerLatex": "\\text{Discontinuous at } x = 0 \\text{ and } x = 2",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49454"
-  },
-  {
-    "id": "openstax:33826d357848b8c8-mcv4u",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u1",
-    "lessonId": "mcv4u-d4",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Use direct substitution to show that each limit leads to the indeterminate form 0/0. Then, evaluate the limit: $\\lim_{x\\to 1/2}\\frac{2x^2+3x-2}{2x-1}$",
-    "answerLatex": "\\lim_{x\\to 1/2}\\frac{2x^2+3x-2}{2x-1} = \\frac{\\frac{1}{2}+\\frac{3}{2}-2}{1-1} = \\frac{0}{0} \\text{ then, } \\lim_{x\\to 1/2}\\frac{2x^2+3x-2}{2x-1} = \\lim_{x\\to 1/2}\\frac{(2x-1)(x+2)}{2x-1} = \\frac{5}{2}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53492"
   },
   {
     "id": "openstax:c32790b1a46e5123",

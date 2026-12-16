@@ -120,15 +120,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:d6a308ea540ac89a",
+    "id": "openstax:d9ddc1758b2a30ff",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the system of equations from the augmented matrix. $[1 -3 -5,\\ 2 -5 -4,\\ -3 5 4 | -2,\\ 5,\\ 6]$",
-    "answerLatex": "\\text{When the columns represent the variables } x ,\\ y \\text{ and } z ,\\ [1 -3 -5,\\ 2 -5 -4,\\ -3 5 4 | -2,\\ 5,\\ 6]\\to x-3y-5z = -2,\\ 2x-5y-4z = 5,\\ -3x+5y+4z = 6",
+    "promptLatex": "Solve the given system by Gaussian elimination. $4x+3y = 11,\\ x-3y = -1$",
+    "answerLatex": "(2, 1)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -180,15 +180,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:d9ddc1758b2a30ff",
+    "id": "openstax:1acf09f01a933de6",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the given system by Gaussian elimination. $4x+3y = 11,\\ x-3y = -1$",
-    "answerLatex": "(2, 1)",
+    "promptLatex": "Solve the system by Gaussian elimination: $2x-3y = -9,\\ 5x+4y = 58$",
+    "answerLatex": "(6,7)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -228,15 +228,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:1acf09f01a933de6",
+    "id": "openstax:876cf3b68e210a84",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by Gaussian elimination: $2x-3y = -9,\\ 5x+4y = 58$",
-    "answerLatex": "(6,7)",
+    "promptLatex": "Solve the system by Gaussian elimination: $2x+3y = 12,\\ 4x+y = 14$",
+    "answerLatex": "(3,2)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -276,15 +276,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:876cf3b68e210a84",
+    "id": "openstax:1226a079ca5d8645",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by Gaussian elimination: $2x+3y = 12,\\ 4x+y = 14$",
-    "answerLatex": "(3,2)",
+    "promptLatex": "Solve the system by Gaussian elimination: $-5x+8y = 3,\\ 10x+6y = 5$",
+    "answerLatex": "(\\frac{1}{5},\\frac{1}{2})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -312,15 +312,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:1226a079ca5d8645",
+    "id": "openstax:f98c77edb65bf362",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by Gaussian elimination: $-5x+8y = 3,\\ 10x+6y = 5$",
-    "answerLatex": "(\\frac{1}{5},\\frac{1}{2})",
+    "promptLatex": "Solve the system by Gaussian elimination: $-60x+45y = 12,\\ 20x-15y = -4$",
+    "answerLatex": "(x,\\frac{4}{15}(5x+1))",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -348,15 +348,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:f98c77edb65bf362",
+    "id": "openstax:3ce76080e51360ac",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by Gaussian elimination: $-60x+45y = 12,\\ 20x-15y = -4$",
-    "answerLatex": "(x,\\frac{4}{15}(5x+1))",
+    "promptLatex": "Solve the system by Gaussian elimination: $2x-y = 2,\\ 3x+2y = 17$",
+    "answerLatex": "(3,4)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -384,15 +384,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:3ce76080e51360ac",
+    "id": "openstax:1502f010d70e6884",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
-    "ktca": "K",
+    "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by Gaussian elimination: $2x-y = 2,\\ 3x+2y = 17$",
-    "answerLatex": "(3,4)",
+    "promptLatex": "A major appliance store has agreed to order vacuums from a startup founded by college engineering students. The store would be able to purchase the vacuums for \\$86 each, with a delivery fee of \\$9,200, regardless of how many vacuums are sold. If the store needs to start seeing a profit after 230 units are sold, how much should they charge for the vacuums?",
+    "answerLatex": "\\text{\\$126}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
@@ -420,16 +420,16 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
   },
   {
-    "id": "openstax:1502f010d70e6884",
+    "id": "openstax:0922dbd193d730f2",
     "course": "MCV4U",
     "unitId": "mcv4u-u9",
     "lessonId": "mcv4u-e18",
     "difficulty": "medium",
-    "ktca": "A",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "A major appliance store has agreed to order vacuums from a startup founded by college engineering students. The store would be able to purchase the vacuums for \\$86 each, with a delivery fee of \\$9,200, regardless of how many vacuums are sold. If the store needs to start seeing a profit after 230 units are sold, how much should they charge for the vacuums?",
-    "answerLatex": "\\text{\\$126}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49434"
+    "promptLatex": "Solve the system of linear equations using Gaussian elimination: $3 x - 4 y = 1,\\ - 6 x + 8 y = 6$",
+    "answerLatex": "\\text{No solutions exist}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49436"
   },
   {
     "id": "openstax:369277c1b9fa0bcb",
@@ -453,18 +453,6 @@
     "sourceType": "openstax",
     "promptLatex": "Write the system of linear equations from the augmented matrix. Indicate whether there will be a unique solution: $[1 0 -3,\\ 0 1 2,\\ 0 0 0|7,\\ -5,\\ 0]$",
     "answerLatex": "x - 3 z = 7,\\ y + 2 z = - 5 \\text{ with infinite solutions}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49436"
-  },
-  {
-    "id": "openstax:0922dbd193d730f2",
-    "course": "MCV4U",
-    "unitId": "mcv4u-u9",
-    "lessonId": "mcv4u-e18",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system of linear equations using Gaussian elimination: $3 x - 4 y = 1,\\ - 6 x + 8 y = 6$",
-    "answerLatex": "\\text{No solutions exist}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49436"
   },
   {

@@ -36,15 +36,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:36e6cc742ed8ea55",
+    "id": "openstax:6c08f7d2c874d7c3",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find $\\sin t,\\cos t,\\tan t,\\sec t,\\csc t $ and $\\cot t $ when $t = \\frac{\\pi }{3}$",
-    "answerLatex": "\\sin \\frac{\\pi }{3} = \\frac{\\sqrt{3}}{2},\\cos \\frac{\\pi }{3} = \\frac{1}{2},\\tan \\frac{\\pi }{3} = \\sqrt{3},sec\\frac{\\pi }{3} = 2,csc\\frac{\\pi }{3} = \\frac{2\\sqrt{3}}{3},cot\\frac{\\pi }{3} = \\frac{\\sqrt{3}}{3}",
+    "promptLatex": "If $\\sec (t) = -\\frac{17}{8}$ and $0 < t < \\pi$ find the values of the other five functions.",
+    "answerLatex": "\\cos t = - \\frac{8}{17}, \\sin t = \\frac{15}{17}, \\tan t = - \\frac{15}{8},\\ \\csc t = \\frac{17}{15}, \\cot t = - \\frac{8}{15}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -192,18 +192,6 @@
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49399"
   },
   {
-    "id": "openstax:882139b340fe5cc3",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u4",
-    "lessonId": "mhf4u-d32",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Use reference angles to find all six trigonometric functions of $-\\frac{7\\pi }{4}$",
-    "answerLatex": ",\\ \\sin (-\\frac{7\\pi }{4}) = \\frac{\\sqrt{2}}{2}, \\cos (-\\frac{7\\pi }{4}) = \\frac{\\sqrt{2}}{2}, \\tan (-\\frac{7\\pi }{4}) = 1,,\\ \\sec (-\\frac{7\\pi }{4}) = \\sqrt{2}, \\csc (-\\frac{7\\pi }{4}) = \\sqrt{2}, \\cot (-\\frac{7\\pi }{4}) = 1",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
-  },
-  {
     "id": "openstax:ea7e31f603994132",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
@@ -252,15 +240,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:6c08f7d2c874d7c3",
+    "id": "openstax:f496787e3f139b4e",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "If $\\sec (t) = -\\frac{17}{8}$ and $0 < t < \\pi$ find the values of the other five functions.",
-    "answerLatex": "\\cos t = - \\frac{8}{17}, \\sin t = \\frac{15}{17}, \\tan t = - \\frac{15}{8},\\ \\csc t = \\frac{17}{15}, \\cot t = - \\frac{8}{15}",
+    "promptLatex": "Find the exact value of each expression: $\\sec \\frac{\\pi }{6}$",
+    "answerLatex": "\\frac{2\\sqrt{3}}{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -408,15 +396,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:f496787e3f139b4e",
+    "id": "openstax:2cf3746cfb2b5d39",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of each expression: $\\sec \\frac{\\pi }{6}$",
-    "answerLatex": "\\frac{2\\sqrt{3}}{3}",
+    "promptLatex": "Find the exact value of each expression: $\\cot \\frac{\\pi }{6}$",
+    "answerLatex": "\\sqrt{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -528,15 +516,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:2cf3746cfb2b5d39",
+    "id": "openstax:21ce071dba276dee",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of each expression: $\\cot \\frac{\\pi }{6}$",
-    "answerLatex": "\\sqrt{3}",
+    "promptLatex": "Find the exact value of each expression: $\\sec \\frac{\\pi }{4}$",
+    "answerLatex": "\\sqrt{2}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -624,15 +612,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:21ce071dba276dee",
+    "id": "openstax:838608de77dff7b1",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of each expression: $\\sec \\frac{\\pi }{4}$",
-    "answerLatex": "\\sqrt{2}",
+    "promptLatex": "Find the exact value of each expression: $\\cot \\frac{\\pi }{4}$",
+    "answerLatex": "1",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -720,15 +708,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:838608de77dff7b1",
+    "id": "openstax:959f96cc2ae148d9",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of each expression: $\\cot \\frac{\\pi }{4}$",
-    "answerLatex": "1",
+    "promptLatex": "Find the exact value of each expression: $\\sec \\frac{\\pi }{3}$",
+    "answerLatex": "2",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -816,15 +804,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:959f96cc2ae148d9",
+    "id": "openstax:d9c557da7374aaee",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of each expression: $\\sec \\frac{\\pi }{3}$",
-    "answerLatex": "2",
+    "promptLatex": "Find the exact value of each expression: $\\cot \\frac{\\pi }{3}$",
+    "answerLatex": "\\frac{\\sqrt{3}}{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -912,15 +900,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:d9c557da7374aaee",
+    "id": "openstax:6bfd26f610642568",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of each expression: $\\cot \\frac{\\pi }{3}$",
-    "answerLatex": "\\frac{\\sqrt{3}}{3}",
+    "promptLatex": "Use reference angles to evaluate the expression: $\\sec \\frac{7\\pi }{6}$",
+    "answerLatex": "-\\frac{2\\sqrt{3}}{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -996,15 +984,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:6bfd26f610642568",
+    "id": "openstax:1bc658275b7c5b7c",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the expression: $\\sec \\frac{7\\pi }{6}$",
-    "answerLatex": "-\\frac{2\\sqrt{3}}{3}",
+    "promptLatex": "Use reference angles to evaluate the expression: $\\cot \\frac{13\\pi }{6}$",
+    "answerLatex": "\\sqrt{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1080,15 +1068,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:1bc658275b7c5b7c",
+    "id": "openstax:8c409f40caed962f",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the expression: $\\cot \\frac{13\\pi }{6}$",
-    "answerLatex": "\\sqrt{3}",
+    "promptLatex": "Use reference angles to evaluate the expression: $\\sec \\frac{3\\pi }{4}$",
+    "answerLatex": "-\\sqrt{2}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1152,15 +1140,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:8c409f40caed962f",
+    "id": "openstax:13dd4a5066aad9a4",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the expression: $\\sec \\frac{3\\pi }{4}$",
-    "answerLatex": "-\\sqrt{2}",
+    "promptLatex": "Use reference angles to evaluate the expression: $\\cot \\frac{11\\pi }{4}$",
+    "answerLatex": "-1",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1200,15 +1188,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:13dd4a5066aad9a4",
+    "id": "openstax:3ebc449e00be9274",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the expression: $\\cot \\frac{11\\pi }{4}$",
-    "answerLatex": "-1",
+    "promptLatex": "Use reference angles to evaluate the expression: $\\sec \\frac{4\\pi }{3}$",
+    "answerLatex": "-2",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1248,15 +1236,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:3ebc449e00be9274",
+    "id": "openstax:80992268b7729d14",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the expression: $\\sec \\frac{4\\pi }{3}$",
-    "answerLatex": "-2",
+    "promptLatex": "Use reference angles to evaluate the expression: $\\cot \\frac{5\\pi }{3}$",
+    "answerLatex": "-\\frac{\\sqrt{3}}{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1284,18 +1272,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
   },
   {
-    "id": "openstax:80992268b7729d14",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u4",
-    "lessonId": "mhf4u-d33",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the expression: $\\cot \\frac{5\\pi }{3}$",
-    "answerLatex": "-\\frac{\\sqrt{3}}{3}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
-  },
-  {
     "id": "openstax:aa4fed7786ce98e5",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
@@ -1305,6 +1281,18 @@
     "sourceType": "openstax",
     "promptLatex": "Convert the angle measures to degrees: $\\frac{\\pi }{4}$",
     "answerLatex": "45^\\circ",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
+  },
+  {
+    "id": "openstax:a4b3af7928576cf4",
+    "course": "MHF4U",
+    "unitId": "mhf4u-u4",
+    "lessonId": "mhf4u-d33",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the exact value of the given expression: $\\csc \\frac{\\pi }{3}$",
+    "answerLatex": "\\frac{2\\sqrt{3}}{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1344,15 +1332,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
-    "id": "openstax:a4b3af7928576cf4",
+    "id": "openstax:86682477115a8b04",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the exact value of the given expression: $\\csc \\frac{\\pi }{3}$",
-    "answerLatex": "\\frac{2\\sqrt{3}}{3}",
+    "promptLatex": "Use reference angles to evaluate the given expression: $\\sec \\frac{11\\pi }{3}$",
+    "answerLatex": "2",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1392,15 +1380,15 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
-    "id": "openstax:86682477115a8b04",
+    "id": "openstax:0f3c80eed0d92953",
     "course": "MHF4U",
     "unitId": "mhf4u-u4",
     "lessonId": "mhf4u-d33",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate the given expression: $\\sec \\frac{11\\pi }{3}$",
-    "answerLatex": "2",
+    "promptLatex": "Use reference angles to evaluate $\\csc \\frac{7\\pi }{4}$",
+    "answerLatex": "-\\sqrt{2}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
@@ -1426,18 +1414,6 @@
     "promptLatex": "Evaluate: $\\sin (\\pi)\\sin (\\frac{\\pi }{6})$",
     "answerLatex": "0",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51285"
-  },
-  {
-    "id": "openstax:0f3c80eed0d92953",
-    "course": "MHF4U",
-    "unitId": "mhf4u-u4",
-    "lessonId": "mhf4u-d33",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use reference angles to evaluate $\\csc \\frac{7\\pi }{4}$",
-    "answerLatex": "-\\sqrt{2}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51286"
   },
   {
     "id": "openstax:37da812586e4feb7",

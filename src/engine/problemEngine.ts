@@ -105,6 +105,8 @@ const DIFFICULTY_FALLBACK: Record<Difficulty, Difficulty[]> = {
  */
 export const skeletonKey = (prompt: string) => `skeleton:${prompt.replace(/-?\d+(\.\d+)?/g, "#")}`;
 
+const notOnSheet = (p: MathProblem, req: ProblemRequest) => !req.avoid?.has(p.id) && !req.avoid?.has(p.promptLatex);
+
 const accepts = (p: MathProblem, req: ProblemRequest, strict = false) =>
   (!req.ktca || p.ktca === req.ktca) &&
   (!req.allowedKtca || req.allowedKtca.includes(p.ktca)) &&
@@ -168,7 +170,12 @@ export function generateProblem(req: ProblemRequest): MathProblem | null {
       if (accepts(p, req, i < 15)) base = p;
     }
   }
-  base ??= bank.find((p) => p.difficulty === req.difficulty) ?? bank[0] ?? (gen ? generateForLesson(req.lessonId, req.difficulty, req.seed) : null);
+  // Never hand back a problem the sheet already has: a shorter sheet beats a repeated question.
+  base ??=
+    bank.find((p) => p.difficulty === req.difficulty && notOnSheet(p, req)) ??
+    bank.find((p) => notOnSheet(p, req)) ??
+    (gen ? generateForLesson(req.lessonId, req.difficulty, req.seed) : null);
+  if (base && req.avoid?.has(base.promptLatex)) base = null;
   if (!base) return null;
   if (wantsC) {
     return {

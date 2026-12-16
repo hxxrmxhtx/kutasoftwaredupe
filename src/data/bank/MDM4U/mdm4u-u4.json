@@ -84,16 +84,16 @@
     "attribution": "Introductory Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-statistics-2e/pages/m46964"
   },
   {
-    "id": "openstax:b92f20db47a7be17",
+    "id": "openstax:872d806329ec2c51",
     "course": "MDM4U",
     "unitId": "mdm4u-u4",
     "lessonId": "mdm4u-e8",
     "difficulty": "spicy",
     "ktca": "C",
     "sourceType": "openstax",
-    "promptLatex": "According to a recent Pew Research poll, 75% of millennials (people born between 1981 and 1995) have a profile on a social networking site. Let X = the number of millennials you ask until you find a person without a profile on a social networking site. \n\n- Describe the distribution of X. \n\n- Find the (i) mean and (ii) standard deviation of X. \n\n- What is the probability that you must ask ten people to find one person without a social networking site? \n\n- What is the probability that you must ask 20 people to find one person without a social networking site? \n\n- What is the probability that you must ask at most five people?",
-    "answerLatex": "\\text{- X ~ G(0.25) - - Mean = μ = } \\frac{1}{p} \\text{ = } \\frac{1}{0.25} \\text{ = 4 - Standard Deviation = σ = } \\sqrt{\\frac{1-p}{p^2}} \\text{ = } \\sqrt{\\frac{1-0.25}{{0.25}^2}} \\text{ ≈ 3.4641 - P(x = 10) = 0.0188 - P(x = 20) = 0.0011 - P(x ≤ 5) = 0.7627}",
-    "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m54422"
+    "promptLatex": "Is it likely that there will be no teens killed from motor vehicle injuries on any given day in the U.S? Justify your answer numerically.",
+    "answerLatex": "\\text{No}",
+    "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m54398"
   },
   {
     "id": "openstax:6d7b0c5caeff7df1",
@@ -144,18 +144,6 @@
     "attribution": "Introductory Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-statistics-2e/pages/m46964"
   },
   {
-    "id": "openstax:872d806329ec2c51",
-    "course": "MDM4U",
-    "unitId": "mdm4u-u4",
-    "lessonId": "mdm4u-e8",
-    "difficulty": "spicy",
-    "ktca": "C",
-    "sourceType": "openstax",
-    "promptLatex": "Is it likely that there will be no teens killed from motor vehicle injuries on any given day in the U.S? Justify your answer numerically.",
-    "answerLatex": "\\text{No}",
-    "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m54398"
-  },
-  {
     "id": "openstax:660008f210021a0f",
     "course": "MDM4U",
     "unitId": "mdm4u-u4",
@@ -192,18 +180,6 @@
     "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m54398"
   },
   {
-    "id": "openstax:b6dac93d5aeb6390",
-    "course": "MDM4U",
-    "unitId": "mdm4u-u4",
-    "lessonId": "mdm4u-e8",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "- What is the probability that an email user receives exactly 160 emails per day? \n\n- What is the probability that an email user receives at most 160 emails per day? \n\n- What is the standard deviation?",
-    "answerLatex": "\\text{- P(x = 160) = poissonpdf(147, 160) ≈ 0.0180 - P(x ≤ 160) = poissoncdf(147, 160) ≈ 0.8666 - Standard Deviation = } \\sigma = \\sqrt{\\mu } = \\sqrt{147}\\approx 12.1244",
-    "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m54398"
-  },
-  {
     "id": "openstax:4c6a00e5ef949498",
     "course": "MDM4U",
     "unitId": "mdm4u-u4",
@@ -214,17 +190,5 @@
     "promptLatex": "Find the probability that her cats will wake her up no more than five times next week. \n\n- 0.5000 \n\n- 0.9329 \n\n- 0.0378 \n\n- 0.0671",
     "answerLatex": "\\text{d}",
     "attribution": "Introductory Business Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-business-statistics-2e/pages/m54398"
-  },
-  {
-    "id": "openstax:f848bc7711f76e9c",
-    "course": "MDM4U",
-    "unitId": "mdm4u-u4",
-    "lessonId": "mdm4u-e8",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "The lifetime risk of developing cancer is about one in 67 (1.5%). Let X = the number of people you ask until one says they have cancer. Then X is a discrete random variable with a geometric distribution: $X~G(\\frac{1}{67})$ or $X~G(0.015)$\n\n- What is the probability of that you ask ten people before one says they have cancer? \n\n- What is the probability that you must ask 20 people? \n\n- Find the (i) mean and (ii) standard deviation of X.",
-    "answerLatex": "\\text{- } P(x = 10) = geometricpdf(0.015,10) = 0.0131 \\text{ - } P(x = 20) = geometricpdf(0.015,20) = 0.0113 \\text{ - } \\text{Mean} = \\mu = \\frac{1}{p} = \\frac{1}{0.015} = 66.67 ,\\ \\text{Standard}\\text{Deviation} = \\sigma = \\sqrt{\\frac{1-p}{p^2}} = \\sqrt{\\frac{1-0.015}{{[0.015]}^2}} = 66.16",
-    "attribution": "Introductory Statistics 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/introductory-statistics-2e/pages/m46953"
   }
 ]

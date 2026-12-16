@@ -179,6 +179,7 @@ export function buildWorksheet(
       const problem = generateProblem({ ...request, seed: Math.floor(rng.next() * 2 ** 31), avoid });
       if (problem) {
         avoid.add(problem.id);
+        avoid.add(problem.id.replace(/:C$/, ""));
         avoid.add(problem.promptLatex);
         avoid.add(skeletonKey(problem.promptLatex));
         items.push({ uid: newUid(), section: slot.section, problem, locked: false, edited: false, request });

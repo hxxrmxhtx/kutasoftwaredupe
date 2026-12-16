@@ -133,7 +133,7 @@ export const LESSON_SOURCES: Record<string, GenSource[]> = {
   "mpm2d-d43": [{ gen: "mpm2d-vertex-form", match: /Complete the square/ }],
   "mpm2d-d46": [{ gen: "mpm2d-factor-quadratics" }],
   "mpm2d-d56": [{ gen: "mpm2d-solve-quadratic" }, { gen: "mpm2d-vertex-form", match: /Complete the square/ }],
-  "mpm2d-d58": [{ gen: "mpm2d-vertex-form", match: /height|revenue|area/i }],
+  "mpm2d-d58": [{ gen: "mpm2d-vertex-form", match: /height|revenue|area/i }, { gen: "mcr3u-d31" }],
   "mpm2d-d65": [{ gen: "mpm2d-trig-ratios", difficulties: ["mild", "medium"] }],
   "mpm2d-d70": [{ gen: "mpm2d-d71" }],
   "mpm2d-d74": [{ gen: "mpm2d-d71" }, { gen: "mpm2d-d72" }, { gen: "mpm2d-d73" }],
@@ -163,4 +163,13 @@ export const LESSON_SOURCES: Record<string, GenSource[]> = {
   "mpm2d-d53": [{ gen: "mpm2d-solve-quadratic" }],
   "mcr3u-d25": [{ gen: "mpm2d-vertex-form" }],
   "mcr3u-d16": [{ gen: "mth1w-simplify-expressions", difficulties: ["medium", "spicy"] }],
+  // Lessons that share a generator with a neighbouring day (added in the thin-lesson pass)
+  "mcr3u-d76": [{ gen: "mth1w-e16" }],
+  "mcv4u-d40": [{ gen: "mcv4u-d39" }],
+  "mcv4u-d55": [{ gen: "mcv4u-vector-operations", match: /magnitude of \$\\vec\{w\}/ }],
+  "mcv4u-e15": [{ gen: "mcv4u-d64", match: /parallelepiped/ }],
+  "mcv4u-d79": [{ gen: "mcv4u-d78", match: /planes/ }],
+  "mdm4u-d32": [{ gen: "mdm4u-d31" }],
+  "mdm4u-d34": [{ gen: "mdm4u-d33" }],
+  "mdm4u-d54": [{ gen: "mdm4u-d53", match: /percent/ }],
 };

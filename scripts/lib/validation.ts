@@ -94,6 +94,15 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
       reject(r, context);
       continue;
     }
+    // Teachers want final answers, not worked solutions, and nothing tied to a calculator model.
+    if (r.answerLatex.length > 160 || /\\text\{[^}]*\bthen\b/.test(r.answerLatex)) {
+      reject(r, "answer is a worked solution, not a final answer");
+      continue;
+    }
+    if (/(pdf|cdf)\(|invNorm/i.test(r.answerLatex + r.promptLatex)) {
+      reject(r, "needs a specific calculator");
+      continue;
+    }
     const lowValue = lowValueAnswer(r.answerLatex);
     if (lowValue) {
       reject(r, lowValue);
