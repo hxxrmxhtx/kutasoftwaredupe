@@ -75,6 +75,18 @@ export function PracticeApp() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
   }, [prefs]);
 
+  // Lessons served only from the textbook bank have nothing until their unit's shard loads.
+  useEffect(() => {
+    if (problem || !lessonId) return;
+    let cancelled = false;
+    void ensureBanks([lessonId]).then(() => {
+      if (!cancelled) setProblem(generateProblem({ lessonId, difficulty, seed: randomSeed() }));
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [problem, lessonId, difficulty]);
+
   const next = async (lesson = lessonId, diff = difficulty, previous = problem) => {
     if (!lesson) return;
     await ensureBanks([lesson]);
