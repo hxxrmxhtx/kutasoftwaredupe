@@ -16,7 +16,13 @@ import { moduleExercises, solutionToAnswerLatex } from "../lib/cnxml";
 import type { RawItem } from "../lib/types";
 import { findAll, first, parseXml, textContent } from "../lib/xml";
 
-const DEFAULT_BUNDLES = ["osbooks-prealgebra-bundle", "osbooks-college-algebra-bundle", "osbooks-calculus-bundle"];
+const DEFAULT_BUNDLES = [
+  "osbooks-prealgebra-bundle",
+  "osbooks-college-algebra-bundle",
+  "osbooks-calculus-bundle",
+  "osbooks-introductory-statistics-bundle",
+  "osbooks-contemporary-mathematics",
+];
 const CACHE = "scripts/.cache/repos";
 const OUT = "scripts/output/openstax";
 

@@ -1,0 +1,4407 @@
+[
+ {
+  "code": "MTH1W",
+  "units": [
+   {
+    "number": 1,
+    "title": "Number sense and number sets",
+    "lessons": [
+     {
+      "day": "1",
+      "title": "Thinking like a mathematician",
+      "concepts": "Problem-solving steps; estimating first; showing reasoning; checking an answer; class norms for group work",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "2",
+      "title": "Where numbers come from",
+      "concepts": "Number systems across cultures; the story of zero; place value; why negatives and irrationals were needed; uses today",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "3",
+      "title": "Sets of numbers",
+      "concepts": "Natural, whole, integer, rational, irrational, real; nested sets diagram; sorting numbers; terminating vs repeating decimals",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "4",
+      "title": "Density, infinity and limits",
+      "concepts": "Always a number between two rationals; infinite sets; sequences that approach a limit, such as 1/2, 1/4, 1/8",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "5",
+      "title": "Adding and subtracting integers",
+      "concepts": "Integers as position, direction, quantity, change; number line; zero pairs; subtracting as adding the opposite",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "6",
+      "title": "Multiplying and dividing integers",
+      "concepts": "Sign patterns; why negative × negative is positive; order of operations with integers; brackets",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "7",
+      "title": "What a fraction means",
+      "concepts": "Unit fractions as building blocks; equivalent fractions; simplest form; comparing and ordering; reading a ruler or measuring cup",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "8",
+      "title": "Adding and subtracting fractions",
+      "concepts": "Common denominators; lowest common multiple; signed fractions; where the negative sign can sit",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "9",
+      "title": "Multiplying and dividing fractions",
+      "concepts": "Area model; multiplying across; simplifying first; reciprocals; dividing as multiplying by the reciprocal",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "10",
+      "title": "Mixed numbers and combined operations",
+      "concepts": "Mixed to improper and back; signed mixed numbers; order of operations with fractions and decimals",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "11",
+      "title": "Ratios and rates",
+      "concepts": "Part-to-part and part-to-whole; equivalent ratios; unit rates; comparing prices and speeds; negative rates",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "12",
+      "title": "Proportions",
+      "concepts": "Setting up equal ratios; scale factor method; cross-multiplying and why it works; scale drawings",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "13",
+      "title": "Percent",
+      "concepts": "Fraction, decimal, percent conversions; percent of a number; finding the whole; percent increase and decrease; tax and discounts",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "14",
+      "title": "Unit review",
+      "concepts": "Mixed practice; error analysis; choosing a strategy",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "15",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 1 to 13",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E1",
+      "title": "Number theory basics",
+      "concepts": "Prime factorization; GCF and LCM by primes; counting divisors; divisibility rules and why they work",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E2",
+      "title": "Repeating decimals and irrational proofs",
+      "concepts": "Converting repeating decimals to fractions with algebra; proof that √2 is irrational; proof by contradiction",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Powers and exponent laws",
+    "lessons": [
+     {
+      "day": "16",
+      "title": "Powers and what they mean",
+      "concepts": "Base, exponent, power; expanded form; (−2)⁴ vs −2⁴; powers of fractions; squares and cubes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "17",
+      "title": "Product and quotient laws",
+      "concepts": "Discovering the pattern by expanding; same base rule; adding exponents; subtracting exponents",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "18",
+      "title": "Power of a power, product and quotient",
+      "concepts": "Multiplying exponents; distributing an exponent over × and ÷; why it fails over + and −",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "19",
+      "title": "Zero and negative exponents",
+      "concepts": "Halving patterns down to 2⁰ and 2⁻¹; a⁰ = 1; negative exponent as reciprocal; evaluating",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "20",
+      "title": "Simplifying with several laws",
+      "concepts": "Numerical and variable bases; coefficients vs exponents; order of steps; substituting after simplifying",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "21",
+      "title": "Scientific notation",
+      "concepts": "Large and small numbers; converting both ways; comparing sizes; multiplying and dividing in scientific notation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "22",
+      "title": "Review and unit test",
+      "concepts": "Short review stations; test on Days 16 to 21",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E3",
+      "title": "Rational exponents and number bases",
+      "concepts": "Square root as power 1/2; cube root as 1/3; comparing large powers without a calculator; binary and base conversion",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Algebraic expressions and equations",
+    "lessons": [
+     {
+      "day": "23",
+      "title": "Algebra through history and patterns",
+      "concepts": "Origins of algebra; variables; growing patterns; writing a general term from visuals, words and tables",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "24",
+      "title": "Language of algebra",
+      "concepts": "Term, coefficient, constant, degree; monomial, binomial, trinomial; translating words into expressions; substitution",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "25",
+      "title": "Like terms",
+      "concepts": "What makes terms alike; algebra tiles; collecting terms; equivalent expressions tested by substitution",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "26",
+      "title": "Adding and subtracting polynomials",
+      "concepts": "Adding with brackets; subtracting by adding the opposite; perimeter problems",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "27",
+      "title": "Multiplying and dividing by a monomial",
+      "concepts": "Monomial × monomial; monomial ÷ monomial using exponent laws; area models",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "28",
+      "title": "Distributive property",
+      "concepts": "Monomial × polynomial; negative multipliers; expanding then simplifying; nested brackets",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "29",
+      "title": "Common factoring",
+      "concepts": "Factoring as reverse expanding; greatest common factor; checking by expanding",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "30",
+      "title": "One- and two-step equations",
+      "concepts": "Balance model; inverse operations; checking left side = right side; equation vs expression",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "31",
+      "title": "Multi-step equations",
+      "concepts": "Variables on both sides; brackets; collecting terms first; no solution and infinitely many solutions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "32",
+      "title": "Equations with fractions",
+      "concepts": "Multiplying by the common denominator; proportions as equations; checking",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "33",
+      "title": "Rearranging formulas",
+      "concepts": "Isolating a variable; perimeter, area and speed formulas; substitute then solve vs rearrange first",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "34",
+      "title": "Modelling with equations",
+      "concepts": "Defining a variable; consecutive number, age, money and geometry problems; checking against context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "35",
+      "title": "Inequalities in one variable",
+      "concepts": "Symbols and number line graphs; solving; reversing the sign when multiplying by a negative; meaning in context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "36",
+      "title": "Unit review",
+      "concepts": "Simplify vs solve sorting; word-problem practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "37",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 23 to 35",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E4",
+      "title": "Multiplying binomials",
+      "concepts": "Area model; double distribution; perfect square and difference of squares patterns; mental arithmetic tricks",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E5",
+      "title": "Algebraic proof",
+      "concepts": "Even and odd as 2n and 2n + 1; proving sums and products; proving divisibility tricks",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E6",
+      "title": "Absolute value and literal equations",
+      "concepts": "Absolute value as distance; solving simple absolute value equations; equations with letter coefficients",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Coding and algorithms",
+    "lessons": [
+     {
+      "day": "38",
+      "title": "Variables and sequence in code",
+      "concepts": "What an algorithm is; pseudocode; storing and updating variables; input and output",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "39",
+      "title": "Conditions and loops",
+      "concepts": "If/else; inequalities as conditions; repeating steps; counting loops; tracing a program by hand",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "40",
+      "title": "Coding a math model",
+      "concepts": "Breaking a situation into steps; coding a formula; parameters such as rate and starting value",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "41",
+      "title": "Read, predict, alter",
+      "concepts": "Predicting output; finding errors; changing parameters to fit a new situation; mini coding task",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E7",
+      "title": "Coding for number theory",
+      "concepts": "Testing for primes; Fibonacci numbers; comparing how efficient two algorithms are",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Linear and non-linear relations",
+    "lessons": [
+     {
+      "day": "42",
+      "title": "The coordinate plane and relations",
+      "concepts": "Quadrants; independent and dependent variables; plotting with good scales; discrete vs continuous points",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "43",
+      "title": "Linear or non-linear",
+      "concepts": "Comparing graph shapes; constant vs changing rate; first differences; straight lines, curves, exponential growth",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "44",
+      "title": "Rate of change",
+      "concepts": "Rise over run; units of a rate; positive, negative, zero; reading rates from graphs and tables",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "45",
+      "title": "Initial value",
+      "concepts": "Starting value in context; locating it on a graph, in a table, in an equation; direct vs partial variation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "46",
+      "title": "Four representations",
+      "concepts": "Words or tiles, table, graph, equation y = ax + b; moving between all four",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "47",
+      "title": "Comparing two linear relations",
+      "concepts": "Graphing two situations; point of intersection; meaning before and after it; choosing the better plan",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "48",
+      "title": "Non-linear relations",
+      "concepts": "Graphing y = x², y = 2ˣ and y = 1/x from tables; key features; contexts that fit each",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "49",
+      "title": "Review and quiz",
+      "concepts": "Matching representations; quiz on Days 42 to 48",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E8",
+      "title": "Piecewise situations and second differences",
+      "concepts": "Distance-time graphs with changing speeds; second differences for quadratics; finding rules for quadratic patterns",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Equations of lines",
+    "lessons": [
+     {
+      "day": "50",
+      "title": "Slope",
+      "concepts": "Slope triangle; m = (y₂ − y₁)/(x₂ − x₁); sign and steepness; horizontal and vertical lines",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "51",
+      "title": "Graphing y = mx + b",
+      "concepts": "Meaning of m and b; plotting the intercept then stepping by slope; fractional slopes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "52",
+      "title": "Standard form and intercepts",
+      "concepts": "Ax + By = C; finding x- and y-intercepts; graphing with intercepts; converting to slope-intercept form",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "53",
+      "title": "Vertical and horizontal lines",
+      "concepts": "x = k and y = k; why a vertical slope is undefined; intercepts of special lines",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "54",
+      "title": "Transforming lines",
+      "concepts": "Translating, reflecting and rotating y = ax; effect on slope and intercept; parallel and perpendicular connections",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "55",
+      "title": "Equation from slope and a point",
+      "concepts": "Substituting to find b; from a graph; checking with the point",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "56",
+      "title": "Equation from two points",
+      "concepts": "Find slope, then b; from a table; from a real situation; solving problems with the equation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "57",
+      "title": "Graphing linear inequalities",
+      "concepts": "Boundary line; solid vs dashed; test point; shading; regions in context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "58",
+      "title": "Unit review",
+      "concepts": "Choosing a graphing method; line equation drills; context problems",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "59",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 5 and 6",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E9",
+      "title": "Systems of inequalities",
+      "concepts": "Overlapping regions; corner points; introduction to linear programming",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E10",
+      "title": "Coordinate geometry problems",
+      "concepts": "Collinear points; area of polygons on a grid; Pick’s theorem; families of lines",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Data and mathematical modelling",
+    "lessons": [
+     {
+      "day": "60",
+      "title": "Data in society",
+      "concepts": "Who collects data and why; storage and privacy; bias in samples and questions; misleading graphs",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "61",
+      "title": "Measures of centre and spread",
+      "concepts": "Mean, median, mode; range; effect of outliers; choosing a suitable measure",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "62",
+      "title": "Quartiles and box plots",
+      "concepts": "Five-number summary; interquartile range; drawing a box plot; reading the middle 50%",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "63",
+      "title": "Comparing data sets",
+      "concepts": "Parallel box plots; comparing centre, spread and shape; writing a conclusion from evidence",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "64",
+      "title": "Scatter plots and correlation",
+      "concepts": "Plotting two variables; positive, negative, none; strong vs weak; correlation vs causation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "65",
+      "title": "Lines and curves of best fit",
+      "concepts": "Fitting by eye; regression with technology; correlation coefficient r; interpolation vs extrapolation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "66",
+      "title": "Modelling project: plan and collect",
+      "concepts": "Modelling cycle; asking a question that needs data; variables and assumptions; collection plan",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "67",
+      "title": "Modelling project: analyse and report",
+      "concepts": "Choosing displays; building a model; fit and limitations; predictions; presenting",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E11",
+      "title": "Introduction to counting and probability",
+      "concepts": "Multiplication principle; factorials; simple permutations; probability from counting",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E12",
+      "title": "Outliers and residuals",
+      "concepts": "1.5 × IQR rule; residual plots; deciding between a linear and a non-linear model",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "title": "Geometry and measurement",
+    "lessons": [
+     {
+      "day": "68",
+      "title": "Geometry in cultures and careers; angle facts",
+      "concepts": "Uses of geometry; opposite, supplementary and complementary angles; parallel line patterns",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "69",
+      "title": "Angles in triangles and polygons",
+      "concepts": "Triangle sum; exterior angles; isosceles triangles; interior sum (n − 2) × 180°",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "70",
+      "title": "Circle properties and design",
+      "concepts": "Radius, chord, tangent, central angle; properties found by folding or software; creating a design",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "71",
+      "title": "Unit conversions",
+      "concepts": "Metric prefixes; metric to imperial; squared and cubed units; units from other cultures",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "72",
+      "title": "Pythagorean theorem",
+      "concepts": "Area proof; finding the hypotenuse; finding a leg; testing for a right angle; two-step problems",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "73",
+      "title": "Perimeter and area of composite shapes",
+      "concepts": "Splitting shapes; adding and subtracting areas; using Pythagoras for missing sides",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "74",
+      "title": "Volume of prisms and cylinders",
+      "concepts": "Base area × height; identifying the base; capacity units; solving for a missing dimension",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "75",
+      "title": "Volume of pyramids and cones",
+      "concepts": "One-third relationship shown by filling; slant height vs height; composite solids",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "76",
+      "title": "Surface area",
+      "concepts": "Nets; prisms, cylinders and pyramids; which faces to include in a context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "77",
+      "title": "Changing dimensions",
+      "concepts": "Scaling one, two or three dimensions; length × k, area × k², volume × k³",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "78",
+      "title": "Review and unit test",
+      "concepts": "Formula selection practice; test on Days 68 to 77",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E13",
+      "title": "Circle theorems",
+      "concepts": "Inscribed angle theorem; angle in a semicircle; tangent-radius; cyclic quadrilaterals",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E14",
+      "title": "Spheres and optimization",
+      "concepts": "Sphere volume and surface area; largest area for a fixed perimeter; smallest surface area for a fixed volume",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E15",
+      "title": "Geometric proof",
+      "concepts": "Two-column and paragraph proofs; congruent triangles (SSS, SAS, ASA); Pythagorean triples",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "title": "Financial literacy",
+    "lessons": [
+     {
+      "day": "79",
+      "title": "Informed financial decisions",
+      "concepts": "Needs vs wants; reading a financial situation, past or present; how data shapes choices",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "80",
+      "title": "Appreciation and depreciation",
+      "concepts": "Assets that gain or lose value; reading graphs; linear vs percent change each year",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "81",
+      "title": "Interest and borrowing",
+      "concepts": "Simple vs compound interest; interest rate, term and down payment; comparing total cost with technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "82",
+      "title": "Budgets",
+      "concepts": "Income and expenses; fixed vs variable costs; balancing; changing a budget when circumstances change",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E16",
+      "title": "Compound interest formula",
+      "concepts": "Deriving A = P(1 + i)ⁿ; compounding periods; rule of 72; exponential growth link",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E17",
+      "title": "Contest problem solving 1",
+      "concepts": "Pascal-style questions; working backwards; casework; looking for invariants",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E18",
+      "title": "Contest problem solving 2",
+      "concepts": "Fryer-style full solutions; writing a justified answer; timed practice",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "MPM2D",
+  "units": [
+   {
+    "number": 1,
+    "title": "Linear systems",
+    "lessons": [
+     {
+      "day": "1",
+      "title": "Solving linear equations",
+      "concepts": "Inverse operations; brackets; variables on both sides; fractional coefficients; checking",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "2",
+      "title": "Rearranging equations and lines",
+      "concepts": "Isolating a variable in a formula; Ax + By + C = 0 to y = mx + b; reading slope and intercept",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "3",
+      "title": "Graphing lines review",
+      "concepts": "Developing the slope formula; slope- intercept, intercept and table methods; parallel and perpendicular slopes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "4",
+      "title": "Solving systems by graphing",
+      "concepts": "What a solution to a system means; point of intersection; checking in both equations; limits of reading a graph",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "5",
+      "title": "Number of solutions",
+      "concepts": "One, none, infinitely many; comparing slopes and intercepts; equivalent equations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "6",
+      "title": "Substitution: variable already isolated",
+      "concepts": "Replacing a variable with an expression; solving; back-substituting; stating the point",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "7",
+      "title": "Substitution: isolate first",
+      "concepts": "Choosing the easiest variable; fractions; spotting special cases such as 0 = 5",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "8",
+      "title": "Elimination by adding or subtracting",
+      "concepts": "Why adding equations keeps the solution; opposite and matching coefficients",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "9",
+      "title": "Elimination with multiplying",
+      "concepts": "Multiplying one equation; multiplying both; clearing fractions and decimals first",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "10",
+      "title": "Word problems: number, money, mixture",
+      "concepts": "Defining two variables; building two equations; percent mixtures; concluding statement",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "11",
+      "title": "Word problems: rates and travel",
+      "concepts": "Distance = speed × time tables; wind and current; break-even; choosing a method",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "12",
+      "title": "Unit review",
+      "concepts": "Method selection; error analysis; mixed word problems",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "13",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 1 to 11",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E1",
+      "title": "Three-variable systems",
+      "concepts": "Eliminating one variable twice; back- substitution; parabola through three points",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E2",
+      "title": "Parameters and non-linear systems",
+      "concepts": "Finding k for no or infinite solutions; systems in 1/x and 1/y; simple determinants and Cramer’s rule",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E3",
+      "title": "Linear programming",
+      "concepts": "Feasible region; corner point principle; maximizing profit",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Analytic geometry",
+    "lessons": [
+     {
+      "day": "14",
+      "title": "Midpoint of a segment",
+      "concepts": "Averaging coordinates; developing the formula; finding a missing endpoint",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "15",
+      "title": "Length of a segment",
+      "concepts": "Pythagoras on a grid; developing the distance formula; exact vs rounded length; perimeter",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "16",
+      "title": "Equations of lines from conditions",
+      "concepts": "Slope and a point; two points; a graph or table; parallel and perpendicular to a given line",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "17",
+      "title": "Circles centred at the origin",
+      "concepts": "Deriving x² + y² = r² from distance; radius from equation; inside, on or outside; sketching",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "18",
+      "title": "Medians",
+      "concepts": "Definition; midpoint, then slope, then equation; centroid as the intersection",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "19",
+      "title": "Perpendicular bisectors",
+      "concepts": "Definition; midpoint and negative reciprocal slope; equidistance; circumcentre",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "20",
+      "title": "Altitudes",
+      "concepts": "Definition; slope of the opposite side; equation through the vertex; orthocentre",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "21",
+      "title": "Distance from a point to a line",
+      "concepts": "Shortest distance is perpendicular; four steps: perpendicular line, intersection, distance",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "22",
+      "title": "Classifying triangles",
+      "concepts": "Side lengths for scalene, isosceles, equilateral; slopes for right angles",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "23",
+      "title": "Classifying quadrilaterals",
+      "concepts": "Parallel and perpendicular slopes; equal sides; parallelogram, rectangle, rhombus, square, trapezoid",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "24",
+      "title": "Verifying geometric properties",
+      "concepts": "Diagonals that bisect; midsegment of a triangle; midpoints of a quadrilateral; planning a proof with coordinates",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "25",
+      "title": "Unit review",
+      "concepts": "Centres of triangles; multi-step strategy planning",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "26",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 14 to 24",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E4",
+      "title": "Circles with any centre",
+      "concepts": "(x − h)² + (y − k)² = r²; completing the square to find the centre; tangent lines",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E5",
+      "title": "Coordinate proofs with variables",
+      "concepts": "Placing a general figure; proving medians are concurrent; Euler line; shoelace area formula",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E6",
+      "title": "Distance formula and loci",
+      "concepts": "Deriving the point-to-line formula; points equidistant from a point and a line",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Algebra of quadratics",
+    "lessons": [
+     {
+      "day": "27",
+      "title": "Multiplying binomials",
+      "concepts": "Area model; double distribution; collecting like terms; three-factor products with a constant",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "28",
+      "title": "Special products",
+      "concepts": "(a + b)² and (a − b)²; (a + b)(a − b); avoiding a² + b² as the square of a sum",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "29",
+      "title": "Common factoring",
+      "concepts": "Greatest common factor; negative common factors; binomial common factor; factoring by grouping",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "30",
+      "title": "Factoring x² + bx + c",
+      "concepts": "Sum and product search; sign patterns; trinomials that do not factor",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "31",
+      "title": "Common factor, then trinomial",
+      "concepts": "Always check for a common factor first; factoring fully; checking by expanding",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "32",
+      "title": "Factoring ax² + bx + c",
+      "concepts": "Decomposition; area or box method; trial factors; sign decisions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "33",
+      "title": "Special factoring",
+      "concepts": "Difference of squares; perfect square trinomials; recognizing the pattern",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "34",
+      "title": "Mixed factoring strategies",
+      "concepts": "Flow chart for choosing a method; factoring with two variables",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "35",
+      "title": "Review and quiz",
+      "concepts": "Factoring relay; quiz on Days 27 to 34",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E7",
+      "title": "Advanced factoring",
+      "concepts": "Sum and difference of cubes; substitution in x⁴ forms; grouping into a difference of squares",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E8",
+      "title": "Factoring in number theory",
+      "concepts": "Integer solutions of xy + x + y = k; factoring for mental arithmetic; proving divisibility",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Graphs of quadratic relations",
+    "lessons": [
+     {
+      "day": "36",
+      "title": "Introducing quadratic relations",
+      "concepts": "Collecting data; curve of best fit; second differences constant; comparing with linear",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "37",
+      "title": "Key features of a parabola",
+      "concepts": "Vertex, axis of symmetry, zeros, y- intercept, optimal value, direction of opening",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "38",
+      "title": "y = x² and y = 2ˣ",
+      "concepts": "Comparing graphs and growth; zero and negative exponents from the pattern",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "39",
+      "title": "Vertical stretch and reflection",
+      "concepts": "Effect of a in y = ax²; stretch vs compression; negative a; step pattern a, 3a, 5a",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "40",
+      "title": "Translations",
+      "concepts": "Effect of k; effect of h; why x − h moves right; vertex (h, k)",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "41",
+      "title": "Vertex form",
+      "concepts": "y = a(x − h)² + k; order of transformations; describing in words; domain of sensible values",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "42",
+      "title": "Sketching from vertex form",
+      "concepts": "Plot vertex; step pattern; axis; labelling five points",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "43",
+      "title": "Finding the equation in vertex form",
+      "concepts": "Substituting the vertex; solving for a using a point; from a graph or description",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "44",
+      "title": "Factored form",
+      "concepts": "y = a(x − r)(x − s); zeros; axis as the average; vertex by substituting",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "45",
+      "title": "Equation from zeros",
+      "concepts": "Solving for a using a point; double zero; modelling arches and paths",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "46",
+      "title": "Standard form to factored form",
+      "concepts": "Factoring to find zeros; y-intercept c; complete sketch",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "47",
+      "title": "Unit review",
+      "concepts": "Matching the three forms; sketching stations",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "48",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 3 and 4",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E9",
+      "title": "Absolute value and horizontal stretches",
+      "concepts": "Graphing y = a(abs(x − h)) + k; effect of k in (kx)²; sideways parabolas",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E10",
+      "title": "Focus and directrix",
+      "concepts": "Parabola as a locus; deriving the equation; reflective property",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Quadratic equations and problems",
+    "lessons": [
+     {
+      "day": "49",
+      "title": "Solving by factoring",
+      "concepts": "Zero product property; set equal to zero; roots vs zeros vs x-intercepts",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "50",
+      "title": "Completing the square, a = 1",
+      "concepts": "Perfect square tiles; half of b, squared; add and subtract; reading the vertex",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "51",
+      "title": "Completing the square, a ≠ 1",
+      "concepts": "Factor a from the first two terms; distribute back; fractions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "52",
+      "title": "Solving from vertex form",
+      "concepts": "Isolate the square; two square roots; exact answers",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "53",
+      "title": "Developing the quadratic formula",
+      "concepts": "Completing the square on ax² + bx + c = 0; meaning of each part",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "54",
+      "title": "Using the quadratic formula",
+      "concepts": "Substituting with signs; simplifying; exact vs approximate; rearranging first",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "55",
+      "title": "Nature of the roots",
+      "concepts": "Two, one or no real roots; link to x- intercepts; value under the root sign",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "56",
+      "title": "Sketching from standard form",
+      "concepts": "Vertex by completing the square or by averaging zeros; partial factoring",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "57",
+      "title": "Projectile problems",
+      "concepts": "Initial height; maximum height; time to land; rejecting negative time",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "58",
+      "title": "Revenue and area problems",
+      "concepts": "Price-change variable; building the quadratic; optimal value; fencing problems",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "59",
+      "title": "Number and geometry problems",
+      "concepts": "Consecutive integers; Pythagorean setups; borders and frames; choosing a method",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "60",
+      "title": "Unit review",
+      "concepts": "Find zeros or find vertex decisions; mixed problems",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "61",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 49 to 59",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E11",
+      "title": "Discriminant and Vieta’s formulas",
+      "concepts": "Finding k for equal roots; sum and product of roots; building new equations from roots",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E12",
+      "title": "Complex numbers preview",
+      "concepts": "i² = −1; complex roots; adding and multiplying complex numbers",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E13",
+      "title": "Quadratic-type equations and inequalities",
+      "concepts": "Substitution in x⁴ equations; rational equations that become quadratic; solving inequalities from graphs",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Similar triangles and right-triangle trigonometry",
+    "lessons": [
+     {
+      "day": "62",
+      "title": "Congruence and similarity",
+      "concepts": "Same size vs same shape; corresponding parts; naming in order; conditions SSS, SAS, AA",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "63",
+      "title": "Solving similar triangles",
+      "concepts": "Scale factor; proportions; nested and bow- tie triangles; area ratio as k²",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "64",
+      "title": "Similar triangle problems",
+      "concepts": "Shadows; mirrors; river widths; scale models",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "65",
+      "title": "Tangent, sine and cosine ratios",
+      "concepts": "Opposite, adjacent, hypotenuse; constant ratios in similar triangles; SOH CAH TOA",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "66",
+      "title": "Finding sides",
+      "concepts": "Choosing the ratio; unknown on top; unknown on the bottom; calculator in degree mode",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "67",
+      "title": "Finding angles",
+      "concepts": "Inverse functions; solving a whole triangle; angle sum check",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "68",
+      "title": "Elevation and depression problems",
+      "concepts": "Drawing the diagram; angle from the horizontal; alternate angles; surveying",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "69",
+      "title": "Two-triangle problems",
+      "concepts": "Shared sides; order of steps; carrying exact values",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E14",
+      "title": "Special angles and 3D problems",
+      "concepts": "Exact values at 30°, 45°, 60°; right triangles in solids; two-observer problems",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Acute-triangle trigonometry",
+    "lessons": [
+     {
+      "day": "70",
+      "title": "Developing the sine law",
+      "concepts": "Dropping an altitude; a/sin A = b/sin B = c/sin C; when it applies",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "71",
+      "title": "Using the sine law",
+      "concepts": "Finding sides; finding angles; solving the triangle",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "72",
+      "title": "Developing the cosine law",
+      "concepts": "Altitude and Pythagoras; link to the 90° case; SAS setup",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "73",
+      "title": "Cosine law for angles",
+      "concepts": "Rearranging for cos A; SSS triangles; largest angle first",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "74",
+      "title": "Choosing a law",
+      "concepts": "Decision chart: right triangle, sine law, cosine law; what information is needed",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "75",
+      "title": "Acute triangle applications",
+      "concepts": "Bearings; navigation; multi-step problems",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "76",
+      "title": "Unit review",
+      "concepts": "Full trigonometry decision practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "77",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 6 and 7",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E15",
+      "title": "Area formulas and the ambiguous case",
+      "concepts": "Area = ½ab sin C; Heron’s formula; obtuse angles; when SSA gives two triangles",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E16",
+      "title": "Contest problem solving 1",
+      "concepts": "Cayley-style questions; similar triangles in contests; area ratios",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E17",
+      "title": "Contest problem solving 2",
+      "concepts": "Galois-style full solutions; clear justification; timed practice",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "MCR3U",
+  "units": [
+   {
+    "number": 1,
+    "title": "Introduction to functions",
+    "lessons": [
+     {
+      "day": "1",
+      "title": "Relations and functions",
+      "concepts": "Mapping diagrams, ordered pairs, graphs, equations; one output per input; vertical line test",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "2",
+      "title": "Function notation",
+      "concepts": "Reading f(x); evaluating f(3); solving f(x) = 5; f(a + 1); interpreting notation in context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "3",
+      "title": "Domain and range",
+      "concepts": "Set notation; from lists and graphs; from equations; restrictions from context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "4",
+      "title": "Parent functions",
+      "concepts": "Graphs of x, x², √x, 1/x, abs(x); key points; domain, range; asymptotes of 1/x",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "5",
+      "title": "Inverse: tables and graphs",
+      "concepts": "Reversing a process; swapping x and y; reflecting in y = x; domain and range swap",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "6",
+      "title": "Inverse: linear, algebraically",
+      "concepts": "Swap and isolate; f⁻¹(x) notation; not the same as a reciprocal; checking",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "7",
+      "title": "Inverse: quadratic, algebraically",
+      "concepts": "Vertex form first; ± root; when the inverse is not a function; restricting the domain",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "8",
+      "title": "Vertical transformations",
+      "concepts": "Effect of a and c; stretch, compression, reflection in the x-axis, shift; mapping points",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "9",
+      "title": "Horizontal transformations",
+      "concepts": "Effect of k and d; stretch by 1/k; reflection in the y-axis; factoring out k",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "10",
+      "title": "Combined transformations",
+      "concepts": "y = af(k(x − d)) + c; order of steps; mapping rule (x/k + d, ay + c)",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "11",
+      "title": "Graphs and equations of transformed functions",
+      "concepts": "Applying to all five parents; stating domain and range; writing an equation from a graph",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "12",
+      "title": "Unit review",
+      "concepts": "Vocabulary, notation, transformation practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "13",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 1 to 11",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E1",
+      "title": "One-to-one, onto and piecewise",
+      "concepts": "Horizontal line test; piecewise graphs; floor function; continuity described informally",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E2",
+      "title": "Composition and functional equations",
+      "concepts": "f(g(x)); f(f⁻¹(x)) = x; finding f from a condition such as f(x + 1) = 2x + 5",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E3",
+      "title": "Graphs of 1/f(x), abs(f(x)), f(abs(x))",
+      "concepts": "Building new graphs from a given one; invariant points; asymptotes at zeros",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Equivalent algebraic expressions",
+    "lessons": [
+     {
+      "day": "14",
+      "title": "Polynomial operations",
+      "concepts": "Adding, subtracting, multiplying; binomial × trinomial; cubing a binomial; order of operations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "15",
+      "title": "Factoring review",
+      "concepts": "Common factor; grouping; simple and complex trinomials; difference of squares; perfect squares",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "16",
+      "title": "Equivalent expressions",
+      "concepts": "Testing by substitution; why a few values do not prove equivalence; one counterexample disproves; proving algebraically",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "17",
+      "title": "Simplifying rational expressions",
+      "concepts": "Factoring top and bottom; cancelling factors, not terms; restrictions from the original; factor of −1",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "18",
+      "title": "Multiplying and dividing rational expressions",
+      "concepts": "Factor, cancel, multiply; reciprocal when dividing; restrictions from divisor’s top and bottom",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "19",
+      "title": "Adding and subtracting: simple denominators",
+      "concepts": "Numerical, monomial denominators; lowest common denominator; brackets when subtracting",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "20",
+      "title": "Adding and subtracting: polynomial denominators",
+      "concepts": "Factor first; LCD from factors; opposite factors; simplify the result; restrictions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "21",
+      "title": "Simplifying radicals",
+      "concepts": "Entire and mixed radicals; perfect square factors; adding like radicals; exact values",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "22",
+      "title": "Multiplying radicals",
+      "concepts": "Coefficients and radicands; distributing; binomial × binomial; conjugates",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "23",
+      "title": "Unit review",
+      "concepts": "Mixed simplification; finding errors",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "24",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 14 to 22",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E4",
+      "title": "Rationalizing and nested radicals",
+      "concepts": "Conjugate denominators; simplifying √(a + 2√b); higher-index radicals",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E5",
+      "title": "Complex fractions and telescoping",
+      "concepts": "Fractions within fractions; partial fractions; telescoping sums",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Quadratic functions and equations",
+    "lessons": [
+     {
+      "day": "25",
+      "title": "Properties and forms of quadratics",
+      "concepts": "Standard, factored, vertex forms; what each shows; second differences",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "26",
+      "title": "Maximum and minimum",
+      "concepts": "Completing the square; partial factoring; averaging zeros; interpreting the value",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "27",
+      "title": "Solving quadratic equations",
+      "concepts": "Factoring; square roots; quadratic formula; exact radical answers",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "28",
+      "title": "Discriminant and zeros",
+      "concepts": "b² − 4ac; two, one, none; finding k for a number of roots; counting zeros from any form",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "29",
+      "title": "Families of quadratics",
+      "concepts": "Same zeros or same vertex; finding a from a point; roots that are radicals",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "30",
+      "title": "Linear-quadratic systems",
+      "concepts": "Setting equal; solving; two, one or no intersections; tangent lines by discriminant",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "31",
+      "title": "Quadratic applications",
+      "concepts": "Projectiles, revenue, area; restricting the domain; communicating the answer",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "32",
+      "title": "Unit review and quiz",
+      "concepts": "Strategy choice; quiz on Days 25 to 31",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E6",
+      "title": "Roots, coefficients and complex numbers",
+      "concepts": "Sum and product of roots; building equations with related roots; complex roots; operations on a + bi",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E7",
+      "title": "Radical equations and quadratic inequalities",
+      "concepts": "Squaring both sides; extraneous roots; sign charts; inequalities from discriminant conditions",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Exponential functions",
+    "lessons": [
+     {
+      "day": "33",
+      "title": "Exponent laws with integer exponents",
+      "concepts": "Product, quotient, power laws; zero and negative exponents; simplifying and evaluating",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "34",
+      "title": "Rational exponents",
+      "concepts": "a^(1/n) as a root; a^(m/n); root then power; negative rational exponents",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "35",
+      "title": "Simplifying with rational exponents",
+      "concepts": "Combining laws; radicals to powers; variable bases",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "36",
+      "title": "Solving exponential equations with a common base",
+      "concepts": "Rewriting both sides; equating exponents; equations that factor; checking",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "37",
+      "title": "Graphs of y = bˣ",
+      "concepts": "b greater than 1 and between 0 and 1; intercept; asymptote; domain, range; why it is a function",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "38",
+      "title": "Comparing function types",
+      "concepts": "First differences, second differences, common ratios; recognizing from tables, graphs and equations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "39",
+      "title": "Transforming exponential functions",
+      "concepts": "y = ab^(k(x − d)) + c; new asymptote; range; mapping points",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "40",
+      "title": "Same function, different bases",
+      "concepts": "4ˣ as 2^(2x); horizontal stretch as a base change; shift as a vertical stretch",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "41",
+      "title": "Equation from a graph or data",
+      "concepts": "Reading asymptote, intercept, ratio; curve fitting with technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "42",
+      "title": "Growth problems",
+      "concepts": "Initial amount × growth factor; doubling time; percent growth; population",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "43",
+      "title": "Decay problems",
+      "concepts": "Half-life; depreciation; cooling; solving for time by graph or trial",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "44",
+      "title": "Unit review",
+      "concepts": "Laws, graphs, modelling practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "45",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 33 to 43",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E8",
+      "title": "Introduction to logarithms",
+      "concepts": "Log as the inverse; converting forms; solving for time exactly; basic log laws",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E9",
+      "title": "Harder exponential equations",
+      "concepts": "Substitution into a quadratic; systems of exponential equations; comparing large powers",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Trigonometric ratios",
+    "lessons": [
+     {
+      "day": "46",
+      "title": "Right triangles and special angles",
+      "concepts": "SOH CAH TOA; 45-45-90 and 30-60-90 triangles; exact values",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "47",
+      "title": "Angles in standard position",
+      "concepts": "Initial and terminal arms; coterminal angles; related acute angle; quadrants",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "48",
+      "title": "Ratios from 0° to 360°",
+      "concepts": "x, y, r definitions; unit circle; CAST rule; values at 0°, 90°, 180°, 270°",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "49",
+      "title": "Finding two angles for one ratio",
+      "concepts": "Sign gives quadrant; related angle; using a point on the terminal arm",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "50",
+      "title": "Reciprocal ratios",
+      "concepts": "csc, sec, cot; evaluating; exact values; calculator use",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "51",
+      "title": "Identities: building blocks",
+      "concepts": "Identity vs equation; quotient and Pythagorean identities; deriving from x, y, r",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "52",
+      "title": "Proving identities",
+      "concepts": "Left side/right side format; change to sine and cosine; common denominators; factoring",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "53",
+      "title": "Sine law and ambiguous case",
+      "concepts": "Review of sine law; SSA; comparing a with b sin A; zero, one or two triangles",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "54",
+      "title": "Cosine law and oblique triangles",
+      "concepts": "SAS, SSS; obtuse angles; choosing a method",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "55",
+      "title": "Two-dimensional problems",
+      "concepts": "Multi-triangle diagrams; bearings; elevation and depression",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "56",
+      "title": "Three-dimensional problems",
+      "concepts": "Drawing the planes; shared edges; order of solving",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "57",
+      "title": "Unit review",
+      "concepts": "Exact values, identities, problem stations",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "58",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 46 to 56",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E10",
+      "title": "Trig equations and harder identities",
+      "concepts": "Solving linear and quadratic trig equations in degrees; identities needing conjugates",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E11",
+      "title": "Triangle proofs and area",
+      "concepts": "Proving sine and cosine laws; circumradius a/sin A = 2R; ½ab sin C; Heron’s formula",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E12",
+      "title": "Radian measure preview",
+      "concepts": "Arc length; converting; unit circle in radians",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Sinusoidal functions",
+    "lessons": [
+     {
+      "day": "59",
+      "title": "Periodic behaviour",
+      "concepts": "Cycle, period, amplitude, axis; reading graphs; predicting future values",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "60",
+      "title": "Graphs of sine and cosine",
+      "concepts": "From unit circle to graph; five key points; zeros, maximum, minimum; domain and range",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "61",
+      "title": "Amplitude and vertical shift",
+      "concepts": "Effect of a and c; axis y = c; range from c − abs(a) to c + abs(a)",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "62",
+      "title": "Period and phase shift",
+      "concepts": "Period = 360°/k; effect of d; factoring k first",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "63",
+      "title": "Sketching with all transformations",
+      "concepts": "Mapping key points; choosing a scale; stating all properties",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "64",
+      "title": "Equation from a graph or description",
+      "concepts": "Finding a, c, k, d; sine and cosine versions of the same graph",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "65",
+      "title": "Modelling periodic situations",
+      "concepts": "Ferris wheels, tides, daylight; time on the x- axis; how changed conditions change the equation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "66",
+      "title": "Review and unit test",
+      "concepts": "Short review; test on Days 59 to 65",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E13",
+      "title": "Tangent and reciprocal graphs",
+      "concepts": "Graph of tan x; asymptotes; csc and sec from sine and cosine; sums of sinusoids",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Sequences and series",
+    "lessons": [
+     {
+      "day": "67",
+      "title": "Sequences as discrete functions",
+      "concepts": "Term notation; discrete vs continuous graphs; general term; function notation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "68",
+      "title": "Recursive sequences",
+      "concepts": "First term and rule; recursive to explicit; Fibonacci-type sequences; spreadsheets",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "69",
+      "title": "Arithmetic sequences",
+      "concepts": "Common difference; tₙ = a + (n − 1)d; number of terms; finding a and d from two terms",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "70",
+      "title": "Geometric sequences",
+      "concepts": "Common ratio; tₙ = arⁿ⁻¹; exponential link; classifying sequences",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "71",
+      "title": "Arithmetic series",
+      "concepts": "Gauss’s pairing; Sₙ formulas; finding n first; applications",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "72",
+      "title": "Geometric series",
+      "concepts": "Deriving Sₙ by subtracting; using the formula; applications",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "73",
+      "title": "Pascal’s triangle and binomial expansion",
+      "concepts": "Patterns in rows and diagonals; expanding (a + b)ⁿ; signs and coefficients",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "74",
+      "title": "Review and quiz",
+      "concepts": "Arithmetic, geometric or neither sorting; quiz on Days 67 to 73",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E14",
+      "title": "Infinite series and sigma notation",
+      "concepts": "Convergence when abs(r) is less than 1; sum to infinity; repeating decimals; sigma rules",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E15",
+      "title": "Proof by induction",
+      "concepts": "Base case; inductive step; proving sum formulas; divisibility",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E16",
+      "title": "Recurrences and special sums",
+      "concepts": "Sums of squares and cubes; method of differences; solving simple recurrences",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "title": "Financial applications",
+    "lessons": [
+     {
+      "day": "75",
+      "title": "Simple interest",
+      "concepts": "I = Prt; linear growth; arithmetic sequence link",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "76",
+      "title": "Compound interest: future value",
+      "concepts": "A = P(1 + i)ⁿ; i per period, n periods; compounding frequency; geometric link",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "77",
+      "title": "Present value, rate and time",
+      "concepts": "Rearranging for P and i; finding n by guess and check or technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "78",
+      "title": "Annuities: amount",
+      "concepts": "Timeline; payments as a geometric series; deriving the formula; finding the payment",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "79",
+      "title": "Annuities: present value",
+      "concepts": "Bringing payments back; loans and pensions; total interest paid",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "80",
+      "title": "Changing annuity conditions",
+      "concepts": "Payment size, frequency, rate and term; TVM solver or spreadsheet; mortgages",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "81",
+      "title": "Review and unit test",
+      "concepts": "Formula selection; test on Units 7 and 8",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E17",
+      "title": "Amortization and mixed annuities",
+      "concepts": "Building an amortization table; deferred annuities; annuities with mismatched periods",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E18",
+      "title": "Contest problem solving 1",
+      "concepts": "Fermat-style questions; functional, sequence and geometry problems",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E19",
+      "title": "Contest problem solving 2",
+      "concepts": "Hypatia-style full solutions; proof writing; timed practice",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "MHF4U",
+  "units": [
+   {
+    "number": 1,
+    "title": "Polynomial functions",
+    "lessons": [
+     {
+      "day": "1",
+      "title": "Functions review",
+      "concepts": "Function test; domain and range; interval notation; transformations from Grade 11",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "2",
+      "title": "Power functions",
+      "concepts": "Definition of a polynomial; degree; leading coefficient; graphs of xⁿ; odd vs even powers",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "3",
+      "title": "Polynomial graph features",
+      "concepts": "End behaviour; maximum number of turning points and zeros; local and absolute extremes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "4",
+      "title": "Finite differences",
+      "concepts": "Constant nth differences; link to a × n!; comparing with sinusoidal and exponential",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "5",
+      "title": "Factored form and zeros",
+      "concepts": "x-intercepts; order 1, 2, 3 behaviour; sign of intervals; sketching",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "6",
+      "title": "Equations and families of polynomials",
+      "concepts": "Same zeros, different a; solving for a with a point; writing from a graph",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "7",
+      "title": "Even and odd functions",
+      "concepts": "Symmetry in the y-axis and origin; testing f(−x); even-degree vs even function",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "8",
+      "title": "Transforming power functions",
+      "concepts": "y = a(k(x − d))ⁿ + c; mapping points; equations from descriptions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "9",
+      "title": "Unit review",
+      "concepts": "Sketching and equation stations",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "10",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 1 to 8",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E1",
+      "title": "Absolute value and piecewise functions",
+      "concepts": "Writing as piecewise; solving absolute value equations and inequalities; graphs with two absolute values",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E2",
+      "title": "Interpolation",
+      "concepts": "Polynomial through given points; Lagrange form; unique polynomial of degree n through n + 1 points",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Polynomial equations and inequalities",
+    "lessons": [
+     {
+      "day": "11",
+      "title": "Long division",
+      "concepts": "Division algorithm; placeholders for missing terms; quotient and remainder statement; restrictions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "12",
+      "title": "Synthetic division",
+      "concepts": "Setup; linear divisors x − k; divisors ax − b; linking to long division",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "13",
+      "title": "Remainder theorem",
+      "concepts": "P(k) as remainder; divisor ax − b; finding an unknown coefficient",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "14",
+      "title": "Factor theorem",
+      "concepts": "Zero remainder; integral and rational zero tests; factoring cubics",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "15",
+      "title": "Factoring quartics and cubes",
+      "concepts": "Repeated use of the theorem; grouping; sum and difference of cubes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "16",
+      "title": "Solving polynomial equations",
+      "concepts": "Factor and solve; real vs non-real roots; roots, zeros and x-intercepts; technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "17",
+      "title": "Polynomial modelling",
+      "concepts": "Volume and box problems; rejecting roots by context",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "18",
+      "title": "Linear inequalities and meaning",
+      "concepts": "Inequality vs equation; compound inequalities; number line; interval notation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "19",
+      "title": "Polynomial inequalities by graph",
+      "concepts": "Above and below the axis; reading intervals; technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "20",
+      "title": "Polynomial inequalities algebraically",
+      "concepts": "Factor; sign chart; including endpoints; double roots",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "21",
+      "title": "Unit review",
+      "concepts": "Factor, solve, inequality mix",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "22",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 11 to 20",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E3",
+      "title": "Roots and coefficients",
+      "concepts": "Vieta’s formulas for cubics; building a polynomial with transformed roots; symmetric sums",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E4",
+      "title": "Complex roots",
+      "concepts": "Fundamental theorem of algebra; conjugate root theorem; factoring over the complex numbers",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E5",
+      "title": "Proving inequalities",
+      "concepts": "AM-GM; squares are non-negative; Cauchy- Schwarz introduction",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Rational functions",
+    "lessons": [
+     {
+      "day": "23",
+      "title": "Reciprocal of a linear function",
+      "concepts": "Vertical and horizontal asymptotes; behaviour near them; intercepts; intervals of increase",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "24",
+      "title": "Reciprocal of a quadratic function",
+      "concepts": "Zero, one or two vertical asymptotes; local extreme between them; symmetry",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "25",
+      "title": "Linear over linear",
+      "concepts": "Horizontal asymptote as ratio of leading coefficients; intercepts; end behaviour; sketching",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "26",
+      "title": "Holes vs asymptotes; full sketches",
+      "concepts": "Common factors; locating a hole; organizing key features into a sketch",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "27",
+      "title": "Solving rational equations",
+      "concepts": "Restrictions; multiplying by LCD; extraneous roots; x-intercepts as roots",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "28",
+      "title": "Solving rational inequalities",
+      "concepts": "Move all to one side; single fraction; sign chart; never multiplying by an unknown sign",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "29",
+      "title": "Rational function applications",
+      "concepts": "Concentration, average cost, work-rate problems; meaning of asymptotes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "30",
+      "title": "Review and unit test",
+      "concepts": "Short review; test on Days 23 to 29",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E6",
+      "title": "Oblique asymptotes and partial fractions",
+      "concepts": "Higher-degree numerators; long division for asymptotes; decomposing into partial fractions",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Trigonometric functions in radians",
+    "lessons": [
+     {
+      "day": "31",
+      "title": "Radian measure",
+      "concepts": "Arc length over radius; π rad = 180°; converting; exact and decimal forms; a = rθ",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "32",
+      "title": "Ratios in radians",
+      "concepts": "Unit circle; special angles π/6, π/4, π/3; CAST; calculator in radian mode",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "33",
+      "title": "Reciprocal ratios in radians",
+      "concepts": "Exact csc, sec, cot; undefined values; quadrant angles",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "34",
+      "title": "Graphs of sine and cosine in radians",
+      "concepts": "Scale in π; period 2π; amplitude; key points",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "35",
+      "title": "Graph of tangent",
+      "concepts": "Ratio of sine to cosine; asymptotes; period π; domain and range",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "36",
+      "title": "Graphs of csc, sec, cot",
+      "concepts": "Reciprocal of y-values; asymptotes at zeros; range gaps",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "37",
+      "title": "Transforming sinusoidal graphs",
+      "concepts": "a, k, d, c; period 2π/k; phase shift; five-point method",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "38",
+      "title": "Writing sinusoidal equations",
+      "concepts": "From graphs; from properties; several correct answers",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "39",
+      "title": "Sinusoidal modelling",
+      "concepts": "Tides, temperature, springs; choosing sine or cosine; predicting values",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "40",
+      "title": "Unit review",
+      "concepts": "Exact value drills; graphing",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "41",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 31 to 39",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E7",
+      "title": "Inverse trigonometric functions",
+      "concepts": "Restricted domains; graphs of arcsin, arccos, arctan; composition such as sin(arccos x)",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E8",
+      "title": "Sector area and angular speed",
+      "concepts": "Sector and segment area; angular vs linear velocity; gears and wheels",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Trigonometric identities and equations",
+    "lessons": [
+     {
+      "day": "42",
+      "title": "Equivalent trig expressions",
+      "concepts": "Even/odd properties; co-function identities from right triangles; shifts by π/2 and π",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "43",
+      "title": "Compound angle formulas: sine and cosine",
+      "concepts": "Development from the unit circle; addition and subtraction; avoiding sin(A + B) = sin A + sin B",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "44",
+      "title": "Using compound angles",
+      "concepts": "Exact values such as π/12; tangent formula; given ratios in quadrants",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "45",
+      "title": "Double angle formulas",
+      "concepts": "Deriving from compound angles; three forms of cos 2x; evaluating",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "46",
+      "title": "Proving identities 1",
+      "concepts": "Strategies; quotient, reciprocal, Pythagorean; counterexamples",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "47",
+      "title": "Proving identities 2",
+      "concepts": "Compound and double angle proofs; factoring; conjugates",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "48",
+      "title": "Linear trig equations",
+      "concepts": "Isolate; related angle; all solutions from 0 to 2π; graph check",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "49",
+      "title": "Quadratic trig equations",
+      "concepts": "Factoring; quadratic formula; rejecting values beyond −1 to 1; using identities first",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "50",
+      "title": "Trig equations with multiple angles",
+      "concepts": "Solving for 2x then x; widening the interval; application questions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "51",
+      "title": "Unit review",
+      "concepts": "Proof gallery; equation practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "52",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 42 to 50",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E9",
+      "title": "Half-angle and sum-to- product",
+      "concepts": "Deriving formulas; triple angles; a sin x + b cos x as one sinusoid",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E10",
+      "title": "General solutions and triangle identities",
+      "concepts": "Adding 2πn; identities when A + B + C = π; contest trigonometry",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E11",
+      "title": "Polar form of complex numbers",
+      "concepts": "Modulus and argument; multiplying in polar form; De Moivre’s theorem; roots of unity",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Exponential and logarithmic functions",
+    "lessons": [
+     {
+      "day": "53",
+      "title": "Inverse of an exponential function",
+      "concepts": "Review of y = bˣ; reflecting in y = x; domain, range and asymptote swap",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "54",
+      "title": "Meaning of a logarithm",
+      "concepts": "Log as an exponent; converting forms; evaluating exactly; estimating; common log",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "55",
+      "title": "Graphs and transformations of logs",
+      "concepts": "Key points; vertical asymptote; y = a log(k(x − d)) + c; domain",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "56",
+      "title": "Power law and change of base",
+      "concepts": "Deriving the power law; evaluating any base; solving bˣ = c",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "57",
+      "title": "Product and quotient laws",
+      "concepts": "Deriving from exponent laws; expanding; condensing; restrictions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "58",
+      "title": "Equivalent forms",
+      "concepts": "Combining laws; logs of roots; showing two graphs are the same",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "59",
+      "title": "Solving exponential equations",
+      "concepts": "Common base; taking logs of both sides; quadratic-type; extraneous roots",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "60",
+      "title": "Solving logarithmic equations",
+      "concepts": "Single log to exponential form; log = log; checking the domain",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "61",
+      "title": "Log scales",
+      "concepts": "pH; decibels; Richter; comparing intensity by powers of 10",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "62",
+      "title": "Growth and decay applications",
+      "concepts": "Doubling time and half-life; compound interest; solving for time; curve fitting",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "63",
+      "title": "Unit review",
+      "concepts": "Laws, equations, modelling",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "64",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 53 to 62",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E12",
+      "title": "The number e and natural logs",
+      "concepts": "Limit of (1 + 1/n)ⁿ; continuous compounding; ln laws; Newton’s law of cooling",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E13",
+      "title": "Logarithmic inequalities and systems",
+      "concepts": "Base between 0 and 1 reverses the sign; variable bases; systems with logs; contest problems",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Rates of change",
+    "lessons": [
+     {
+      "day": "65",
+      "title": "Average rate of change",
+      "concepts": "Secant slope; from tables, graphs, equations; units; positive, negative, zero, varying",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "66",
+      "title": "Instantaneous rate of change",
+      "concepts": "Tangent slope; shrinking intervals; preceding, following and centred intervals",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "67",
+      "title": "Estimating with the difference quotient",
+      "concepts": "(f(a + h) − f(a))/h with small h; polynomial, rational, trig, exponential, log examples",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "68",
+      "title": "Rate of change problems",
+      "concepts": "Sketching from a description; speed from distance-time; rate at a maximum or minimum",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E14",
+      "title": "Limits and first principles",
+      "concepts": "Limit notation; simplifying the difference quotient; exact slope of a tangent",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "title": "Combining functions",
+    "lessons": [
+     {
+      "day": "69",
+      "title": "Sums and differences of functions",
+      "concepts": "Adding y-values; domain overlap; superposition; even and odd results",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "70",
+      "title": "Products of functions",
+      "concepts": "Multiplying y-values; zeros; damped oscillation; symmetry of products",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "71",
+      "title": "Quotients of functions",
+      "concepts": "Domain exclusions; asymptotes and holes; tan x as a quotient",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "72",
+      "title": "Composition of functions",
+      "concepts": "f(g(x)) from tables, graphs, equations; order matters; domain of a composite",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "73",
+      "title": "Composition with inverses and transformations",
+      "concepts": "f(f⁻¹(x)) = x; transformations as composition with linear functions; applications",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "74",
+      "title": "Solving equations with no algebraic method",
+      "concepts": "Graphing both sides; systematic trial; inequalities such as x greater than cos x",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "75",
+      "title": "Comparing and choosing function models",
+      "concepts": "Features of all function types; fitting data; justifying a model",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "76",
+      "title": "Unit review",
+      "concepts": "Units 7 and 8 mixed practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "77",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 7 and 8",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E15",
+      "title": "Functional equations and iteration",
+      "concepts": "Substitution strategies; Cauchy-type equations; iterating a function; fixed points",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E16",
+      "title": "Parametric and polar graphs",
+      "concepts": "Eliminating a parameter; polar coordinates; circles, roses and cardioids",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E17",
+      "title": "Contest problem solving 1",
+      "concepts": "Euclid-style questions on polynomials, logs and trigonometry",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E18",
+      "title": "Contest problem solving 2",
+      "concepts": "Full solutions in CSMC and Euclid style; timed practice",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "MDM4U",
+  "units": [
+   {
+    "number": 1,
+    "title": "Counting and permutations",
+    "lessons": [
+     {
+      "day": "1",
+      "title": "Organized counting",
+      "concepts": "Lists, tree diagrams, tables; outcomes; systematic listing",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "2",
+      "title": "Multiplicative counting principle",
+      "concepts": "Independent stages; with and without repetition; licence plates, passwords",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "3",
+      "title": "Additive counting principle",
+      "concepts": "Mutually exclusive cases; splitting into cases; indirect counting (total minus unwanted)",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "4",
+      "title": "Factorials",
+      "concepts": "Definition; 0! = 1; simplifying factorial fractions; solving equations with n!",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "5",
+      "title": "Permutations of distinct objects",
+      "concepts": "Order matters; P(n, r) formula; choosing between formula and boxes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "6",
+      "title": "Permutations with restrictions",
+      "concepts": "Fixed positions; items together; items apart; cases",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "7",
+      "title": "Permutations with like objects",
+      "concepts": "Dividing by repeats; word arrangements; grid paths",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "8",
+      "title": "Review and quiz",
+      "concepts": "Strategy selection; quiz on Days 1 to 7",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E1",
+      "title": "Circular arrangements and derangements",
+      "concepts": "Round tables; necklaces; nobody in the right place",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E2",
+      "title": "Pigeonhole principle and bijections",
+      "concepts": "Guaranteed matches; matching one counting problem with another; proof writing",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Combinations and Pascal’s triangle",
+    "lessons": [
+     {
+      "day": "9",
+      "title": "Combinations",
+      "concepts": "Order does not matter; C(n, r) from P(n, r); notation; symmetry C(n, r) = C(n, n − r)",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "10",
+      "title": "Combinations with conditions",
+      "concepts": "Committees; must include or exclude; at least and at most; direct vs indirect",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "11",
+      "title": "Permutation or combination",
+      "concepts": "Deciding whether order matters; problems using both; card hands",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "12",
+      "title": "Sets and Venn diagrams",
+      "concepts": "Union, intersection, complement; inclusion- exclusion for two and three sets",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "13",
+      "title": "Subsets and total selections",
+      "concepts": "2ⁿ subsets; choosing at least one; choosing from identical items",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "14",
+      "title": "Pascal’s triangle",
+      "concepts": "Entries as C(n, r); Pascal’s identity; row sums; path counting",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "15",
+      "title": "Binomial theorem",
+      "concepts": "Expanding (a + b)ⁿ; general term; finding a specific term",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "16",
+      "title": "Unit review",
+      "concepts": "Mixed counting problems",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "17",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 1 and 2",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E3",
+      "title": "Stars and bars",
+      "concepts": "Distributing identical objects; non-negative integer solutions; minimum conditions",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E4",
+      "title": "Combinatorial proofs",
+      "concepts": "Counting one set two ways; hockey-stick and Vandermonde identities",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E5",
+      "title": "Generating functions",
+      "concepts": "Polynomials that count; coin and dice problems; partitions",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Probability",
+    "lessons": [
+     {
+      "day": "18",
+      "title": "Experimental probability",
+      "concepts": "Probability from 0 to 1; trials; relative frequency; simulation with technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "19",
+      "title": "Theoretical probability",
+      "concepts": "Sample space; discrete vs continuous; equally likely outcomes; P = favourable/total; sums to 1; complement",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "20",
+      "title": "Experimental vs theoretical",
+      "concepts": "Law of large numbers; running many trials; subjective probability; odds for and against",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "21",
+      "title": "Mutually exclusive events",
+      "concepts": "Either/or; addition rule; subtracting the overlap; Venn diagrams",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "22",
+      "title": "Independent and dependent events",
+      "concepts": "Multiplication rule; with and without replacement; tree diagrams",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "23",
+      "title": "Conditional probability",
+      "concepts": "P(A given B); two-way tables; testing for independence",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "24",
+      "title": "Probability with permutations",
+      "concepts": "Arrangements in numerator and denominator; birthday problem",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "25",
+      "title": "Probability with combinations",
+      "concepts": "Cards, committees, lotteries; at least one",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "26",
+      "title": "Unit review",
+      "concepts": "Choosing rules; common fallacies",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "27",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 18 to 25",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E6",
+      "title": "Bayes’ theorem",
+      "concepts": "Reversing conditions; medical test accuracy; Monty Hall",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E7",
+      "title": "Geometric probability and Markov chains",
+      "concepts": "Area models; transition matrices; steady state; random walks",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Discrete probability distributions",
+    "lessons": [
+     {
+      "day": "28",
+      "title": "Random variables and distributions",
+      "concepts": "Discrete random variable; probability table; probability histogram; total of 1",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "29",
+      "title": "Expected value",
+      "concepts": "Weighted average; formula; meaning over many trials; fair games",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "30",
+      "title": "Uniform distribution",
+      "concepts": "Equal probabilities; P = 1/n; expected value; examples",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "31",
+      "title": "Binomial distribution: building it",
+      "concepts": "Bernoulli trials; success and failure; formula C(n, x)pˣqⁿ⁻ˣ",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "32",
+      "title": "Binomial distribution: using it",
+      "concepts": "E(X) = np; at least/at most; graph shape as p changes; technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "33",
+      "title": "Hypergeometric distribution: building it",
+      "concepts": "Dependent trials; without replacement; formula from combinations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "34",
+      "title": "Hypergeometric distribution: using it",
+      "concepts": "Expected value ra/n; quality control; comparing with binomial for large populations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "35",
+      "title": "Choosing a distribution",
+      "concepts": "Decision chart; comparing shapes, trials and conditions; mixed problems",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "36",
+      "title": "Unit review",
+      "concepts": "Simulation and problem stations",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "37",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 28 to 35",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E8",
+      "title": "Geometric and Poisson distributions",
+      "concepts": "Waiting time; rare events; formulas and expected values",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E9",
+      "title": "Variance of random variables",
+      "concepts": "Var(X) and standard deviation; linear changes; variance of a binomial; linearity of expectation",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Collecting and organizing data",
+    "lessons": [
+     {
+      "day": "38",
+      "title": "Role of data and variability",
+      "concepts": "Why data vary; one-variable vs two-variable questions; single values vs trends; examples from society",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "39",
+      "title": "Types of data",
+      "concepts": "Categorical vs numerical; discrete vs continuous; cross-sectional vs longitudinal; primary vs secondary",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "40",
+      "title": "Populations and sampling",
+      "concepts": "Census vs sample; simple random, systematic, stratified, cluster, multi-stage, convenience, voluntary",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "41",
+      "title": "Bias",
+      "concepts": "Sampling, non-response, measurement and response bias; spotting and fixing bias",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "42",
+      "title": "Survey design",
+      "concepts": "Question types; leading and loaded wording; order; privacy and ethics",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "43",
+      "title": "Experiments and observational studies",
+      "concepts": "Control and treatment groups; random assignment; placebo; blinding; hidden variables",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "44",
+      "title": "Finding and organizing secondary data",
+      "concepts": "Statistics Canada and other sources; reliability; cleaning; spreadsheets and filters",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E10",
+      "title": "Advanced study design",
+      "concepts": "Blocking and matched pairs; reproducing a published study; data ethics and AI data sets",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "One-variable statistics and the normal distribution",
+    "lessons": [
+     {
+      "day": "45",
+      "title": "Displaying one-variable data",
+      "concepts": "Frequency tables; class intervals; bar graph vs histogram; frequency polygons; relative and cumulative frequency",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "46",
+      "title": "Shape of a distribution",
+      "concepts": "Symmetric, skewed, uniform, bimodal; effect of interval width; misleading graphs",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "47",
+      "title": "Measures of central tendency",
+      "concepts": "Mean, median, mode; weighted mean; grouped data; outliers; choosing a measure",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "48",
+      "title": "Range, quartiles and percentiles",
+      "concepts": "IQR; box plots; outlier rule; percentile position",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "49",
+      "title": "Variance and standard deviation",
+      "concepts": "Deviations; why square; population vs sample formulas; grouped data; technology",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "50",
+      "title": "Z-scores",
+      "concepts": "Distance in standard deviations; comparing across data sets",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "51",
+      "title": "Interpreting one-variable summaries",
+      "concepts": "Comparing groups; writing conclusions backed by evidence",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "52",
+      "title": "Continuous distributions",
+      "concepts": "Area as probability; P of a single value is 0; uniform continuous; need for a model",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "53",
+      "title": "Normal distribution",
+      "concepts": "Bell curve; mean and spread; 68-95-99.7 rule; when data are approximately normal",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "54",
+      "title": "Normal probabilities",
+      "concepts": "Standard normal; z-table or technology; less than, greater than, between",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "55",
+      "title": "Working backwards from a probability",
+      "concepts": "Finding the value for a percentile; cut-off scores; unknown mean or standard deviation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "56",
+      "title": "Normal approximation to the binomial",
+      "concepts": "Conditions np and nq above 5; mean np; standard deviation √(npq); continuity correction",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "57",
+      "title": "Margin of error and confidence",
+      "concepts": "Reading poll statements; confidence level; effect of sample size",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "58",
+      "title": "Unit review",
+      "concepts": "Technology and interpretation practice",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "59",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 5 and 6",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E11",
+      "title": "Central limit theorem and intervals",
+      "concepts": "Sampling distributions; standard error; building confidence intervals for means and proportions",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E12",
+      "title": "Hypothesis testing",
+      "concepts": "Null and alternative; p-values; one- and two-tailed tests; Type I and II errors",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Two-variable statistics",
+    "lessons": [
+     {
+      "day": "60",
+      "title": "Scatter plots and correlation",
+      "concepts": "Independent and dependent variables; form, direction, strength; r from −1 to 1",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "61",
+      "title": "Linear regression",
+      "concepts": "Least squares idea; equation with technology; interpreting slope and intercept",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "62",
+      "title": "Residuals, outliers and r²",
+      "concepts": "Residual plots; influential points; meaning of r²",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "63",
+      "title": "Non-linear regression",
+      "concepts": "Quadratic, exponential and power models; choosing with residuals and r²; extrapolation risk",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "64",
+      "title": "Cause and effect",
+      "concepts": "Causal, common cause, reverse, accidental, presumed relationships; hidden variables",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "65",
+      "title": "Categorical pairs and two-way tables",
+      "concepts": "Segmented bar graphs; conditional percentages; drawing conclusions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "66",
+      "title": "Evaluating statistics in the media",
+      "concepts": "Validity checklist; misleading indices and graphs; source, sample, claim",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "67",
+      "title": "Occupations and uses of statistics; review",
+      "concepts": "Careers that use data; index numbers such as CPI; unit review",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "68",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 60 to 67",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E13",
+      "title": "Regression by hand and inference",
+      "concepts": "Deriving least squares; calculating r by formula; multiple regression preview",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E14",
+      "title": "Chi-square tests",
+      "concepts": "Goodness of fit; independence in two-way tables; degrees of freedom",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "title": "Culminating data investigation",
+    "lessons": [
+     {
+      "day": "69",
+      "title": "Choosing a question",
+      "concepts": "Narrowing a topic; testable question; hypothesis; checking that data exist",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "70",
+      "title": "Investigation plan",
+      "concepts": "Variables; data sources; timeline; ethics; teacher conference",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "71",
+      "title": "Gathering and cleaning data",
+      "concepts": "Recording sources; handling missing values; organizing in a spreadsheet",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "72",
+      "title": "One-variable analysis",
+      "concepts": "Graphs; summaries; what each shows about the question",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "73",
+      "title": "Two-variable analysis",
+      "concepts": "Regression; residuals; possible hidden variables",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "74",
+      "title": "Drawing conclusions",
+      "concepts": "Answering the question; strength of evidence; limitations; next questions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "75",
+      "title": "Report and presentation",
+      "concepts": "Report structure; citing; visual design; rehearsal",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "76",
+      "title": "Presentations and peer critique",
+      "concepts": "Presenting; answering questions; constructive critique",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E15",
+      "title": "Coding for data",
+      "concepts": "Python or R basics; importing data; summary statistics; plots; simulation",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E16",
+      "title": "Contest problem solving 1",
+      "concepts": "Euclid-style counting and probability; casework; complementary counting",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E17",
+      "title": "Contest problem solving 2",
+      "concepts": "Recursion in counting; expected value problems; full written solutions",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "MCV4U",
+  "units": [
+   {
+    "number": 1,
+    "title": "Limits and rates of change",
+    "lessons": [
+     {
+      "day": "1",
+      "title": "Algebra skills for calculus",
+      "concepts": "Factoring; rationalizing numerators; simplifying difference quotients; function notation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "2",
+      "title": "Average and instantaneous rates",
+      "concepts": "Secant and tangent slopes; shrinking intervals; units; real situations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "3",
+      "title": "Idea of a limit",
+      "concepts": "Limits of sequences; limits from tables and graphs; left and right limits; when a limit does not exist",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "4",
+      "title": "Evaluating limits 1",
+      "concepts": "Direct substitution; limit properties; 0/0 form; factoring",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "5",
+      "title": "Evaluating limits 2",
+      "concepts": "Rationalizing; common denominators; change of variable; piecewise functions",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "6",
+      "title": "Continuity",
+      "concepts": "Three conditions; removable, jump and infinite discontinuities; finding a constant for continuity",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "7",
+      "title": "Slope of a tangent",
+      "concepts": "Limit of (f(a + h) − f(a))/h; tangent equation; polynomial, rational, radical examples",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "8",
+      "title": "Rates of change with limits",
+      "concepts": "Velocity; marginal cost; exact rate compared with estimates",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "9",
+      "title": "Review and unit test",
+      "concepts": "Short review; test on Days 1 to 8",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E1",
+      "title": "Formal limits",
+      "concepts": "Epsilon-delta definition; proving linear limits; squeeze theorem",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E2",
+      "title": "Limits at infinity and key theorems",
+      "concepts": "End behaviour; intermediate value theorem; (sin x)/x as x approaches 0",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Derivatives",
+    "lessons": [
+     {
+      "day": "10",
+      "title": "The derivative function",
+      "concepts": "First principles; f′(x) and dy/dx notation; derivative as a function; domain",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "11",
+      "title": "Graphs of f and f′",
+      "concepts": "Sketching f′ from f; where slope is positive, negative, zero; corners, cusps, vertical tangents",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "12",
+      "title": "Constant and power rules",
+      "concepts": "Pattern from first principles; constant, constant multiple; natural number exponents",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "13",
+      "title": "Sum and difference rules",
+      "concepts": "Polynomials; negative and rational exponents; rewriting before differentiating",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "14",
+      "title": "Tangent and normal problems",
+      "concepts": "Horizontal tangents; given slope; tangents from an outside point",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "15",
+      "title": "Product rule",
+      "concepts": "Why it is not f′g′; development; three factors; verifying by expanding",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "16",
+      "title": "Quotient rule",
+      "concepts": "Development from the product rule; simplifying; using negative exponents instead",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "17",
+      "title": "Chain rule",
+      "concepts": "Composite functions; inner and outer; power of a function; Leibniz form",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "18",
+      "title": "Combining rules",
+      "concepts": "Product with chain; quotient with chain; factoring answers; radicals",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "19",
+      "title": "Unit review",
+      "concepts": "Rule selection; error analysis",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "20",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 10 to 18",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E3",
+      "title": "Implicit differentiation",
+      "concepts": "Differentiating both sides; tangents to circles and ellipses; second derivatives implicitly",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E4",
+      "title": "Related rates",
+      "concepts": "Ladder, cone and shadow problems; differentiate before substituting",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E5",
+      "title": "Proving the rules",
+      "concepts": "Power rule by binomial theorem; product and chain rule proofs; differentiability implies continuity",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Curve sketching",
+    "lessons": [
+     {
+      "day": "21",
+      "title": "Increasing and decreasing",
+      "concepts": "Sign of f′; critical numbers; interval charts",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "22",
+      "title": "Local extremes",
+      "concepts": "First derivative test; critical points that are not extremes; f′ undefined",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "23",
+      "title": "Second derivative and concavity",
+      "concepts": "Rate of change of a rate of change; concave up and down; notation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "24",
+      "title": "Points of inflection",
+      "concepts": "Where concavity changes; f″ = 0 is not enough; second derivative test",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "25",
+      "title": "Asymptotes",
+      "concepts": "Vertical; horizontal by limits at infinity; behaviour on each side; oblique",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "26",
+      "title": "Sketching polynomials",
+      "concepts": "Full algorithm: intercepts, symmetry, extremes, inflection, end behaviour",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "27",
+      "title": "Sketching rational functions",
+      "concepts": "Domain; asymptotes; derivative charts; combining features",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "28",
+      "title": "Graphs of f, f′ and f″",
+      "concepts": "Moving between the three; sketching f from facts about derivatives",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "29",
+      "title": "Unit review",
+      "concepts": "Sketch stations; matching graphs",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "30",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 21 to 28",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E6",
+      "title": "Mean value theorem",
+      "concepts": "Rolle’s theorem; mean value theorem; using it to prove inequalities",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E7",
+      "title": "L’Hôpital and Newton’s method",
+      "concepts": "Indeterminate forms; linear approximation; iterating toward a root",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Motion and optimization",
+    "lessons": [
+     {
+      "day": "31",
+      "title": "Displacement, velocity, acceleration",
+      "concepts": "Derivative connections; sign meaning; at rest; changing direction",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "32",
+      "title": "Motion problems",
+      "concepts": "Speeding up vs slowing down; total distance; reading motion graphs",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "33",
+      "title": "Absolute extremes on an interval",
+      "concepts": "Extreme value idea; checking critical points and endpoints",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "34",
+      "title": "Optimization: area and volume",
+      "concepts": "Draw, label, constraint, one variable, domain, derivative, verify",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "35",
+      "title": "Optimization: distance and time",
+      "concepts": "Minimum distance; travel time; justifying the extreme",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "36",
+      "title": "Optimization: cost and revenue",
+      "concepts": "Cost per surface; price changes; marginal cost, revenue, profit",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "37",
+      "title": "Rates in science and social science",
+      "concepts": "Population, concentration, flow; interpreting derivatives in words",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "38",
+      "title": "Review and unit test",
+      "concepts": "Problem-solving clinic; test on Days 31 to 37",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E8",
+      "title": "Harder optimization",
+      "concepts": "Inscribed solids; optimizing with parameters; Snell’s law; comparing with AM-GM",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Derivatives of exponential and trigonometric functions",
+    "lessons": [
+     {
+      "day": "39",
+      "title": "The number e and y = eˣ",
+      "concepts": "Investigating slopes of bˣ; function equal to its derivative; ln x as the inverse",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "40",
+      "title": "Derivative of e to a function",
+      "concepts": "Chain rule; products and quotients with e",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "41",
+      "title": "Derivative of bˣ",
+      "concepts": "Derivative bˣ ln b; chain rule; tangents",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "42",
+      "title": "Exponential applications",
+      "concepts": "Growth and decay rates; optimization; curve features",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "43",
+      "title": "Derivatives of sine and cosine",
+      "concepts": "Graphical investigation of slopes; radians required; proof idea with limits",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "44",
+      "title": "Trig derivatives with other rules",
+      "concepts": "Chain rule; sin²x vs sin(x²); products; tan x by quotient rule",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "45",
+      "title": "Trig applications",
+      "concepts": "Extremes on an interval; oscillation; optimization with angles",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "46",
+      "title": "Unit review",
+      "concepts": "Mixed derivatives",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "47",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 39 to 45",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E9",
+      "title": "Logarithmic differentiation",
+      "concepts": "Derivative of ln x and log x; products of many factors; y = xˣ",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E10",
+      "title": "Inverse trig derivatives",
+      "concepts": "arcsin, arccos, arctan by implicit differentiation; csc, sec, cot",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E11",
+      "title": "Introduction to integration",
+      "concepts": "Antiderivatives; area as a sum; definite integrals; fundamental theorem; substitution",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E12",
+      "title": "Differential equations and series",
+      "concepts": "Separable equations; growth model; Maclaurin series for eˣ, sin x, cos x",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Introduction to vectors",
+    "lessons": [
+     {
+      "day": "48",
+      "title": "Vectors and scalars",
+      "concepts": "Magnitude and direction; bearings; equal, opposite, parallel vectors; notation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "49",
+      "title": "Adding and subtracting vectors",
+      "concepts": "Triangle and parallelogram methods; zero vector; finding resultants with trig",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "50",
+      "title": "Scalar multiplication",
+      "concepts": "Effect on length and direction; unit vectors; collinear vectors; linear combinations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "51",
+      "title": "Properties of vector operations",
+      "concepts": "Commutative, associative, distributive; simplifying expressions; simple geometry proofs",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "52",
+      "title": "Forces",
+      "concepts": "Resultant and equilibrant; components; inclined planes; tension",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "53",
+      "title": "Velocity",
+      "concepts": "Relative velocity; planes in wind; boats in current; heading vs track",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "54",
+      "title": "Cartesian vectors in two-space",
+      "concepts": "Position vectors; components; i and j; converting magnitude-direction form; operations",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "55",
+      "title": "Points and vectors in three-space",
+      "concepts": "Axes and octants; plotting; i, j, k; distance and magnitude",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "56",
+      "title": "Operations in three-space",
+      "concepts": "Adding, scaling; vector between points; collinear points; parallelogram vertices",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "57",
+      "title": "Unit review",
+      "concepts": "Geometric and algebraic methods side by side",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "58",
+      "title": "Unit test",
+      "concepts": "Assessment of Days 48 to 56",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E13",
+      "title": "Linear independence and span",
+      "concepts": "Coplanar vectors; basis; dividing a segment in a ratio",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E14",
+      "title": "Vector proofs",
+      "concepts": "Medians meet at a 2:1 point; Varignon’s theorem; diagonals of a parallelogram",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Dot and cross products",
+    "lessons": [
+     {
+      "day": "59",
+      "title": "Dot product, geometric",
+      "concepts": "Product of magnitudes × cos θ; sign and angle; properties; result is a scalar",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "60",
+      "title": "Dot product, algebraic",
+      "concepts": "Component form; angle between vectors; test for perpendicular",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "61",
+      "title": "Projections and work",
+      "concepts": "Scalar and vector projection; W = F · d; direction angles",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "62",
+      "title": "Cross product",
+      "concepts": "Perpendicular to both vectors; right-hand rule; component calculation; checking with dot product",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "63",
+      "title": "Properties of the cross product",
+      "concepts": "Not commutative; zero for parallel vectors; magnitude with sin θ",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "64",
+      "title": "Applications",
+      "concepts": "Parallelogram and triangle area; torque; volume of a parallelepiped",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "65",
+      "title": "Review and unit test",
+      "concepts": "Choosing dot or cross; test on Days 59 to 64",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E15",
+      "title": "Triple products and identities",
+      "concepts": "Scalar triple product; vector triple product; proving the cosine law; Cauchy-Schwarz",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E16",
+      "title": "Matrices and determinants",
+      "concepts": "Matrix multiplication; 2 × 2 and 3 × 3 determinants; transformations of the plane",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "title": "Lines and planes",
+    "lessons": [
+     {
+      "day": "66",
+      "title": "Lines in two-space: vector and parametric",
+      "concepts": "Point and direction vector; parameter t; many equations for one line",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "67",
+      "title": "Lines in two-space: scalar equation",
+      "concepts": "Normal vector; Ax + By + C = 0; converting forms; angle between lines",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "68",
+      "title": "Lines in three-space",
+      "concepts": "Vector, parametric, symmetric forms; why there is no scalar equation; checking points",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "69",
+      "title": "Planes: vector and parametric",
+      "concepts": "Point and two non-parallel directions; three points; line and a point",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "70",
+      "title": "Planes: scalar equation",
+      "concepts": "Normal from a cross product; Ax + By + Cz + D = 0; finding D",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "71",
+      "title": "Converting and sketching planes",
+      "concepts": "Scalar to vector form; intercepts; planes parallel to axes; angle between planes",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "72",
+      "title": "Review and quiz",
+      "concepts": "Form conversions; quiz on Days 66 to 71",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "E17",
+      "title": "Spheres and surfaces",
+      "concepts": "Equation of a sphere; tangent planes; line- sphere intersections",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "title": "Intersections and distances",
+    "lessons": [
+     {
+      "day": "73",
+      "title": "Line and plane",
+      "concepts": "Substituting parametric form; one point, none, or line in the plane",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "74",
+      "title": "Two lines",
+      "concepts": "Two-space and three-space; parallel, coincident, intersecting, skew; checking the third equation",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "75",
+      "title": "Two planes",
+      "concepts": "Comparing normals; parallel, coincident, line of intersection with a parameter",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "76",
+      "title": "Three planes: one solution",
+      "concepts": "Elimination; solving for a point; normals not coplanar",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "77",
+      "title": "Three planes: other cases",
+      "concepts": "Common line; triangular prism; parallel planes; consistent vs inconsistent; testing normals",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "78",
+      "title": "Distance from a point",
+      "concepts": "Point to line in two-space; point to line in three- space; point to plane",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "79",
+      "title": "Distance between lines and planes",
+      "concepts": "Parallel lines; parallel planes; skew lines; using projection",
+      "enhanced": false,
+      "kind": "lesson"
+     },
+     {
+      "day": "80",
+      "title": "Unit review",
+      "concepts": "Geometric interpretation of systems",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "81",
+      "title": "Unit test",
+      "concepts": "Assessment of Units 8 and 9",
+      "enhanced": false,
+      "kind": "review"
+     },
+     {
+      "day": "E18",
+      "title": "Gaussian elimination",
+      "concepts": "Augmented matrices; row operations; reduced row echelon form; parameters in solutions",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E19",
+      "title": "Contest problem solving 1",
+      "concepts": "Euclid-style geometry and functions; synthesis problems",
+      "enhanced": true,
+      "kind": "lesson"
+     },
+     {
+      "day": "E20",
+      "title": "Contest problem solving 2",
+      "concepts": "Full solutions; proof writing; timed Euclid practice",
+      "enhanced": true,
+      "kind": "lesson"
+     }
+    ]
+   }
+  ]
+ }
+]

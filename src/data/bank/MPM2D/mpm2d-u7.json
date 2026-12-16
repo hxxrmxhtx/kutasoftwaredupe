@@ -1,0 +1,50 @@
+[
+  {
+    "id": "openstax:83a653e8b1ecf175-mpm2d",
+    "course": "MPM2D",
+    "unitId": "mpm2d-u7",
+    "lessonId": "mpm2d-d73",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the triangle. Round to the nearest tenth: $a = 3.1,b = 3.5,c = 5$",
+    "answerLatex": "A\\approx 37.8^\\circ,B\\approx 43.8,C\\approx 98.4^\\circ",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49405"
+  },
+  {
+    "id": "openstax:5b2e2914399a5442-mpm2d",
+    "course": "MPM2D",
+    "unitId": "mpm2d-u7",
+    "lessonId": "mpm2d-d71",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Determine the number of triangles possible given $a = 31$ $b = 26$ $\\beta = 48^\\circ$",
+    "answerLatex": "\\text{two}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49404"
+  },
+  {
+    "id": "openstax:81740791e4ed3aa5-mpm2d",
+    "course": "MPM2D",
+    "unitId": "mpm2d-u7",
+    "lessonId": "mpm2d-d73",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the triangle. Round to the nearest tenth: $A = 35^\\circ,b = 8,c = 11$",
+    "answerLatex": "B\\approx 45.9^\\circ,C\\approx 99.1^\\circ,a\\approx 6.4",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49405"
+  },
+  {
+    "id": "openstax:2ef4151512e19ed0-mpm2d",
+    "course": "MPM2D",
+    "unitId": "mpm2d-u7",
+    "lessonId": "mpm2d-d73",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the triangle. Round to the nearest tenth: $C = 121^\\circ,a = 21,b = 37$",
+    "answerLatex": "A\\approx 20.6^\\circ,B\\approx 38.4^\\circ,c\\approx 51.1",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49405"
+  }
+]

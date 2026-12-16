@@ -97,7 +97,9 @@ const parse = (md: string): RootContent[] => (parser.parse(docxSafeMarkdown(md))
 const mdEscape = (s: string) => s.replace(/([\\`*_{}[\]<>#|$])/g, "\\$1");
 
 /** Answer keys are pure LaTeX: one inline equation, or prose + equations when the answer explains in words. */
-const answerMd = (latex: string) => (hasLongText(latex) ? answerToMixed(latex) : `$${latex.replace(/\$/g, "\\$")}$`);
+// Long prose and money amounts leave math as ordinary text ("$" inside Markdown math breaks parsing).
+const answerMd = (latex: string) =>
+  hasLongText(latex) || latex.includes("\\$") ? answerToMixed(latex) : `$${latex.replace(/(^|[^\\])\$/g, "$1\\$")}$`;
 
 const NBSP = "\u00a0";
 

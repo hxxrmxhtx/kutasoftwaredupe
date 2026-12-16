@@ -3,7 +3,16 @@ import JSZip from "jszip";
 import { GENERATORS } from "@/generators";
 import { DIFFICULTIES } from "@/lib/types";
 import { docxSafeMarkdown, toDocxSafeLatex, worksheetToDocx, worksheetToMarkdown, type DocxWorksheet } from "@/lib/exportDocx";
-import bank from "@/data/bank/MPM2D/mpm2d-quadratics.json";
+import fs from "node:fs";
+import path from "node:path";
+
+/** Every bank item, so the export is tested on all ingested LaTeX. */
+const BANK_DIR = path.join(__dirname, "../src/data/bank");
+const bank: Array<{ promptLatex: string; answerLatex: string }> = fs
+  .readdirSync(BANK_DIR)
+  .filter((d) => fs.statSync(path.join(BANK_DIR, d)).isDirectory())
+  .flatMap((d) => fs.readdirSync(path.join(BANK_DIR, d)).map((f) => JSON.parse(fs.readFileSync(path.join(BANK_DIR, d, f), "utf8"))))
+  .flat();
 
 function sheetFor(problems: Array<{ promptLatex: string; answerLatex: string }>, columns: 1 | 2): DocxWorksheet {
   return {
@@ -24,7 +33,7 @@ function sheetFor(problems: Array<{ promptLatex: string; answerLatex: string }>,
 }
 
 describe("Word export", () => {
-  it("compiles every generator's LaTeX into native OMML equations", async () => {
+  it("compiles every generator's and bank item's LaTeX into native OMML equations", { timeout: 300_000 }, async () => {
     const problems = Object.values(GENERATORS).flatMap((g) =>
       DIFFICULTIES.flatMap((d) => [11, 22, 33, 44].map((s) => g.generate(d, s))),
     );
@@ -43,9 +52,12 @@ describe("Word export", () => {
     expect(textRuns).not.toMatch(/\\frac|\\sqrt|\\left|\\vec|\\text/);
     expect(textRuns).not.toMatch(/\$[^0-9]/); // only money amounts may contain "$"
     // Command names that @m2d/math could not convert would leak into equation text.
-    const mathText = [...xml.matchAll(/<m:t[^>]*>([^<]*)<\/m:t>/g)].map((m) => m[1]).join("");
-    for (const cmd of ["frac", "sqrt", "binom", "quad", "vec", "triangle", "Rightarrow", "left", "right", "circ", "angle", "approx", "cdot", "text", "implies", "theta"]) {
-      expect(mathText, `unconverted \\${cmd}`).not.toContain(cmd);
+    // Each run is one token; \text{} words ("binomial", "right-tailed") come out as whole words, so compare whole runs.
+    const mathRuns = [...xml.matchAll(/<m:t[^>]*>([^<]*)<\/m:t>/g)].map((m) => m[1].trim());
+    expect(mathRuns.filter((t) => t.startsWith("\\")), "raw LaTeX command in an equation").toEqual([]);
+    // English words that are also command names (left, right, triangle, angle, text) can appear in \text{} answers.
+    for (const cmd of ["frac", "sqrt", "binom", "quad", "vec", "Rightarrow", "circ", "approx", "cdot", "implies", "theta"]) {
+      expect(mathRuns, `unconverted \\${cmd}`).not.toContain(cmd);
     }
     expect(xml).toContain('<m:chr m:val="\u20D7"/>'); // vector arrows
     expect(xml).not.toContain('<m:chr m:val="^"/>');

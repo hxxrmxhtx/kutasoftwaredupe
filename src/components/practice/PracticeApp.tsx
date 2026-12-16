@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { MathLatex, MathText } from "@/components/MathText";
-import { CURRICULUM } from "@/data/curriculum";
+import { CURRICULUM, dayLabel } from "@/data/curriculum";
 import { ensureBanks, generateProblem, lessonIsAvailable } from "@/engine/problemEngine";
 import { randomSeed } from "@/lib/rng";
 import { DIFFICULTIES, DIFFICULTY_LABEL, type CourseCode, type Difficulty, type MathProblem } from "@/lib/types";
@@ -23,7 +23,7 @@ interface Prefs {
 
 function availableLessons(course: CourseCode) {
   const c = CURRICULUM.find((x) => x.code === course)!;
-  return c.units.flatMap((u) => u.lessons.map((l) => ({ ...l, unit: u.title }))).filter((l) => lessonIsAvailable(l.id));
+  return c.units.flatMap((u) => u.lessons.map((l) => ({ ...l, unit: `Unit ${u.number}: ${u.title}` }))).filter((l) => lessonIsAvailable(l.id));
 }
 
 function loadPrefs(): Prefs {
@@ -124,10 +124,16 @@ export function PracticeApp() {
             value={lessonId}
             onChange={(e) => choose({ lessonId: e.target.value })}
           >
-            {lessons.map((l) => (
-              <option key={l.id} value={l.id}>
-                {l.title}
-              </option>
+            {[...new Set(lessons.map((l) => l.unit))].map((unit) => (
+              <optgroup key={unit} label={unit}>
+                {lessons
+                  .filter((l) => l.unit === unit)
+                  .map((l) => (
+                    <option key={l.id} value={l.id}>
+                      {dayLabel(l)}: {l.title}
+                    </option>
+                  ))}
+              </optgroup>
             ))}
           </select>
         </label>

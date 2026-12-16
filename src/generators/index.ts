@@ -27,6 +27,15 @@ import { vectorOps } from "./mcv4u/vectors";
 import { centralTendency } from "./mdm4u/centralTendency";
 import { counting } from "./mdm4u/counting";
 import { probability } from "./mdm4u/probability";
+import { compoundInterest, appreciation, presentValue, annuityAmount, annuityPresentValue } from "./finance";
+import { quartilesMth1w, quartilesMdm4u, standardDeviation } from "./statistics";
+import { midpoint, circleAtOrigin, medians, perpendicularBisectors, altitudes, pointLineDistance, classifyTriangles } from "./mpm2d/analyticGeometry";
+import { sineLaw, cosineLawSide, cosineLawAngle, trigLawApplications } from "./mpm2d/trigLaws";
+import { discriminant } from "./mpm2d/discriminant";
+import { finiteDifferences, instantaneousRate } from "./mhf4u/ratesAndDifferences";
+import { combiningRules, motionProblems, derivativeExp, lines2dVector, lines2dScalar, ratesWithLimits } from "./mcv4u/calculusExtra";
+import { factorials, additiveCounting, subsets, pascal, circular, probabilityPermutations } from "./mdm4u/countingExtra";
+import { uniformDistribution, binomialDistribution, hypergeometricDistribution, normalDistribution } from "./mdm4u/distributions";
 
 /** Every procedural generator, keyed by lessonId. */
 export const GENERATORS: Record<string, CheckedGenerator> = Object.fromEntries(
@@ -58,6 +67,15 @@ export const GENERATORS: Record<string, CheckedGenerator> = Object.fromEntries(
     vectorOps,
     counting,
     probability,
+    // Daily-lesson generators (lesson ids from the Ontario outline).
+    compoundInterest, appreciation, presentValue, annuityAmount, annuityPresentValue,
+    quartilesMth1w, quartilesMdm4u, standardDeviation,
+    midpoint, circleAtOrigin, medians, perpendicularBisectors, altitudes, pointLineDistance, classifyTriangles,
+    sineLaw, cosineLawSide, cosineLawAngle, trigLawApplications, discriminant,
+    finiteDifferences, instantaneousRate,
+    combiningRules, motionProblems, derivativeExp, lines2dVector, lines2dScalar, ratesWithLimits,
+    factorials, additiveCounting, subsets, pascal, circular, probabilityPermutations,
+    uniformDistribution, binomialDistribution, hypergeometricDistribution, normalDistribution,
     centralTendency,
   ].map((g) => [g.lessonId, g]),
 );

@@ -11,6 +11,7 @@ import type { MathProblem } from "../../src/lib/types";
 import { tryAutoVerify } from "./autoVerify";
 import { classify } from "./classify";
 import { checkAnswer, checkPrompt, promptHash } from "./latexCheck";
+import { effectiveContext } from "./lessonRules";
 import type { AcceptedItem, RawItem, RejectedItem } from "./types";
 
 export interface ValidationResult {
@@ -47,7 +48,7 @@ export function lowValueAnswer(answer: string): string | null {
 /** Prompts that lean on something we did not import (a figure, an earlier question, a spinner). */
 export function missingContext(prompt: string): string | null {
   const words = prompt.replace(/\$[^$]*\$/g, " ").trim();
-  if (/\b(the (family|spinner|table|graph|figure|diagram|chart|picture|map|dartboard)|shown|pictured|below|above|this (graph|table|figure)|previous (question|exercise|problem)|exercise \d+|landing on|winning numbers)\b/i.test(words))
+  if (/\b(the (family|spinner|table|graph|figure|diagram|chart|picture|map|dartboard)|shown|pictured|below|above|this (graph|table|figure)|previous (question|exercise|problem)|preceding (exercise|example|problem)|following (graphs?|figures?|table|functions)|match each|exercise \d+|landing on|winning numbers)\b/i.test(words))
     return "refers to a figure or earlier question";
   // Probability stems split from a shared setup ("A coin is tossed three times…").
   if (/\b(tossing|tossed|flipping)\b/i.test(words) && !/\b(coins?|die|dice|cubes?)\b/i.test(words)) return "depends on a missing setup";
@@ -55,6 +56,10 @@ export function missingContext(prompt: string): string | null {
   if (/\bthe (photographer|player|team|class|committee|club|band|actors)\b/i.test(words) && words.split(/\s+/).length < 16) return "depends on a missing setup";
   if (/\b(miles?|feet|foot|ft|inch(es)?|pounds?|lbs?|yards?|gallons?|ounces?|oz|mph|°F|Fahrenheit)\b/i.test(words))
     return "imperial units (Ontario uses metric)";
+  if (/\[T\]/.test(prompt)) return "needs specific technology";
+  if (/^(What is the IQR|On average|[a-h]\.|\([a-h]\))/i.test(words)) return "depends on a missing setup";
+  if (/^Find the [a-z ]+\.?$/i.test(words) && !/\d/.test(prompt)) return "depends on a missing setup";
+  if (/\\text\{\s*(ft|in\.|mi|mph|yd|lb|lbs)\s*\}/.test(prompt)) return "imperial units (Ontario uses metric)";
   if (/\b(calculator|TI-\d+|ClassPad|graphing utility|spreadsheet|technology)\b/i.test(words)) return "needs specific technology";
   return null;
 }
@@ -65,6 +70,8 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
   const reject = (r: RawItem, reason: string) =>
     rejected.push({ sourceId: r.sourceId, sourceUrl: r.sourceUrl, reason, promptLatex: r.promptLatex, answerLatex: r.answerLatex });
 
+  // OpenStax chapter reviews name their section in the objective; these are the known section titles.
+  const sectionTitles = new Set(raw.filter((r) => r.sourceType === "openstax").map((r) => r.context.split(" | ")[0].trim()));
   for (const r of raw) {
     if (r.needsMedia) {
       reject(r, "needs a figure, table or graph");
@@ -103,6 +110,11 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
       reject(r, problems[0]);
       continue;
     }
+    if (/\\\$(?![\d.])/.test(prompt.text)) {
+      // A literal "$" that is not money ("the symbols #, @, $, %") confuses the Word export's math parser.
+      reject(r, "stray dollar sign");
+      continue;
+    }
     const hash = promptHash(prompt.text);
     // Same exercise under a different instruction ("Solve each system..." / "Solve the systems..."): compare the math alone.
     const math = (prompt.text.match(/\$[^$]+\$/g) ?? []).join(" ");
@@ -116,40 +128,39 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
       reject(r, "answer failed automatic check");
       continue;
     }
-    const tag = classify({
-      context: [r.context, r.hints?.subject, r.hints?.chapter, r.hints?.section].filter(Boolean).join(" | "),
-      prompt: prompt.text,
-      level: r.hints?.level,
-      keywords: r.hints?.keywords,
-    });
-    if (!tag) {
+    const book = r.attribution.split(",")[0];
+    const sortContext = r.sourceType === "openstax" ? effectiveContext(book, r.context, sectionTitles) : r.context;
+    const tags = classify({ context: sortContext, prompt: prompt.text, answer: answer.tex, level: r.hints?.level });
+    if (!tags.length) {
       reject(r, "no matching Ontario lesson");
       continue;
     }
     seen.add(hash);
     if (mathHash) seen.add(mathHash);
-    const problem: MathProblem = {
-      id: `${r.sourceType}:${hash}`,
-      course: tag.course,
-      unitId: tag.unitId,
-      lessonId: tag.lessonId,
-      difficulty: tag.difficulty,
-      ktca: tag.ktca,
-      sourceType: r.sourceType,
-      promptLatex: prompt.text,
-      answerLatex: answer.tex,
-      attribution: r.attribution,
-    };
-    accepted.push({
-      problem,
-      review: {
-        sourceId: r.sourceId,
-        sourceUrl: r.sourceUrl,
-        verification: verified ? "verified" : "unchecked",
-        classifier: { score: tag.score, matched: tag.matched },
-        hash,
-      },
-    });
+    for (const tag of tags) {
+      const problem: MathProblem = {
+        id: tags.length > 1 ? `${r.sourceType}:${hash}-${tag.course.toLowerCase()}` : `${r.sourceType}:${hash}`,
+        course: tag.course,
+        unitId: tag.unitId,
+        lessonId: tag.lessonId,
+        difficulty: tag.difficulty,
+        ktca: tag.ktca,
+        sourceType: r.sourceType,
+        promptLatex: prompt.text,
+        answerLatex: answer.tex,
+        attribution: r.attribution,
+      };
+      accepted.push({
+        problem,
+        review: {
+          sourceId: r.sourceId,
+          sourceUrl: r.sourceUrl,
+          verification: verified ? "verified" : "unchecked",
+          classifier: { score: tag.score, matched: tag.matched },
+          hash,
+        },
+      });
+    }
   }
   return { accepted, rejected };
 }

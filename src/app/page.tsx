@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { CURRICULUM } from "@/data/curriculum";
-import { GENERATORS } from "@/generators";
+import { lessonIsAvailable } from "@/engine/problemEngine";
 
 export default function Home() {
-  const lessonCount = Object.keys(GENERATORS).length;
+  const lessonCount = CURRICULUM.flatMap((c) => c.units.flatMap((u) => u.lessons)).filter((l) => lessonIsAvailable(l.id)).length;
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-14">
       <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">

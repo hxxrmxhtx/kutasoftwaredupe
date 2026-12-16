@@ -1,0 +1,202 @@
+[
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:001",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u3",
+   "lessonId": "mpm2d-d33",
+   "difficulty": "medium",
+   "ktca": "C",
+   "sourceType": "teacher_custom",
+   "promptLatex": "Explain why $x^2 + 9$ cannot be factored over the integers, but $x^2 - 9$ can.",
+   "answerLatex": "x^2 - 9 = (x - 3)(x + 3) \\text{ is a difference of squares; } x^2 + 9 \\text{ needs two integers with product } 9 \\text{ and sum } 0 \\text{, which do not exist.}"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:001",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:001"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:002",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u5",
+   "lessonId": "mpm2d-d49",
+   "difficulty": "spicy",
+   "ktca": "C",
+   "sourceType": "teacher_custom",
+   "promptLatex": "A student says the equation $x^2 = 5x$ has only one solution, $x = 5$, because they divided both sides by $x$. Explain the mistake and give all solutions.",
+   "answerLatex": "\\text{Dividing by } x \\text{ loses the solution } x = 0\\text{. } x^2 - 5x = 0 \\implies x(x - 5) = 0 \\implies x = 0 \\text{ or } x = 5"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:002",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:002"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:003",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u4",
+   "lessonId": "mpm2d-d44",
+   "difficulty": "mild",
+   "ktca": "K",
+   "sourceType": "teacher_custom",
+   "promptLatex": "State the zeros of $y = (x - 4)(x + 7)$.",
+   "answerLatex": "x = 4 \\text{ and } x = -7"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:003",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:003"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:004",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u4",
+   "lessonId": "mpm2d-d44",
+   "difficulty": "medium",
+   "ktca": "T",
+   "sourceType": "teacher_custom",
+   "promptLatex": "The zeros of a parabola are $x = -2$ and $x = 6$. Find the equation of its axis of symmetry.",
+   "answerLatex": "x = 2"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:004",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:004"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:005",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u5",
+   "lessonId": "mpm2d-d59",
+   "difficulty": "spicy",
+   "ktca": "A",
+   "sourceType": "teacher_custom",
+   "promptLatex": "A rectangle's length is $3$ m more than its width, and its area is $40 \\text{ m}^2$. Write a quadratic equation and solve it to find the dimensions.",
+   "answerLatex": "w(w + 3) = 40 \\implies (w + 8)(w - 5) = 0\\text{; } 5 \\text{ m by } 8 \\text{ m}"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:005",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:005"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:006",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u4",
+   "lessonId": "mpm2d-d44",
+   "difficulty": "spicy",
+   "ktca": "T",
+   "sourceType": "teacher_custom",
+   "promptLatex": "A parabola has zeros at $x = 1$ and $x = 5$ and passes through $(3, -8)$. Find its equation in factored form.",
+   "answerLatex": "y = 2(x - 1)(x - 5)"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:006",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:006"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:007",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u4",
+   "lessonId": "mpm2d-d44",
+   "difficulty": "medium",
+   "ktca": "C",
+   "sourceType": "teacher_custom",
+   "promptLatex": "Describe, in words, how the graph of $y = (x - 3)(x + 1)$ tells you where the vertex is.",
+   "answerLatex": "\\text{The zeros are } 3 \\text{ and } -1\\text{; the vertex lies on the axis halfway between them, } x = 1\\text{, so it is at } (1, -4)"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:007",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:007"
+  }
+ },
+ {
+  "problem": {
+   "id": "bank:mpm2d-quadratic-concepts:008",
+   "course": "MPM2D",
+   "unitId": "mpm2d-u3",
+   "lessonId": "mpm2d-d27",
+   "difficulty": "mild",
+   "ktca": "K",
+   "sourceType": "teacher_custom",
+   "promptLatex": "Expand and simplify: $(x + 5)(x - 2)$",
+   "answerLatex": "x^2 + 3x - 10"
+  },
+  "review": {
+   "sourceId": "bank:mpm2d-quadratic-concepts:008",
+   "sourceUrl": "",
+   "verification": "verified",
+   "classifier": {
+    "score": 10,
+    "matched": [
+     "teacher"
+    ]
+   },
+   "hash": "bank:mpm2d-quadratic-concepts:008"
+  }
+ }
+]

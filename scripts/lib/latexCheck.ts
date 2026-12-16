@@ -71,6 +71,15 @@ export function checkPrompt(prompt: string): { text: string; problems: string[] 
     .map((seg) => {
       if (seg.type === "text") return seg.value.replace(/\$/g, "\\$");
       const tex = normalizeLatex(seg.value);
+      if (seg.type === "inline" && tex.includes("\\$")) {
+        // Money inside math ("$\$950$", "$\$6.50, \$7.25, \text{and} \$12$") breaks Markdown math
+        // parsing in the Word export. Plain amounts become text; otherwise the dollar sign moves out.
+        const plain = tex.replace(/\\text\{([^{}]*)\}/g, "$1").replace(/\\%/g, "%");
+        if (!/\\[a-z]/i.test(plain.replace(/\\\$/g, "")) && !/[\^_{}=]/.test(plain)) return plain;
+        if (tex.startsWith("\\$") && !tex.slice(2).includes("\\$")) return `\\$$${tex.slice(2)}$`;
+        problems.push("money sign inside math");
+        return `$${tex}$`;
+      }
       problems.push(...unsupportedCommands(tex).map((c) => `unsupported macro ${c}`));
       const err = katexError(tex);
       if (err) problems.push(`KaTeX: ${err}`);
