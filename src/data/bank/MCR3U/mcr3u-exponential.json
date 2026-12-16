@@ -7,7 +7,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "webwork",
-    "promptLatex": "Find $x$ if $$\\ \\frac{(4.8)^x (4.8)^{4}}{(4.8)^{5}}=(4.8)^{5}$$",
+    "promptLatex": "Find $x $ if $$\\ \\frac{(4.8)^x (4.8)^{4}}{(4.8)^{5}}=(4.8)^{5}$$",
     "answerLatex": "6",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg"
   },
@@ -19,7 +19,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "webwork",
-    "promptLatex": "Find $x$ if $$\\ \\frac{(5.5)^x (5.5)^{7}}{(5.5)^{3}}=(5.5)^{4}$$",
+    "promptLatex": "Find $x $ if $$\\ \\frac{(5.5)^x (5.5)^{7}}{(5.5)^{3}}=(5.5)^{4}$$",
     "answerLatex": "0",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg"
   },
@@ -120,6 +120,18 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
+    "id": "openstax:13275383e9449d1a",
+    "course": "MCR3U",
+    "unitId": "mcr3u-exponential",
+    "lessonId": "mcr3u-rational-exponents",
+    "difficulty": "spicy",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Simplify each expression: $\\frac{\\sqrt{8}-\\sqrt{16}}{4-\\sqrt{2}}-2^{\\frac{1}{2}}$",
+    "answerLatex": "\\frac{-5\\sqrt{2}-6}{7}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51242"
+  },
+  {
     "id": "openstax:6673d483dd7c7ac2",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
@@ -132,52 +144,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:c0057435672759b0",
+    "id": "openstax:973e4ae10521db63",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Landscaping Elliott wants to make a square patio in his yard. He has enough concrete to pave an area of 242 square feet. Simplify ${242}^{\\frac{1}{2}}$ to find the length of each side of his patio.Round to the nearest tenth of a foot.",
-    "answerLatex": "\\text{15.6 feet}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
-  },
-  {
-    "id": "openstax:1f50db1c7db6ad01",
-    "course": "MCR3U",
-    "unitId": "mcr3u-exponential",
-    "lessonId": "mcr3u-rational-exponents",
-    "difficulty": "mild",
+    "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: ${(b^{10})}^{\\frac{3}{5}}$",
-    "answerLatex": "b^6",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
-  },
-  {
-    "id": "openstax:33d24a6815a27e72",
-    "course": "MCR3U",
-    "unitId": "mcr3u-exponential",
-    "lessonId": "mcr3u-rational-exponents",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Gravity An airplane dropped a flare from a height of 1024 feet above a lake. Simplify $\\frac{{1024}^{\\frac{1}{2}}}{{16}^{\\frac{1}{2}}}$ to find how many seconds it took for the flare to reach the water.",
-    "answerLatex": "\\text{8 seconds}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
-  },
-  {
-    "id": "openstax:7e81c9eeef9625f6",
-    "course": "MCR3U",
-    "unitId": "mcr3u-exponential",
-    "lessonId": "mcr3u-rational-exponents",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{144}$",
-    "answerLatex": "\\text{12}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
+    "promptLatex": "Simplify each expression: $\\frac{\\sqrt{mn^3}}{a^2\\sqrt{c^{-3}}}\\cdot \\frac{a^{-7}n^{-2}}{\\sqrt{m^2c^4}}$",
+    "answerLatex": "\\frac{\\sqrt{mnc}}{a^9cmn}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51242"
   },
   {
     "id": "openstax:848a0f2ce9622fd3",
@@ -192,15 +168,27 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:ab270b23774e08d2",
+    "id": "openstax:147d3f64acd3c35e",
+    "course": "MCR3U",
+    "unitId": "mcr3u-exponential",
+    "lessonId": "mcr3u-rational-exponents",
+    "difficulty": "spicy",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Simplify each expression: $\\sqrt{\\frac{\\sqrt[3]{64}+\\sqrt[4]{256}}{\\sqrt{64}+\\sqrt{256}}}$",
+    "answerLatex": "\\frac{\\sqrt{3}}{3}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51242"
+  },
+  {
+    "id": "openstax:1f50db1c7db6ad01",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $-\\sqrt{81}$",
-    "answerLatex": "-9",
+    "promptLatex": "Simplify: ${(b^{10})}^{\\frac{3}{5}}$",
+    "answerLatex": "b^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -216,15 +204,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:9f3ff8c5fc34fb70",
+    "id": "openstax:7e81c9eeef9625f6",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{64+225}$",
-    "answerLatex": "\\text{17}",
+    "promptLatex": "Simplify: $\\sqrt{144}$",
+    "answerLatex": "12",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -240,15 +228,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:a4c1337a217141da",
+    "id": "openstax:ab270b23774e08d2",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Estimate each square root between two consecutive whole numbers: $\\sqrt{155}$",
-    "answerLatex": "12 < \\sqrt{155} < 13",
+    "promptLatex": "Simplify: $-\\sqrt{81}$",
+    "answerLatex": "-9",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -264,15 +252,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:f44f939aaf1672dd",
+    "id": "openstax:9f3ff8c5fc34fb70",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Approximate each square root and round to two decimal places: $\\sqrt{57}$",
-    "answerLatex": "\\text{7.55}",
+    "promptLatex": "Simplify: $\\sqrt{64+225}$",
+    "answerLatex": "17",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -288,15 +276,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:ff3c473051986c74",
+    "id": "openstax:a4c1337a217141da",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{64b^2}$",
-    "answerLatex": "8|b|",
+    "promptLatex": "Estimate each square root between two consecutive whole numbers: $\\sqrt{155}$",
+    "answerLatex": "12 < \\sqrt{155} < 13",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -312,15 +300,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:1e4a174005089976",
+    "id": "openstax:f44f939aaf1672dd",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{225m^2n^2}$",
-    "answerLatex": "15|m||n|",
+    "promptLatex": "Approximate each square root and round to two decimal places: $\\sqrt{57}$",
+    "answerLatex": "7.55",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -336,15 +324,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:838f37eb9ef66f1c",
+    "id": "openstax:ff3c473051986c74",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{49y^2}$",
-    "answerLatex": "7|y|",
+    "promptLatex": "Simplify: $\\sqrt{64b^2}$",
+    "answerLatex": "8|b|",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -360,15 +348,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:d7a68da57b8aeefc",
+    "id": "openstax:1e4a174005089976",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{121c^2d^2}$",
-    "answerLatex": "11|c||d|",
+    "promptLatex": "Simplify: $\\sqrt{225m^2n^2}$",
+    "answerLatex": "15|m||n|",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -384,15 +372,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:40b94c4f806454f6",
+    "id": "openstax:838f37eb9ef66f1c",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{98}$",
-    "answerLatex": "7\\sqrt{2}",
+    "promptLatex": "Simplify: $\\sqrt{49y^2}$",
+    "answerLatex": "7|y|",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -408,15 +396,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:a31500f6aa2bfb69",
+    "id": "openstax:d7a68da57b8aeefc",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{y^{19}}$",
-    "answerLatex": "|y^9|\\sqrt{y}",
+    "promptLatex": "Simplify: $\\sqrt{121c^2d^2}$",
+    "answerLatex": "11|c||d|",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -432,15 +420,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:c9cf0a1dc6571d81",
+    "id": "openstax:40b94c4f806454f6",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{36n^{13}}$",
-    "answerLatex": "6n^6\\sqrt{n}",
+    "promptLatex": "Simplify: $\\sqrt{98}$",
+    "answerLatex": "7\\sqrt{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -456,15 +444,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:1715a5535e60b2db",
+    "id": "openstax:a31500f6aa2bfb69",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{150n^7}$",
-    "answerLatex": "5|n^3|\\sqrt{6n}",
+    "promptLatex": "Simplify: $\\sqrt{y^{19}}$",
+    "answerLatex": "|y^9|\\sqrt{y}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -480,15 +468,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:17537751b87e3310",
+    "id": "openstax:c9cf0a1dc6571d81",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{108r^5s^3}$",
-    "answerLatex": "6r^2|s|\\sqrt{3rs}",
+    "promptLatex": "Simplify: $\\sqrt{36n^{13}}$",
+    "answerLatex": "6n^6\\sqrt{n}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -504,15 +492,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:a0e1aaeb2e6601fc",
+    "id": "openstax:1715a5535e60b2db",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\frac{6+\\sqrt{72}}{6}$",
-    "answerLatex": "1+\\sqrt{2}",
+    "promptLatex": "Simplify: $\\sqrt{150n^7}$",
+    "answerLatex": "5|n^3|\\sqrt{6n}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -524,19 +512,19 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Solve the equation: $\\sqrt{r-4}-r = -10$",
-    "answerLatex": "\\text{13}",
+    "answerLatex": "13",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:5758ccfa10bc6835",
+    "id": "openstax:17537751b87e3310",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{\\frac{81}{36}}$",
-    "answerLatex": "\\frac{3}{2}",
+    "promptLatex": "Simplify: $\\sqrt{108r^5s^3}$",
+    "answerLatex": "6r^2|s|\\sqrt{3rs}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -552,15 +540,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:a83170dcaf65fa8a",
+    "id": "openstax:a0e1aaeb2e6601fc",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{\\frac{26}{169}}$",
-    "answerLatex": "\\frac{\\sqrt{26}}{13}",
+    "promptLatex": "Simplify: $\\frac{6+\\sqrt{72}}{6}$",
+    "answerLatex": "1+\\sqrt{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -572,19 +560,19 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Solve the equation: $\\sqrt{a}+3 = \\sqrt{a+9}$",
-    "answerLatex": "\\text{0}",
+    "answerLatex": "0",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:a6ea6675861e81ab",
+    "id": "openstax:5758ccfa10bc6835",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $5\\sqrt{5}+7\\sqrt{5}$",
-    "answerLatex": "12\\sqrt{5}",
+    "promptLatex": "Simplify: $\\sqrt{\\frac{81}{36}}$",
+    "answerLatex": "\\frac{3}{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -600,15 +588,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:33fa0428e68f2d8f",
+    "id": "openstax:a83170dcaf65fa8a",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $6\\sqrt{m}-2\\sqrt{m}$",
-    "answerLatex": "4\\sqrt{m}",
+    "promptLatex": "Simplify: $\\sqrt{\\frac{26}{169}}$",
+    "answerLatex": "\\frac{\\sqrt{26}}{13}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -620,43 +608,19 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Solve the equation: $\\sqrt{y+5}+1 = \\sqrt{2y+3}$",
-    "answerLatex": "\\text{11}",
+    "answerLatex": "11",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:54393010cd974650",
+    "id": "openstax:a6ea6675861e81ab",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{8}+3\\sqrt{2}$",
-    "answerLatex": "5\\sqrt{2}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
-  },
-  {
-    "id": "openstax:c73e3f0e1e784893",
-    "course": "MCR3U",
-    "unitId": "mcr3u-exponential",
-    "lessonId": "mcr3u-rational-exponents",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "A helicopter dropped a package from a height of 900 feet above a stranded hiker. Use the formula $t = \\frac{\\sqrt{h}}{4}$ to find how many seconds it took for the package to reach the hiker.",
-    "answerLatex": "\\text{7.5 seconds}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
-  },
-  {
-    "id": "openstax:4d58a652c1af77ad",
-    "course": "MCR3U",
-    "unitId": "mcr3u-exponential",
-    "lessonId": "mcr3u-rational-exponents",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Simplify: $\\sqrt{48}+\\sqrt{75}$",
-    "answerLatex": "9\\sqrt{3}",
+    "promptLatex": "Simplify: $5\\sqrt{5}+7\\sqrt{5}$",
+    "answerLatex": "12\\sqrt{5}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -672,15 +636,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:b16766a94f87bf13",
+    "id": "openstax:33fa0428e68f2d8f",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $2\\sqrt{2}\\cdot 6\\sqrt{14}$",
-    "answerLatex": "24\\sqrt{7}",
+    "promptLatex": "Simplify: $6\\sqrt{m}-2\\sqrt{m}$",
+    "answerLatex": "4\\sqrt{m}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -696,15 +660,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
-    "id": "openstax:ff46ad0045e80fe1",
+    "id": "openstax:54393010cd974650",
     "course": "MCR3U",
     "unitId": "mcr3u-exponential",
     "lessonId": "mcr3u-rational-exponents",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify: $(6\\sqrt{2y})(3\\sqrt{50y^3})$",
-    "answerLatex": "180y^2",
+    "promptLatex": "Simplify: $\\sqrt{8}+3\\sqrt{2}$",
+    "answerLatex": "5\\sqrt{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   },
   {
@@ -717,6 +681,42 @@
     "sourceType": "openstax",
     "promptLatex": "Simplify: $\\sqrt[5]{96t^8}+\\sqrt[5]{486t^4}$",
     "answerLatex": "2t\\sqrt[5]{3t^3}+3\\sqrt[5]{2t^4}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
+  },
+  {
+    "id": "openstax:4d58a652c1af77ad",
+    "course": "MCR3U",
+    "unitId": "mcr3u-exponential",
+    "lessonId": "mcr3u-rational-exponents",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Simplify: $\\sqrt{48}+\\sqrt{75}$",
+    "answerLatex": "9\\sqrt{3}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
+  },
+  {
+    "id": "openstax:029aad5109dad0d9",
+    "course": "MCR3U",
+    "unitId": "mcr3u-exponential",
+    "lessonId": "mcr3u-rational-exponents",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Simplify: ${(16s^{\\frac{9}{4}})}^{\\frac{1}{4}}$",
+    "answerLatex": "2s^{\\frac{9}{16}}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
+  },
+  {
+    "id": "openstax:b16766a94f87bf13",
+    "course": "MCR3U",
+    "unitId": "mcr3u-exponential",
+    "lessonId": "mcr3u-rational-exponents",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Simplify: $2\\sqrt{2}\\cdot 6\\sqrt{14}$",
+    "answerLatex": "24\\sqrt{7}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82553"
   }
 ]

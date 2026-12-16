@@ -20,14 +20,22 @@ function exactValue(fn: Fn, angle: number): { latex: string; text: string } | nu
   return { latex: negative ? `-${base[0]}` : base[0], text: negative ? `-(${base[1]})` : base[1] };
 }
 
-const NUM: Record<string, number> = { "1/2": 0.5, "sqrt(2)/2": Math.SQRT2 / 2, "sqrt(3)/2": Math.sqrt(3) / 2 };
+const NUM: Record<string, number> = {
+  "1/2": 0.5,
+  "sqrt(2)/2": Math.SQRT2 / 2,
+  "sqrt(3)/2": Math.sqrt(3) / 2,
+  "1": 1,
+  "sqrt(3)": Math.sqrt(3),
+  "sqrt(3)/3": Math.sqrt(3) / 3,
+};
 
-function bruteForce(fn: "sin" | "cos", targetText: string): number[] {
+function bruteForce(fn: Fn, targetText: string): number[] {
   const neg = targetText.startsWith("-");
   const t = (neg ? -1 : 1) * NUM[targetText.replace(/^-\((.*)\)$/, "$1")];
   const out: number[] = [];
   for (let a = 0; a <= 360; a++) {
-    const v = (fn === "sin" ? Math.sin : Math.cos)((a * Math.PI) / 180);
+    if (fn === "tan" && a % 180 === 90) continue; // undefined
+    const v = (fn === "sin" ? Math.sin : fn === "cos" ? Math.cos : Math.tan)((a * Math.PI) / 180);
     if (Math.abs(v - t) < 1e-9) out.push(a);
   }
   return out;
@@ -63,7 +71,7 @@ export const specialAngles = defineGenerator(
     }
 
     // Spicy (Thinking): solve a trig equation on 0 <= theta <= 360.
-    const fn: "sin" | "cos" = rng.pick(["sin", "cos"] as const);
+    const fn: Fn = rng.pick(["sin", "cos", "tan"] as const);
     const ref = rng.pick([30, 45, 60]);
     const negative = rng.chance(0.5);
     const base = EXACT[fn][ref]!;

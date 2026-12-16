@@ -1,4 +1,5 @@
 import katex from "katex";
+import { answerToMixed, hasLongText } from "./answerText";
 
 export type Segment = { type: "text" | "inline" | "display"; value: string };
 
@@ -63,6 +64,25 @@ export function renderLatex(latex: string, displayMode = false): string {
   return katex.renderToString(latex, { displayMode, throwOnError: false, strict: "ignore", output: "htmlAndMathml" });
 }
 
+/**
+ * Inline math: fractions are shown at full size (\displaystyle) so worksheets stay
+ * readable, as printed worksheets do. Short expressions never break across lines;
+ * long ones may break after = or + as KaTeX normally allows.
+ */
+function renderInline(tex: string): string {
+  const body = /\\frac/.test(tex) ? `\\displaystyle ${tex}` : tex;
+  const html = renderLatex(body);
+  return tex.length <= 40 ? `<span class="whitespace-nowrap">${html}</span>` : html;
+}
+
+
+export { answerToMixed, hasLongText } from "./answerText";
+
+/** Render an answer: plain KaTeX, or wrapping text + math when it has long phrases. */
+export function renderAnswer(latex: string): string {
+  return hasLongText(latex) ? renderMixed(answerToMixed(latex)) : renderLatex(latex);
+}
+
 /** Render prompt text (Markdown + LaTeX) to HTML. */
 export function renderMixed(src: string): string {
   return splitMath(src)
@@ -70,7 +90,7 @@ export function renderMixed(src: string): string {
       seg.type === "text"
         ? renderText(seg.value)
         : seg.type === "inline"
-          ? `<span class="whitespace-nowrap">${renderLatex(seg.value)}</span>`
+          ? renderInline(seg.value)
           : renderLatex(seg.value, true),
     )
     .join("");

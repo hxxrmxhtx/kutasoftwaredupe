@@ -55,10 +55,17 @@ function normalize(k: number, e: number): Sci {
 
 const CLEAN = [120, 150, 200, 250, 300, 400, 500, 600, 800];
 
+/**
+ * Real-world sizes, so the numbers students compute are believable. `ks` are the
+ * mantissas x100 and `es` the exponents allowed for one item; `counts` the
+ * exponents allowed for how many there are.
+ */
 const CONTEXTS = [
-  { thing: "grain of sand", unit: "g", each: "has a mass of about", many: "grains" },
-  { thing: "red blood cell", unit: "mm", each: "is about", many: "cells laid end to end" },
-  { thing: "dust particle", unit: "mg", each: "has a mass of about", many: "particles" },
+  { thing: "grain of sand", unit: "g", each: "has a mass of about", many: "grains", ks: [120, 200, 250, 400, 500], es: [-5, -4], counts: [6, 9] },
+  { thing: "red blood cell", unit: "mm", each: "is about", many: "cells laid end to end", after: " across", ks: [600, 700, 800], es: [-3], counts: [6, 10] },
+  { thing: "bacterium", unit: "mm", each: "is about", many: "bacteria laid end to end", after: " long", ks: [120, 150, 200, 250, 300, 500], es: [-3], counts: [6, 10] },
+  { thing: "water molecule", unit: "g", each: "has a mass of about", many: "molecules", ks: [300], es: [-23], counts: [20, 26] },
+  { thing: "sheet of paper", unit: "mm", each: "is about", many: "sheets stacked", after: " thick", ks: [800, 120], es: [-1, -2], counts: [3, 6] },
 ];
 
 /** MTH1W Number: scientific notation. */
@@ -117,12 +124,16 @@ export const scientificNotation = defineGenerator(
 
     // Spicy (Application): scale a tiny measurement up by a huge count.
     const ctx = rng.pick(CONTEXTS);
-    const each: Sci = { k: rng.pick(CLEAN), e: -rng.int(3, 7) };
-    const count: Sci = { k: rng.pick(CLEAN), e: rng.int(6, 12) };
-    const total = normalize((each.k * count.k) / 100, each.e + count.e);
+    let each: Sci, count: Sci, total: Sci;
+    let tries = 0;
+    do {
+      each = { k: rng.pick(ctx.ks), e: rng.pick(ctx.es) };
+      count = { k: rng.pick(CLEAN), e: rng.int(ctx.counts[0], ctx.counts[1]) };
+      total = normalize((each.k * count.k) / 100, each.e + count.e);
+    } while (total.e === 0 && ++tries < 20); // "x 10^0" reads oddly; pick again
     return {
       ktca: "A",
-      promptLatex: `A ${ctx.thing} ${ctx.each} $${sciLatex(each)}$ ${ctx.unit}. What is the total for $${sciLatex(count)}$ ${ctx.many}? Give your answer in scientific notation.`,
+      promptLatex: `A ${ctx.thing} ${ctx.each} $${sciLatex(each)}$ ${ctx.unit}${"after" in ctx ? ctx.after : ""}. What is the total for $${sciLatex(count)}$ ${ctx.many}? Give your answer in scientific notation.`,
       answerLatex: `${sciLatex(total)} \\text{ ${ctx.unit}}`,
       check: { kind: "equation", lhs: `${sciText(each)} * ${sciText(count)}`, rhs: sciText(total), scope: {} },
     };

@@ -7,7 +7,7 @@
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "webwork",
-    "promptLatex": "Phone Company A charges a monthly fee of $\\$48.1$, and$\\$0.04$ for each minute of talk time. Phone Company B charges a monthly fee of $\\$40$, and$\\$0.07$ for each minute of talk time. Write and solve a system equation to answer the following questions.\n\nThese two companies would charge the same amount on a monthly bill when the talk time was ____ minutes.",
+    "promptLatex": "Phone Company A charges a monthly fee of $\\$48.1$, and $\\$0.04$ for each minute of talk time. Phone Company B charges a monthly fee of $\\$40$, and $\\$0.07$ for each minute of talk time. Write and solve a system equation to answer the following questions.\n\nThese two companies would charge the same amount on a monthly bill when the talk time was ____ minutes.",
     "answerLatex": "270",
     "attribution": "WeBWorK Open Problem Library, PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication80.pg (Alex Jordan, Carl Yao, Chris Hughes, PCC), CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication80.pg"
   },
@@ -19,7 +19,7 @@
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "webwork",
-    "promptLatex": "Phone Company A charges a monthly fee of $\\$40.8$, and$\\$0.05$ for each minute of talk time. Phone Company B charges a monthly fee of $\\$35$, and$\\$0.07$ for each minute of talk time. Write and solve a system equation to answer the following questions.\n\nThese two companies would charge the same amount on a monthly bill when the talk time was ____ minutes.",
+    "promptLatex": "Phone Company A charges a monthly fee of $\\$40.8$, and $\\$0.05$ for each minute of talk time. Phone Company B charges a monthly fee of $\\$35$, and $\\$0.07$ for each minute of talk time. Write and solve a system equation to answer the following questions.\n\nThese two companies would charge the same amount on a monthly bill when the talk time was ____ minutes.",
     "answerLatex": "290",
     "attribution": "WeBWorK Open Problem Library, PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication80.pg (Alex Jordan, Carl Yao, Chris Hughes, PCC), CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication80.pg"
   },
@@ -31,7 +31,7 @@
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "webwork",
-    "promptLatex": "Company A's revenue this fiscal year is $\\$954000$, but its revenue is decreasing by$\\$16000$ each year. Company B's revenue this fiscal year is $\\$495000$, and its revenue is increasing by$\\$11000$ each year. Write and solve a system of equations to answer the following question.\n\nAfter ____ years, Company B will catch up with Company A in revenue.",
+    "promptLatex": "Company A's revenue this fiscal year is $\\$954000$, but its revenue is decreasing by $\\$16000$ each year. Company B's revenue this fiscal year is $\\$495000$, and its revenue is increasing by $\\$11000$ each year. Write and solve a system of equations to answer the following question.\n\nAfter ____ years, Company B will catch up with Company A in revenue.",
     "answerLatex": "17",
     "attribution": "WeBWorK Open Problem Library, PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication90.pg (Alex Jordan, Carl Yao, Chris Hughes, PCC), CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication90.pg"
   },
@@ -43,7 +43,7 @@
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "webwork",
-    "promptLatex": "Company A's revenue this fiscal year is $\\$932000$, but its revenue is decreasing by$\\$19000$ each year. Company B's revenue this fiscal year is $\\$381000$, and its revenue is increasing by$\\$10000$ each year. Write and solve a system of equations to answer the following question.\n\nAfter ____ years, Company B will catch up with Company A in revenue.",
+    "promptLatex": "Company A's revenue this fiscal year is $\\$932000$, but its revenue is decreasing by $\\$19000$ each year. Company B's revenue this fiscal year is $\\$381000$, and its revenue is increasing by $\\$10000$ each year. Write and solve a system of equations to answer the following question.\n\nAfter ____ years, Company B will catch up with Company A in revenue.",
     "answerLatex": "19",
     "attribution": "WeBWorK Open Problem Library, PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication90.pg (Alex Jordan, Carl Yao, Chris Hughes, PCC), CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/PCC/BasicAlgebra/SystemOfLinearEquationsApplications/SystemEquationApplication90.pg"
   },
@@ -132,16 +132,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:917b93df5e780e2f",
+    "id": "openstax:eed37de3bb140940",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by elimination: $3 x + y - z = 2,\\ 2 x - 3 y - 2 z = 1,\\ 4 x - y - 3 z = 0$",
-    "answerLatex": "(2,-1,3)",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81428"
+    "promptLatex": "Determine whether the ordered pair $(8,5)$ is a solution to the following system. $5x-4y = 20,\\ 2x+1 = 3y$",
+    "answerLatex": "\\text{Not a solution}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:7908c8e1b1bfffa5",
@@ -156,16 +156,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:8eb27fe847b9edab",
+    "id": "openstax:b1414c0e867bf717",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by elimination: $4 x + y + z = -1,\\ - 2 x - 2 y + z = 2,\\ 2 x + 3 y - z = 1$",
-    "answerLatex": "(-2,3,4)",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81428"
+    "promptLatex": "Determine whether the given ordered pair is a solution to the system of equations: $-3x-5y = 13,\\ -x+4y = 10$ and $(-6,1)$",
+    "answerLatex": "\\text{Yes}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:3fbc055f487c7457",
@@ -180,16 +180,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:0f76c64b3790a6d1",
+    "id": "openstax:4ad6ff91ac0be03f",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system of equations: $x + 2 y + 6 z = 5,\\ - x + y - 2 z = 3,\\ x - 4 y - 2 z = 1$",
-    "answerLatex": "\\text{no solution}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81428"
+    "promptLatex": "Determine whether the given ordered pair is a solution to the system of equations: $-2x+5y = 7,\\ 2x+9y = 7$ and $(-1,1)$",
+    "answerLatex": "\\text{Yes}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:4ddc91ebe5cb3978",
@@ -204,16 +204,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:d96ffd74a3740126",
+    "id": "openstax:46e25b2a29e03c3a",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system of equations: $2 x - 2 y + 3 z = 6,\\ 4 x - 3 y + 2 z = 0,\\ - 2 x + 3 y - 7 z = 1$",
-    "answerLatex": "\\text{no solution}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81428"
+    "promptLatex": "Solve each system by substitution: $\\frac{1}{2} x + \\frac{1}{3} y = 16,\\ \\frac{1}{6} x + \\frac{1}{4} y = 9$",
+    "answerLatex": "(\\frac{72}{5},\\frac{132}{5})",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:1f8bffd4f5daf365",
@@ -228,16 +228,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:4b10f8afdec3d5cd",
+    "id": "openstax:d51d4cc3c587db1b",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by equations: $x + y - z = 0,\\ 2 x + 4 y - 2 z = 6,\\ 3 x + 6 y - 3 z = 9$",
-    "answerLatex": "\\text{infinitely many solutions} (x,3,z) \\text{ where } x = z-3;y = 3;z \\text{ is any real number}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81428"
+    "promptLatex": "Solve each system by addition: $\\frac{5}{6} x + \\frac{1}{4} y = 0,\\ \\frac{1}{8} x - \\frac{1}{2} y = - \\frac{43}{120}$",
+    "answerLatex": "(-\\frac{1}{5},\\frac{2}{3})",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:28d86d02fb833c88",
@@ -252,16 +252,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:b56fad4869273322",
+    "id": "openstax:e08595a5ffd24728",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the system by equations: $x - y - z = 1,\\ - x + 2 y - 3 z = -4,\\ 3 x - 2 y - 7 z = 0$",
-    "answerLatex": "\\text{infinitely many solutions } (x,y,z) \\text{ where} x = 5z-2;y = 4z-3;z \\text{ is any real number}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81428"
+    "promptLatex": "Solve each system by any method: $\\frac{7}{3}x-\\frac{1}{6}y = 2,\\ -\\frac{21}{6}x+\\frac{3}{12}y = -3$",
+    "answerLatex": "(x,2(7x-6))",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:00d894d28af06953",
@@ -276,16 +276,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:c9d57ee9e8a081a4",
+    "id": "openstax:6ee2fd3840271bf0",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
     "lessonId": "mpm2d-linear-systems",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $\\frac{1}{3} x - \\frac{1}{2} y = 1,\\ \\frac{3}{4} x - y = \\frac{5}{2}$",
-    "answerLatex": "(6,2)",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81432"
+    "promptLatex": "Determine whether the ordered pair is a solution to the system of equations: $3 x - y = 4,\\ x + 4 y = - 3$ and $(-1,1)$",
+    "answerLatex": "\\text{No}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49436"
   },
   {
     "id": "openstax:f3bd57307016b2ce",
@@ -300,18 +300,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:2050e10205e3f294",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Determine whether the ordered pair $(5,1)$ is a solution to the given system of equations. $x+3y = 8,\\ 2x-9 = y$",
-    "answerLatex": "\\text{Substitute the ordered pair } (5,1) \\text{ into both equations. } (5)+3(1) = 8,\\ 8 = 8 \\text{True},\\ 2(5)-9 = (1),\\ 1 = 1 \\text{True} \\text{ The ordered pair } (5,1) \\text{ satisfies both equations, so it is the solution to the system}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
-  },
-  {
     "id": "openstax:8edc897d161390d2",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
@@ -322,18 +310,6 @@
     "promptLatex": "Solve each system by graphing: $y = -1,\\ x + 3 y = 6$",
     "answerLatex": "(9,-1)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
-  },
-  {
-    "id": "openstax:eed37de3bb140940",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Determine whether the ordered pair $(8,5)$ is a solution to the following system. $5x-4y = 20,\\ 2x+1 = 3y$",
-    "answerLatex": "\\text{Not a solution}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
   {
     "id": "openstax:b98383b535a4b726",
@@ -348,18 +324,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:474f7c2b6ddd8ef8",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "C",
-    "sourceType": "openstax",
-    "promptLatex": "Given a system of equations, explain at least two different methods of solving that system.",
-    "answerLatex": "\\text{You can solve by substitution (isolating } x \\text{ or } y \\text{ ), graphically, or by addition}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
-  },
-  {
     "id": "openstax:4f427b99521e4dc9",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
@@ -370,18 +334,6 @@
     "promptLatex": "Solve each system by graphing: $y = 3 x - 1,\\ 6 x - 2 y = 6$",
     "answerLatex": "\\text{no solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
-  },
-  {
-    "id": "openstax:e55aa64c20b6830f",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Determine whether the ordered triple $(3,-2,1)$ is a solution to the system.$x+y+z = 2,\\ 6x-4y+5z = 31,\\ 5x+2y+2z = 13$",
-    "answerLatex": "\\text{We will check each equation by substituting in the values of the ordered triple for } x,y \\text{ and } z ,\\ x+y+z = 2,\\ (3)+(-2)+(1) = 2,\\ \\text{True} 6x-4y+5z = 31,\\ 6(3)-4(-2)+5(1) = 31,\\ 18+8+5 = 31,\\ \\text{True} 5x+2y+2z = 13,\\ 5(3)+2(-2)+2(1) = 13,\\ 15-4+2 = 13,\\ \\text{True} \\text{ The ordered triple } (3,-2,1) \\text{ is indeed a solution to the system}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
   {
     "id": "openstax:9a23b97bbd8aec12",
@@ -396,18 +348,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
   {
-    "id": "openstax:fb538841e242c85d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system of equations in three variables. $2x+y-2z = -1,\\ 3x-3y-z = 5,\\ x-2y+3z = 6$",
-    "answerLatex": "(1,-1,1)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
     "id": "openstax:17bfaab09699083d",
     "course": "MPM2D",
     "unitId": "mpm2d-linear-systems",
@@ -418,114 +358,6 @@
     "promptLatex": "Solve each system by graphing: $y = \\frac{1}{2} x - 4,\\ 2 x - 4 y = 16$",
     "answerLatex": "\\text{infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
-  },
-  {
-    "id": "openstax:79e31238e32973a2",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system of three equations in three variables. $x+y+z = 2,\\ y-3z = 1,\\ 2x+y+5z = 0$",
-    "answerLatex": "\\text{No solution}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
-    "id": "openstax:ce749f8731c72563",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system by graphing: $- x + y = 1,\\ 2 x + y = 10$",
-    "answerLatex": "(3,4)",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
-  },
-  {
-    "id": "openstax:a9ce9af4004a413b",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the following system. $x+y+z = 7,\\ 3x-2y-z = 4,\\ x+6y+5z = 24$",
-    "answerLatex": "\\text{Infinite number of solutions of the form } (x,4x-11,-5x+18)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
-    "id": "openstax:fbe700e8d973d1cb",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system by graphing: $2 x + y = 6,\\ x + y = 1$",
-    "answerLatex": "(5,-4)",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
-  },
-  {
-    "id": "openstax:4a1249952af11694",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "spicy",
-    "ktca": "C",
-    "sourceType": "openstax",
-    "promptLatex": "If a given ordered triple does not solve the system of equations, is there no solution? If so, explain why. If not, give an example.",
-    "answerLatex": "\\text{Not necessarily. There could be zero, one, or infinitely many solutions. For example, } (0,0,0) \\text{ is not a solution to the system below, but that does not mean that it has no solution. } 2x+3y-6z = 1,\\ -4x-6y+12z = -2,\\ x+2y+5z = 10",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
-    "id": "openstax:8d1c881f37e8266e",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system by graphing: $y = - \\frac{1}{4} x + 2,\\ x + 4 y = - 8$",
-    "answerLatex": "\\text{no solution}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
-  },
-  {
-    "id": "openstax:b56a6f9a38c7b53b",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system by graphing: $y = 3 x - 1,\\ 6 x - 2 y = 6$",
-    "answerLatex": "\\text{no solution}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
-  },
-  {
-    "id": "openstax:4499bf02af293807",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system by graphing: $y = - 3 x - 6,\\ 6 x + 2 y = - 12$",
-    "answerLatex": "\\text{infinitely many solutions}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
-  },
-  {
-    "id": "openstax:ee5d66e588c5e37c",
-    "course": "MPM2D",
-    "unitId": "mpm2d-linear-systems",
-    "lessonId": "mpm2d-linear-systems",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the system by graphing: $y = \\frac{1}{2} x - 4,\\ 2 x - 4 y = 16$",
-    "answerLatex": "\\text{infinitely many solutions}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
   },
   {
     "id": "openstax:1bb0d313743e3887",
@@ -717,6 +549,174 @@
     "sourceType": "openstax",
     "promptLatex": "Solve the following systems of equations by graphing: $x + 3 y = -6,\\ y = - \\frac{4}{3} x + 4$",
     "answerLatex": "(6,-4)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:317cb187380cfe4d",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the following systems of equations by graphing: $- 2 x + 4 y = 4,\\ y = \\frac{1}{2} x$",
+    "answerLatex": "\\text{no solution}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:6c97c6963786e184",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the following systems of equations by graphing: $4 x - 3 y = 8,\\ 8 x - 6 y = 14$",
+    "answerLatex": "\\text{no solution}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:74f61ffb75ce0fdd",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the following systems of equations by graphing: $x = -3 y + 4,\\ 2 x + 6 y = 8$",
+    "answerLatex": "\\text{infinite solutions}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:546038ab42e491de",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the following systems of equations by graphing: $2 x + y = 6,\\ - 8 x - 4 y = -24$",
+    "answerLatex": "\\text{infinite solutions}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:e33b2f4aa6a49f97",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $2 x + y = -2,\\ 3 x - y = 7$",
+    "answerLatex": "(1,-4)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:f41d5caa4fa66ba4",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $x - 3 y = -9,\\ 2 x + 5 y = 4$",
+    "answerLatex": "(-3,2)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:a5b2b0de61fa823e",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $- 2 x + 2 y = 6,\\ y = -3 x + 1$",
+    "answerLatex": "(-\\frac{1}{2},\\frac{5}{2})",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:09ba044265938012",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $3 x + 4 y = 1,\\ y = - \\frac{2}{5} x + 2$",
+    "answerLatex": "(-5,4)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:3e1e418f15741d79",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $4 x + y = 10,\\ x - 2 y = -20$",
+    "answerLatex": "(0,10)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:eac3af5a0f49b860",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $y = x - 6,\\ y = - \\frac{3}{2} x + 4$",
+    "answerLatex": "(4,-2)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:2c51cd2f2a5143a5",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $2 x - 16 y = 8,\\ - x - 8 y = -4$",
+    "answerLatex": "(4,0)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:fc17c9fcbd01ebd7",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by substitution: $y = - \\frac{2}{3} x + 5,\\ 2 x + 3 y = 11$",
+    "answerLatex": "\\text{no solution}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:24d86be746af8d20",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by elimination: $6 x - 5 y = -1,\\ 2 x + y = 13$",
+    "answerLatex": "(4,5)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
+  },
+  {
+    "id": "openstax:6c93d309a167b8ab",
+    "course": "MPM2D",
+    "unitId": "mpm2d-linear-systems",
+    "lessonId": "mpm2d-linear-systems",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Solve the systems of equations by elimination: $5 x - 3 y = -1,\\ 2 x - y = 2$",
+    "answerLatex": "(7,12)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
   }
 ]

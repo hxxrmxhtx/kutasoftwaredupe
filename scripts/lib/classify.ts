@@ -20,35 +20,37 @@ interface Rule {
   excludeContext?: RegExp;
 }
 
-const OUT_OF_SCOPE = /complex numbers?|imaginary|polar|\bcis\b|parametric|matri(x|ces)|conic|ellipse|hyperbola|sequence|series|integral|antiderivative|limit/i;
+const OUT_OF_SCOPE = /complex numbers?|imaginary|polar|\bcis\b|parametric|matri(x|ces)|conic|ellipse|hyperbola|sequence|series|integral|antiderivative|limit|vector fields?/i;
+/** Out-of-course topics spotted in the problem text itself (mixed review sections carry a misleading chapter title). */
+const OUT_OF_SCOPE_PROMPT = /\b(sequence|series|arithmetic\?|geometric\?|vector field|matrix|imaginary|complex number)\b|\\sum|\\int|\\lim/i;
 
 const RULES: Rule[] = [
   { lessonId: "mth1w-exponent-laws", strong: [/exponent(s|ial notation)? (laws|rules|propert)/i, /rules? (of|for) exponents/i], weak: [/simplify/i, /\^\{?-?\d/] },
   { lessonId: "mth1w-scientific-notation", strong: [/scientific notation/i], weak: [/\\times 10\^/], require: /scientific notation|standard notation|decimal (form|notation)|\\times 10\^/i },
   { lessonId: "mth1w-solve-linear", strong: [/linear equations? in one variable/i, /solving linear equations/i, /solve equations (using|with)/i], weak: [/solve/i, /^[^=]*=[^=]*$/], require: /=/, exclude: /\^\{?[2-9]|\\sqrt|\|/ },
-  { lessonId: "mth1w-simplify-expressions", strong: [/algebraic expressions/i, /polynomials?$/i], weak: [/simplify/i, /expand/i] },
+  { lessonId: "mth1w-simplify-expressions", strong: [/algebraic expressions/i, /polynomials?$/i], weak: [/simplify/i, /expand/i], require: /\$[^$]*[a-z]/, exclude: /calculator|evaluate the following|multiplicative inverse|additive inverse|opposite of/i },
   { lessonId: "mth1w-slope", strong: [/slope/i, /rate of change/i], weak: [/points?\s*\(/i, /slope/i] },
-  { lessonId: "mth1w-graphing-lines", strong: [/linear functions?/i, /graphs? of linear/i, /intercepts?/i], weak: [/intercept/i, /parallel|perpendicular/i] },
-  { lessonId: "mpm2d-linear-systems", strong: [/systems? of linear equations/i, /linear systems?/i], weak: [/system/i, /,\\ /] },
+  { lessonId: "mth1w-graphing-lines", strong: [/linear functions?/i, /graphs? of linear/i, /intercepts?/i], weak: [/intercept/i, /parallel|perpendicular/i], exclude: /\^\{?[2-9]|parabola|quadratic/i },
+  { lessonId: "mpm2d-linear-systems", strong: [/systems? of linear equations/i, /linear systems?/i], weak: [/system/i, /,\\ /], exclude: /(^|[^a-z\\])z($|[^a-z])|three variables|nonlinear|x\^2|y\^2/i },
   { lessonId: "mpm2d-factor-quadratics", strong: [/factoring/i, /factor(ing)? (polynomials|trinomials)/i, /greatest common factor|factor by grouping|special products/i], weak: [/factor/i, /x\^2/], exclude: /\bsolve\b|best method|identify|multiply|\^\{?3|cubes/i },
   { lessonId: "mpm2d-solve-quadratic", strong: [/quadratic equations/i], weak: [/x\^2/, /solve/i], require: /=/, exclude: /maximum|minimum|vertex/i, excludeContext: /maximum|minimum|vertex/i },
   { lessonId: "mpm2d-vertex-form", strong: [/completing the square/i, /vertex form|standard form of a quadratic/i], weak: [/vertex/i, /maximum|minimum/i] },
-  { lessonId: "mpm2d-trig-ratios", strong: [/right triangle trigonometry/i, /trigonometric ratios/i], weak: [/right triangle/i, /\\(sin|cos|tan)/] },
+  { lessonId: "mpm2d-trig-ratios", strong: [/right triangle trigonometry/i, /trigonometric ratios/i], weak: [/right triangle/i, /\\(sin|cos|tan)/], require: /\\(sin|cos|tan)|angle|triangle|elevation|depression|ladder|hypotenuse/i, exclude: /domain|range|period|amplitude|\\pi|radian|cofunction|identit/i },
   { lessonId: "mpm2d-similar-triangles", strong: [/similar (triangles|figures)/i], weak: [/similar/i] },
   { lessonId: "mcr3u-function-notation", strong: [/functions? and function notation/i, /domain and range/i], weak: [/f\(\s*-?\d/] },
-  { lessonId: "mcr3u-inverse-linear", strong: [/inverse functions?/i], weak: [/inverse/i, /f\^\{-1\}/] },
+  { lessonId: "mcr3u-inverse-linear", strong: [/inverse functions?/i], weak: [/inverse/i, /f\^\{-1\}/], require: /inverse|f\^\{-1\}/i },
   { lessonId: "mcr3u-transformations", strong: [/transformation of functions/i, /transformations?/i], weak: [/shift|stretch|compress|reflect/i] },
   { lessonId: "mcr3u-rational-exponents", strong: [/radicals and rational exponents/i, /rational exponents/i], weak: [/\^\{?\\frac/] },
-  { lessonId: "mcr3u-special-angles", strong: [/unit circle/i, /special angles/i, /reference angles?/i], weak: [/\\(sin|cos|tan)/, /\^\\circ/] },
-  { lessonId: "mhf4u-remainder-theorem", strong: [/dividing polynomials/i, /remainder theorem|factor theorem|zeros of polynomial/i], weak: [/remainder/i, /divided by/i] },
-  { lessonId: "mhf4u-evaluate-logs", strong: [/logarithmic functions/i, /logarithmic properties/i], weak: [/\\log/] },
-  { lessonId: "mhf4u-log-equations", strong: [/exponential and logarithmic equations/i], weak: [/\\log/, /\^\{?x/] },
+  { lessonId: "mcr3u-special-angles", strong: [/unit circle/i, /special angles/i, /reference angles?/i], weak: [/\\(sin|cos|tan)/, /\^\\circ/], require: /\\(sin|cos|tan|sec|csc|cot)|\\theta|\\circ|°|terminal|reference angle|unit circle|coterminal/i, exclude: /domain|range|period|amplitude|vertical asymptote/i },
+  { lessonId: "mhf4u-remainder-theorem", strong: [/dividing polynomials/i, /remainder theorem|factor theorem|zeros of polynomial/i], weak: [/remainder/i, /divided by/i], require: /remainder|factor|divid|\\div|synthetic|quotient|zeros?|roots?|P\(|f\(/i, exclude: /monomials?|\^\{?-/i },
+  { lessonId: "mhf4u-evaluate-logs", strong: [/logarithmic functions/i, /logarithmic properties/i], weak: [/\\log/], require: /\\log|\\ln|logarithm/i },
+  { lessonId: "mhf4u-log-equations", strong: [/exponential and logarithmic equations/i], weak: [/\\log/, /\^\{?x/], require: /=/ },
   { lessonId: "mhf4u-radian-measure", strong: [/radian/i, /angles$/i], weak: [/radian/i, /\\pi/], require: /radian|\\pi/i },
   { lessonId: "mcv4u-power-rule", strong: [/differentiation rules/i, /power rule/i], weak: [/derivative|differentiate/i] },
   { lessonId: "mcv4u-product-quotient", strong: [/product (and|&) quotient/i, /quotient rule/i], weak: [/derivative|differentiate/i, /\\frac/] },
-  { lessonId: "mcv4u-vector-operations", strong: [/vectors?/i], weak: [/\\vec|magnitude|dot product/i], require: /vector|\\vec|\\langle|magnitude|dot product|\\hat\{?[ijk]/i },
-  { lessonId: "mdm4u-permutations-combinations", strong: [/counting principles/i, /permutations|combinations/i], weak: [/how many ways/i, /C\(|P\(/], exclude: /\\circ/, excludeContext: /functions?\b/i },
-  { lessonId: "mdm4u-probability", strong: [/probability/i], weak: [/probability/i, /dice|coin|marble|card/i], exclude: /\b(mean|median|mode|range)\b/i },
+  { lessonId: "mcv4u-vector-operations", strong: [/vectors?/i], weak: [/\\vec|magnitude|dot product/i], require: /vector|\\vec|\\langle|magnitude|dot product|\\hat\{?[ijk]/i, exclude: /vector field|parametri|\\nabla|curl|divergence/i, excludeContext: /vector fields?|calculus|line integral/i },
+  { lessonId: "mdm4u-permutations-combinations", strong: [/counting principles/i, /permutations|combinations/i], weak: [/how many ways/i, /C\(|P\(/], require: /how many|ways|arrange|C\(|P\(|!|committee|choose|select/i, exclude: /\\circ/, excludeContext: /functions?\b/i },
+  { lessonId: "mdm4u-probability", strong: [/probability/i], weak: [/probability/i, /dice|coin|marble|card/i], exclude: /\b(mean|median|mode|range)\b/i, require: /probabilit|chance|odds|random|likely/i },
   { lessonId: "mdm4u-measures-central-tendency", strong: [/measures of (center|centre|central)/i, /mean,? median/i], weak: [/mean|median|mode/i] },
 ];
 
@@ -85,7 +87,7 @@ export function classifyDifficulty(prompt: string, ktca: KTCACategory, level?: n
 export function classify(input: { context: string; prompt: string; level?: number; keywords?: string[] }): Classification | null {
   let best: { rule: Rule; score: number; matched: string[] } | null = null;
   const context = [input.context, ...(input.keywords ?? [])].join(" | ");
-  if (OUT_OF_SCOPE.test(context)) return null;
+  if (OUT_OF_SCOPE.test(context) || OUT_OF_SCOPE_PROMPT.test(input.prompt)) return null;
   for (const rule of RULES) {
     if (rule.require && !rule.require.test(input.prompt)) continue;
     if (rule.exclude?.test(input.prompt) || rule.excludeContext?.test(context)) continue;

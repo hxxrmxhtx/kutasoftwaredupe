@@ -86,12 +86,17 @@ export const vectorOps = defineGenerator(
 
     // Spicy
     if (rng.chance(0.5)) {
-      // Thinking: find k so the vectors are perpendicular (answer-first k, possibly rational).
-      const u = [rng.nonZero(-5, 5), rng.int(-5, 5), rng.nonZero(-5, 5)];
-      const v1 = rng.int(-6, 6);
-      const v2 = rng.int(-6, 6);
-      // u . [v1, v2, k] = 0  ->  k = -(u0 v1 + u1 v2)/u2
-      const k = frac(-(u[0] * v1 + u[1] * v2), u[2]);
+      // Thinking: find k so the vectors are perpendicular (integer k).
+      // Re-roll until k is an integer: textbook answers are clean.
+      let u: number[], v1: number, v2: number, k: ReturnType<typeof frac>;
+      let tries = 0;
+      do {
+        u = [rng.nonZero(-5, 5), rng.int(-5, 5), rng.nonZero(-5, 5)];
+        v1 = rng.int(-6, 6);
+        v2 = rng.int(-6, 6);
+        // u . [v1, v2, k] = 0  ->  k = -(u0 v1 + u1 v2)/u2
+        k = frac(-(u[0] * v1 + u[1] * v2), u[2]);
+      } while (k.d !== 1 && ++tries < 200);
       return {
         ktca: "T",
         promptLatex: `Find the value of $k$ so that $\\vec{a} = ${formatVector(...u)}$ and $\\vec{b} = \\left[${v1}, ${v2}, k\\right]$ are perpendicular.`,

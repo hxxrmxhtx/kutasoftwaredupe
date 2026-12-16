@@ -44,6 +44,12 @@ npm run build      # production build (all pages are static, so it fits Vercel's
   the browser.
 - Export: single- or two-column Word document; the answer key starts on a new page and always reflects swaps and edits.
 
+### Student practice
+
+Pick a course, lesson and level; the choice is remembered in the browser. Each card shows one question with
+**Check answer** and **Skip this one**. After checking, the student marks **I got it** or **Not yet**, and a running
+tally (with a streak after 3 in a row) shows progress. No login, no AI, the same engine as the builder.
+
 ### How answers are guaranteed
 
 Generators work **answer-first**: they pick a clean answer, then build the question backwards. Each generator also returns a
@@ -105,10 +111,11 @@ npm test
   read. JS-built pages render in headless Chrome (playwright-core, `render: true`). PDFs go through
   `scripts/scrape/pdf_extract.py` (pdfplumber). Real sources stay `enabled: false` until someone has checked the licence
   and terms of use.
-- **Current bank**: 1,036 items. 930 come from OpenStax: Elementary Algebra 2e, Intermediate Algebra 2e, Algebra and
-  Trigonometry 2e, Precalculus 2e, Prealgebra 2e, and Calculus Volumes 1 and 3 (all CC BY-NC-SA 4.0). 106 come from the
-  WeBWorK OPL (CC BY-NC-SA 3.0). Each lesson is capped at 60 items. The builder shows a source badge on each item, and the Word answer key ends
-  with a Sources list.
+- **Current bank**: 1,024 items. 958 come from OpenStax: Elementary Algebra 2e, Intermediate Algebra 2e, Algebra and
+  Trigonometry 2e, Precalculus 2e, Prealgebra 2e, and Calculus Volumes 1 and 3 (all CC BY-NC-SA 4.0). 58 come from the
+  WeBWorK OPL (CC BY-NC-SA 3.0) and 8 are hand-written. Each lesson is capped at 60 items. Validation rejects items that
+  point to a missing figure or shared scenario, use imperial units or specific calculators, or give an explanation
+  instead of a final answer. The builder shows a source badge on each item, and the Word answer key ends with a Sources list.
 
 ### Licence note
 

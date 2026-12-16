@@ -1,5 +1,5 @@
 import { defineGenerator, type Built } from "../define";
-import { formatFixed } from "@/lib/mathFormat";
+import { formatFixed, withArticle } from "@/lib/mathFormat";
 
 const RAD = Math.PI / 180;
 
@@ -85,7 +85,7 @@ export const trigRatios = defineGenerator(
     const gap = cliff / Math.tan(a2 * RAD) - cliff / Math.tan(a1 * RAD);
     return {
       ktca: "T",
-      promptLatex: `From the top of a ${cliff} m cliff, the angles of depression to two boats in line with the cliff are $${a1}^\\circ$ and $${a2}^\\circ$. How far apart are the boats, to the nearest metre?`,
+      promptLatex: `From the top of ${withArticle(cliff)} m cliff, the angles of depression to two boats in line with the cliff are $${a1}^\\circ$ and $${a2}^\\circ$. How far apart are the boats, to the nearest metre?`,
       answerLatex: `\\approx ${Math.round(gap)} \\text{ m}`,
       check: {
         kind: "numeric",
