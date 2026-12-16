@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Keep long display equations inside the paper. */
+.katex-display {
+  margin: 0.4em 0 0.4em 1.5em;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+@media print {
+  @page {
+    margin: 0.6in;
+  }
+}
+
+/* Worksheets read better with equations aligned to the question text. */
+.katex-display > .katex {
+  text-align: left;
+}
