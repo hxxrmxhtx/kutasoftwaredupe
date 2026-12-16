@@ -53,11 +53,19 @@ const DIFFICULTY_FALLBACK: Record<Difficulty, Difficulty[]> = {
   spicy: ["spicy", "medium", "mild"],
 };
 
-const accepts = (p: MathProblem, req: ProblemRequest) =>
+/**
+ * The wording of a problem with its numbers taken out: two problems with the same
+ * skeleton read as "the same question again" to students, so a sheet avoids that
+ * while other templates are available.
+ */
+export const skeletonKey = (prompt: string) => `skeleton:${prompt.replace(/-?\d+(\.\d+)?/g, "#")}`;
+
+const accepts = (p: MathProblem, req: ProblemRequest, strict = false) =>
   (!req.ktca || p.ktca === req.ktca) &&
   (!req.allowedKtca || req.allowedKtca.includes(p.ktca)) &&
   !req.avoid?.has(p.id) &&
-  !req.avoid?.has(p.promptLatex);
+  !req.avoid?.has(p.promptLatex) &&
+  !(strict && req.avoid?.has(skeletonKey(p.promptLatex)));
 
 /**
  * Produce one problem for a request. Tries the exact difficulty first, then nearby
@@ -74,18 +82,20 @@ export function generateProblem(req: ProblemRequest): MathProblem | null {
   for (const difficulty of difficulties) {
     const pool = rng.shuffle(bank.filter((p) => p.difficulty === difficulty));
     const preferBank = !gen || rng.chance(0.3);
+    const fromBank = () => pool.find((p) => accepts(p, req, true)) ?? pool.find((p) => accepts(p, req));
     if (preferBank) {
-      const hit = pool.find((p) => accepts(p, req));
+      const hit = fromBank();
       if (hit) return { ...hit };
     }
     if (gen && gen.supportedDifficulties.includes(difficulty)) {
-      for (let i = 0; i < 40; i++) {
+      // First look for a different template, then settle for different numbers.
+      for (let i = 0; i < 60; i++) {
         const p = gen.generate(difficulty, Math.floor(rng.next() * 2 ** 31));
-        if (accepts(p, req)) return p;
+        if (accepts(p, req, i < 30)) return p;
       }
     }
     if (!preferBank) {
-      const hit = pool.find((p) => accepts(p, req));
+      const hit = fromBank();
       if (hit) return { ...hit };
     }
   }

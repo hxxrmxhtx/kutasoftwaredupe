@@ -60,15 +60,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:8b5253b5ee02933d",
+    "id": "openstax:bba2a5dee719b5eb",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Given the functions below, identify the functions whose graphs are a pair of parallel lines and a pair of perpendicular lines. $f(x) = 2x+3 h(x) = -2x+2,\\ g(x) = \\frac{1}{2}x-4 j(x) = 2x-6$",
-    "answerLatex": "\\text{Parallel lines have the same slope. Because the functions } f(x) = 2x+3 \\text{ and } j(x) = 2x-6 \\text{ each have a slope of 2, they represent parallel lines. Perpendicular lines have negative reciprocal slopes. Because -2 and } \\frac{1}{2} \\text{ are negative reciprocals, the functions } g(x) = \\frac{1}{2}x-4 \\text{ and } h(x) = -2x+2 \\text{ represent perpendicular lines}",
+    "promptLatex": "Determine whether the equation of the curve can be written as a linear function: $y = 3x-5$",
+    "answerLatex": "\\text{Yes}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
@@ -108,15 +108,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:660cd31c1d8324da",
+    "id": "openstax:99790f226e3f6096",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "spicy",
-    "ktca": "C",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "If a horizontal line has the equation $f(x) = a$ and a vertical line has the equation $x = a$ what is the point of intersection? Explain why what you found is the point of intersection.",
-    "answerLatex": "\\text{The point of intersection is } (a, a) \\text{ This is because for the horizontal line, all of the } y \\text{ coordinates are } a \\text{ and for the vertical line, all of the } x \\text{ coordinates are } a \\text{ The point of intersection is on both lines and therefore will have these two characteristics}",
+    "promptLatex": "Determine whether the equation of the curve can be written as a linear function: $3x+5y = 15$",
+    "answerLatex": "\\text{Yes}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
@@ -144,15 +144,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:59b3e043441d1357",
+    "id": "openstax:e06eb6bd39ffdec5",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $x = -2$ and $x = -5$ are parallel.",
-    "answerLatex": "x = -2 \\text{and} x = -5 \\text{ Since there is no} y \\text{, the equations cannot be put in slope-intercept form. But we recognize them as equations of vertical lines. Their x-intercepts are } -2 \\text{ and } -5 \\text{. Since their x-intercepts are different, the vertical lines are parallel}",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = -\\frac{1}{2}x-1$ and $x+2y = 2$ are parallel.",
+    "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -168,16 +168,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:d084240ef834f78f",
+    "id": "openstax:0541e50a4fde45e2",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Determine whether the algebraic equation is linear. $2x+3y = 7$",
+    "promptLatex": "Determine whether the equation of the curve can be written as a linear function: $-\\frac{x-3}{5} = 2y$",
     "answerLatex": "\\text{Yes}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51272"
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
     "id": "openstax:6e1b7513eab8452f",
@@ -200,20 +200,8 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Find the slope of the line: $y = 7$",
-    "answerLatex": "\\text{0}",
+    "answerLatex": "0",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
-  },
-  {
-    "id": "openstax:e06eb6bd39ffdec5",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = -\\frac{1}{2}x-1$ and $x+2y = 2$ are parallel.",
-    "answerLatex": "\\text{parallel}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
     "id": "openstax:efd6e50000caec70",
@@ -228,16 +216,28 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:e10fa4fdbd01933a",
+    "id": "openstax:0b51e81057f1c655",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $y = \\frac{2}{3}x-1; 2x-3y = -2$",
+    "answerLatex": "\\text{parallel}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
+  },
+  {
+    "id": "openstax:66304f463e2285bb",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Determine whether the function is increasing or decreasing. \n\n$f(x) = 7x-2$",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $g(x) = 5x+6$",
     "answerLatex": "\\text{Increasing}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51272"
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
     "id": "openstax:854eaef30424f33c",
@@ -260,7 +260,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Use the slope formula to find the slope of the line through the points: $(8,5)$ and $(6,3)$.",
-    "answerLatex": "\\text{1}",
+    "answerLatex": "1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
@@ -276,28 +276,28 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:0b51e81057f1c655",
+    "id": "openstax:bcc08dfb4f50fc34",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $y = \\frac{2}{3}x-1; 2x-3y = -2$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $3x-4y = -2; y = \\frac{3}{4}x-3$",
     "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:c1514e5366dc3a30",
+    "id": "openstax:74512cbceed69057",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "spicy",
-    "ktca": "C",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Explain how to find a line perpendicular to a linear function that passes through a given point.",
-    "answerLatex": "\\text{First, find the slope of the linear function. Then take the negative reciprocal of the slope; this is the slope of the perpendicular line. Substitute the slope of the perpendicular line and the coordinate of the given point into the equation } y = mx+b \\text{ and solve for } b \\text{ Then write the equation of the line in the form } y = mx+b \\text{ by substituting in } m \\text{ and } b",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m50389"
+    "promptLatex": "Determine whether each function is increasing or decreasing: $b(x) = 8-3x$",
+    "answerLatex": "\\text{Decreasing}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
     "id": "openstax:9b32765753ce3807",
@@ -320,7 +320,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Use the slope formula to find the slope of the line through the points: $(1,5)$ and $(5,9)$.",
-    "answerLatex": "\\text{1}",
+    "answerLatex": "1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
@@ -336,28 +336,28 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:bcc08dfb4f50fc34",
+    "id": "openstax:79633cb0d5ef4a20",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $3x-4y = -2; y = \\frac{3}{4}x-3$",
-    "answerLatex": "\\text{parallel}",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $6x-3y = 9; 2x-y = 3$",
+    "answerLatex": "\\text{not parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:59baa507b464decf",
+    "id": "openstax:406917ce8e0514cc",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "spicy",
-    "ktca": "K",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Use algebra to find the point at which the line $f(x) = \\frac{7}{4}x + \\frac{457}{60}$ intersects the line $g(x) = \\frac{4}{3}x + \\frac{31}{5}$",
-    "answerLatex": "(-\\frac{17}{5},\\frac{5}{3})",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m50389"
+    "promptLatex": "Determine whether each function is increasing or decreasing: $k(x) = -4x+1$",
+    "answerLatex": "\\text{Decreasing}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
     "id": "openstax:f262a7d4d6c211e3",
@@ -384,15 +384,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:79633cb0d5ef4a20",
+    "id": "openstax:2e8d72e02a16f948",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $6x-3y = 9; 2x-y = 3$",
-    "answerLatex": "\\text{not parallel}",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $8x+6y = 6; 12x+9y = 12$",
+    "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -406,6 +406,18 @@
     "promptLatex": "Find an equation of a line with slope $m = -\\frac{2}{5}$ and containing the point $(10,-5)$.",
     "answerLatex": "y = -\\frac{2}{5}x-1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82486"
+  },
+  {
+    "id": "openstax:e0f6f62f865c2e08",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $p(x) = \\frac{1}{4}x-5$",
+    "answerLatex": "\\text{Increasing}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
     "id": "openstax:edeafd10222ea229",
@@ -428,18 +440,18 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Use the slope formula to find the slope of the line through the pair of points: $(-2,6)$ and $(-3,-4)$.",
-    "answerLatex": "\\text{10}",
+    "answerLatex": "10",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:2e8d72e02a16f948",
+    "id": "openstax:ac80d2fe2828028e",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $8x+6y = 6; 12x+9y = 12$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $x = -3; x = -2$",
     "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -456,6 +468,18 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82486"
   },
   {
+    "id": "openstax:93f3d14ccd7310a5",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $m(x) = -\\frac{3}{8}x+3$",
+    "answerLatex": "\\text{Decreasing}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
+  },
+  {
     "id": "openstax:ed302c79022b9be1",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -468,27 +492,27 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:c8f381e36687d946",
+    "id": "openstax:d74820c0207fb16e",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the slope of a pipe that slopes down $\\frac{1}{3}$ inch per foot.",
-    "answerLatex": "-\\frac{1}{36}",
+    "promptLatex": "Find the slope of each line: $y = 3$",
+    "answerLatex": "0",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:ac80d2fe2828028e",
+    "id": "openstax:7f402875c99bcfd6",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $x = -3; x = -2$",
-    "answerLatex": "\\text{parallel}",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $4x+4y = 8; x+y = 2$",
+    "answerLatex": "\\text{not parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -504,6 +528,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:d084240ef834f78f",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the algebraic equation is linear. $2x+3y = 7$",
+    "answerLatex": "\\text{Yes}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51272"
+  },
+  {
     "id": "openstax:0cdf242600cd48a6",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -516,26 +552,26 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:8deca3eab4172e73",
+    "id": "openstax:22224aee8365748e",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the slope of a pipe that slopes down $\\frac{3}{4}$ inch per yard.",
-    "answerLatex": "-\\frac{1}{48}",
+    "promptLatex": "Find the slope of each line: $x = 4$",
+    "answerLatex": "\\text{undefined}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:7f402875c99bcfd6",
+    "id": "openstax:d02e951e7ae38971",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $4x+4y = 8; x+y = 2$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $5x-2y = 11; 5x-y = 7$",
     "answerLatex": "\\text{not parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -552,6 +588,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:e10fa4fdbd01933a",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the function is increasing or decreasing. \n\n$f(x) = 7x-2$",
+    "answerLatex": "\\text{Increasing}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51272"
+  },
+  {
     "id": "openstax:53c33e3e738aef21",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -564,26 +612,26 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:d74820c0207fb16e",
+    "id": "openstax:86ea5fb506e835cf",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the slope of each line: $y = 3$",
-    "answerLatex": "\\text{0}",
+    "promptLatex": "Find the slope of each line: $y = -2$",
+    "answerLatex": "0",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:d02e951e7ae38971",
+    "id": "openstax:06d5d5e2d10b8c2c",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $5x-2y = 11; 5x-y = 7$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $4x-8y = 16; x-2y = 4$",
     "answerLatex": "\\text{not parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -600,6 +648,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:30805bd99393db73",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the equation of the curve can be written as a linear function: $y = \\frac{1}{4}x+6$",
+    "answerLatex": "\\text{Yes}",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
+  },
+  {
     "id": "openstax:d9c8602b6dc8145b",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -612,26 +672,26 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:22224aee8365748e",
+    "id": "openstax:4aaca1b2d506fddc",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the slope of each line: $x = 4$",
+    "promptLatex": "Find the slope of each line: $x = -5$",
     "answerLatex": "\\text{undefined}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
-    "id": "openstax:06d5d5e2d10b8c2c",
+    "id": "openstax:f10f95c17246a317",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $4x-8y = 16; x-2y = 4$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $x-5y = 10; 5x-y = -10$",
     "answerLatex": "\\text{not parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -648,6 +708,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:fe1407a8c21b5dff",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $f(x) = 4x+3$",
+    "answerLatex": "\\text{Increasing}",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
+  },
+  {
     "id": "openstax:8f26a88dba668cc5",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -660,26 +732,26 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:86ea5fb506e835cf",
+    "id": "openstax:8134868c4c20129d",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the slope of each line: $y = -2$",
-    "answerLatex": "\\text{0}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
+    "promptLatex": "Identify the slope and y-intercept of the line $y = \\frac{2}{5}x-1$.",
+    "answerLatex": "\\frac{2}{5};(0,-1)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:f10f95c17246a317",
+    "id": "openstax:b6ed696b713f4578",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $x-5y = 10; 5x-y = -10$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $9x-5y = 4; 5x+9y = -1$",
     "answerLatex": "\\text{not parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -696,6 +768,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:ad98282f945f1013",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $a(x) = 5-2x$",
+    "answerLatex": "\\text{Decreasing}",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
+  },
+  {
     "id": "openstax:6ed3cd3e2e9cebd5",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -708,27 +792,27 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:4aaca1b2d506fddc",
+    "id": "openstax:cf64d716e279f13c",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the slope of each line: $x = -5$",
-    "answerLatex": "\\text{undefined}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
+    "promptLatex": "Identify the slope and y-intercept of the line $x+4y = 8$.",
+    "answerLatex": "-\\frac{1}{4};(0,2)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:b6ed696b713f4578",
+    "id": "openstax:eb2e023dd1c4ba8c",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $9x-5y = 4; 5x+9y = -1$",
-    "answerLatex": "\\text{not parallel}",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $x-4y = 8;4x+y = 2$",
+    "answerLatex": "\\text{perpendicular}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -744,6 +828,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:9b0a5ba8b18d86e4",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $h(x) = -2x+4$",
+    "answerLatex": "\\text{Decreasing}",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
+  },
+  {
     "id": "openstax:c7a965ddd7182749",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -756,26 +852,26 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:c20a183ecdcf5338",
+    "id": "openstax:5191ba8b47d1f43c",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use the slope formula to find the slope of the line between each pair of points: $(1,4),(3,9)$",
-    "answerLatex": "\\frac{5}{2}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
+    "promptLatex": "Identify the slope and y-intercept of the line $3x+2y = 12$.",
+    "answerLatex": "-\\frac{3}{2};(0,6)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:eb2e023dd1c4ba8c",
+    "id": "openstax:35322eb5d8073d7f",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $x-4y = 8;4x+y = 2$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $2x+3y = 5;3x-2y = 7$",
     "answerLatex": "\\text{perpendicular}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -792,6 +888,18 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
   },
   {
+    "id": "openstax:bc8deacba7e81db6",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether each function is increasing or decreasing: $j(x) = \\frac{1}{2}x-3$",
+    "answerLatex": "\\text{Increasing}",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
+  },
+  {
     "id": "openstax:b647beb1032eb984",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -804,64 +912,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
   },
   {
-    "id": "openstax:58fdd3a1bae18676",
+    "id": "openstax:14b67dc16888558c",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use the slope formula to find the slope of the line between each pair of points: $(0,3),(4,6)$",
-    "answerLatex": "\\frac{3}{4}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
-  },
-  {
-    "id": "openstax:35322eb5d8073d7f",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $2x+3y = 5;3x-2y = 7$",
-    "answerLatex": "\\text{perpendicular}",
+    "promptLatex": "Identify the slope and y-intercept of each line: $y = -9x+7$",
+    "answerLatex": "-9;(0,7)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:7cb8265b226bbb18",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the equation of a line with slope $m = -\\frac{2}{5}$ and containing the point $(10,-5)$",
-    "answerLatex": "y = -\\frac{2}{5}x-1",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81371"
-  },
-  {
-    "id": "openstax:e019789bb20e5965",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the intercepts for each equation: $y = 3x$",
-    "answerLatex": "(0,0)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
-  },
-  {
-    "id": "openstax:1f5cca25c8bbf8fb",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use the slope formula to find the slope of the line between each pair of points: $(2,5),(4,0)$",
-    "answerLatex": "-\\frac{5}{2}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
   },
   {
     "id": "openstax:a610e27e385a51cb",
@@ -872,54 +932,6 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $3x-4y = 8;4x-3y = 6$",
-    "answerLatex": "\\text{not perpendicular}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:839181a789930b53",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the equation of a line with slope $m = -\\frac{3}{4}$ and containing the point $(4,-7)$",
-    "answerLatex": "y = -\\frac{3}{4}x-4",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81371"
-  },
-  {
-    "id": "openstax:446e476e1c86d771",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the intercepts for each equation: $y = -4x$",
-    "answerLatex": "(0,0)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
-  },
-  {
-    "id": "openstax:ccb060ac94468957",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use the slope formula to find the slope of the line between each pair of points: $(-3,3),(4,-5)$",
-    "answerLatex": "-\\frac{8}{7}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
-  },
-  {
-    "id": "openstax:4f7c1d9b56b9788a",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $2x+4y = 3;6x+3y = 2$",
     "answerLatex": "\\text{not perpendicular}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -936,27 +948,87 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81374"
   },
   {
-    "id": "openstax:d713d66756396cce",
+    "id": "openstax:f5a9ab1c9471c61d",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "spicy",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Use the slope formula to find the slope of the line between each pair of points: $(-1,-2),(2,5)$",
-    "answerLatex": "\\frac{7}{3}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
+    "promptLatex": "Determine whether each function is increasing or decreasing: $n(x) = -\\frac{1}{3}x-2$",
+    "answerLatex": "\\text{Decreasing}",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
   },
   {
-    "id": "openstax:fc18b3bd5aaa00e5",
+    "id": "openstax:e019789bb20e5965",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 8 \\text{and} y = -6$ are parallel.",
-    "answerLatex": "\\text{parallel}",
+    "promptLatex": "Find the intercepts for each equation: $y = 3x$",
+    "answerLatex": "(0,0)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
+  },
+  {
+    "id": "openstax:71073bc39f795bea",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $y = 4x-10$",
+    "answerLatex": "4;(0,-10)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
+  },
+  {
+    "id": "openstax:4f7c1d9b56b9788a",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $2x+4y = 3;6x+3y = 2$",
+    "answerLatex": "\\text{not perpendicular}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
+  },
+  {
+    "id": "openstax:a7a393d74d30a3d9",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the average rate of change of $f(x) = x^2+2x-8$ on the interval $[5,a]$ in simplest forms in terms of $a$",
+    "answerLatex": "a+7",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51263"
+  },
+  {
+    "id": "openstax:446e476e1c86d771",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the intercepts for each equation: $y = -4x$",
+    "answerLatex": "(0,0)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82482"
+  },
+  {
+    "id": "openstax:340f943b5af159c9",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $4x+y = 8$",
+    "answerLatex": "-4;(0,8)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -972,39 +1044,39 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:08df11e4dbcb82c8",
+    "id": "openstax:dcb0d4379cd347da",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "medium",
-    "ktca": "K",
+    "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel, perpendicular, or neither: $2x-y = 8;x-2y = 4$",
-    "answerLatex": "\\text{neither}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81374"
+    "promptLatex": "The population of a small town increased from 1,442 to 1,868 between 2009 and 2012. Find the change of population per year if we assume the change was constant from 2009 to 2012.",
+    "answerLatex": "m = \\frac{1,868-1,442}{2,012-2,009} = \\frac{426}{3} = \\text{142 people per year}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
   },
   {
-    "id": "openstax:98cd6b647a1073ee",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use the slope formula to find the slope of the line between each pair of points: $(4,-5),(1,-2)$",
-    "answerLatex": "-1",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82483"
-  },
-  {
-    "id": "openstax:ef9860f8104ed172",
+    "id": "openstax:fc18b3bd5aaa00e5",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 1 \\text{and} y = -5$ are parallel.",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 8 \\text{and} y = -6$ are parallel.",
     "answerLatex": "\\text{parallel}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
+  },
+  {
+    "id": "openstax:9fe5648a441d5dd6",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $8x+3y = 12$",
+    "answerLatex": "-\\frac{8}{3};(0,4)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -1020,39 +1092,39 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
-    "id": "openstax:b56c81003518d886",
+    "id": "openstax:f6cd630d1795e4d5",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-slope",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Compute the average rate of change of $f(x) = x^2-\\frac{1}{x}$ on the interval $[2, 4]$",
-    "answerLatex": "\\text{We can start by computing the function values at each endpoint of the interval. } f(2) = 2^2-\\frac{1}{2} f(4) = 4^2-\\frac{1}{4},\\ = 4-\\frac{1}{2} = 16-\\frac{1}{4},\\ = \\frac{7}{2} = \\frac{63}{4} \\text{ Now we compute the average rate of change. } \\text{Average rate of change} = \\frac{f(4)-f(2)}{4-2},\\ = \\frac{\\frac{63}{4}-\\frac{7}{2}}{4-2},\\ = \\frac{\\frac{49}{4}}{2},\\ = \\frac{49}{8}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51263"
+    "promptLatex": "Find the average rate of change of $f(x) = x^2+2x-8$ on the interval $[5, a]$",
+    "answerLatex": "a+7",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49306"
   },
   {
-    "id": "openstax:8134868c4c20129d",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of the line $y = \\frac{2}{5}x-1$.",
-    "answerLatex": "\\frac{2}{5};(0,-1)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:cb736d023b96e2bb",
+    "id": "openstax:ef9860f8104ed172",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $x = 1$ and $x = -5$ are parallel.",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 1 \\text{and} y = -5$ are parallel.",
     "answerLatex": "\\text{parallel}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
+  },
+  {
+    "id": "openstax:e4f9b77f8aabe5de",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $7x-3y = 9$",
+    "answerLatex": "\\frac{7}{3};(0,-3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -1068,150 +1140,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
   },
   {
-    "id": "openstax:a7a393d74d30a3d9",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the average rate of change of $f(x) = x^2+2x-8$ on the interval $[5,a]$ in simplest forms in terms of $a$",
-    "answerLatex": "a+7",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51263"
-  },
-  {
-    "id": "openstax:cf64d716e279f13c",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of the line $x+4y = 8$.",
-    "answerLatex": "-\\frac{1}{4};(0,2)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:9bf9037d0754f553",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $x = 8$ and $x = -6$ are parallel.",
-    "answerLatex": "\\text{parallel}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:0121ccc6bcde29af",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $3x-2y = 5;2x+3y = 6$",
-    "answerLatex": "\\text{perpendicular}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:dcb0d4379cd347da",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "The population of a small town increased from 1,442 to 1,868 between 2009 and 2012. Find the change of population per year if we assume the change was constant from 2009 to 2012.",
-    "answerLatex": "m = \\frac{1,868-1,442}{2,012-2,009} = \\frac{426}{3} = \\text{142 people per year}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51270"
-  },
-  {
-    "id": "openstax:5191ba8b47d1f43c",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of the line $3x+2y = 12$.",
-    "answerLatex": "-\\frac{3}{2};(0,6)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:0ea2b8d5a05e27d1",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $x = 7; x = -8$",
-    "answerLatex": "\\text{parallel}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:17a3def61208c291",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find the equation of a line with given slope and containing the given point. Write the equation in slope–intercept form: $m = \\frac{3}{5}$, point $(10,6)$",
-    "answerLatex": "y = \\frac{3}{5}x",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:f6cd630d1795e4d5",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the average rate of change of $f(x) = x^2+2x-8$ on the interval $[5, a]$",
-    "answerLatex": "a+7",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49306"
-  },
-  {
-    "id": "openstax:14b67dc16888558c",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of each line: $y = -9x+7$",
-    "answerLatex": "-9;(0,7)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:aa5f952ad346be68",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $y = 5; y = 1$",
-    "answerLatex": "\\text{parallel}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:2cabe3cba470731f",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find the equation of a line with given slope and containing the given point. Write the equation in slope–intercept form: $m = -2$, point $(-1,-3)$",
-    "answerLatex": "y = -2x-5",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
     "id": "openstax:eecf46637f9d8c6d",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -1224,135 +1152,15 @@
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49324"
   },
   {
-    "id": "openstax:71073bc39f795bea",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of each line: $y = 4x-10$",
-    "answerLatex": "4;(0,-10)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:e267c59b12300379",
+    "id": "openstax:cb736d023b96e2bb",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
     "lessonId": "mth1w-graphing-lines",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel: $y = -1; y = 2$",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $x = 1$ and $x = -5$ are parallel.",
     "answerLatex": "\\text{parallel}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:4987c59b26221e91",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find an equation of a line parallel to the given line and contains the given point. Write the equation in slope–intercept form: line $2x+5y = -10$, point $(10,4)$",
-    "answerLatex": "y = -\\frac{2}{5}x+8",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:138287b1e77de66a",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Consider the line passing through points $(-3,2)$ and $(1,4)$ Find the slope of the line. \n\nFind an equation of that line in point-slope form. Find an equation of that line in slope-intercept form.",
-    "answerLatex": "m = 1/2 \\text{ The point-slope form is } y-4 = \\frac{1}{2}(x-1) \\text{ The slope-intercept form is } y = \\frac{1}{2}x+\\frac{7}{2}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53478"
-  },
-  {
-    "id": "openstax:340f943b5af159c9",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of each line: $4x+y = 8$",
-    "answerLatex": "-4;(0,8)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:7aba3e947e6b0faa",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the intercepts of each equation: $x-y = -1$",
-    "answerLatex": "(-1,0),(0,1)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:e08625a3c071aa58",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find an equation of a line parallel to the given line and contains the given point. Write the equation in slope–intercept form: line $y = -5$, point $(-4,3)$",
-    "answerLatex": "y = 3",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:9fe5648a441d5dd6",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of each line: $8x+3y = 12$",
-    "answerLatex": "-\\frac{8}{3};(0,4)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
-  },
-  {
-    "id": "openstax:715d5b18cca70c0a",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the intercepts of each equation: $2x+3y = 12$",
-    "answerLatex": "(6,0),(0,4)",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:3e23269df0bce1fb",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-graphing-lines",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Find an equation of a line perpendicular to the given line and contains the given point. Write the equation in slope–intercept form: line $2x-3y = 9$, point $(-4,0)$",
-    "answerLatex": "y = -\\frac{3}{2}x-6",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
-  },
-  {
-    "id": "openstax:e4f9b77f8aabe5de",
-    "course": "MTH1W",
-    "unitId": "mth1w-linear",
-    "lessonId": "mth1w-slope",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Identify the slope and y-intercept of each line: $7x-3y = 9$",
-    "answerLatex": "\\frac{7}{3};(0,-3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
   {
@@ -1368,6 +1176,30 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82486"
   },
   {
+    "id": "openstax:0121ccc6bcde29af",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are perpendicular: $3x-2y = 5;2x+3y = 6$",
+    "answerLatex": "\\text{perpendicular}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
+  },
+  {
+    "id": "openstax:9bf9037d0754f553",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $x = 8$ and $x = -6$ are parallel.",
+    "answerLatex": "\\text{parallel}",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
+  },
+  {
     "id": "openstax:c90fe9d0a17a36f1",
     "course": "MTH1W",
     "unitId": "mth1w-linear",
@@ -1378,6 +1210,18 @@
     "promptLatex": "Find an equation of a line with slope $-1$ and y-intercept $(0,-3)$.",
     "answerLatex": "y = -x-3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82486"
+  },
+  {
+    "id": "openstax:17a3def61208c291",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-graphing-lines",
+    "difficulty": "medium",
+    "ktca": "A",
+    "sourceType": "openstax",
+    "promptLatex": "Find the equation of a line with given slope and containing the given point. Write the equation in slope–intercept form: $m = \\frac{3}{5}$, point $(10,6)$",
+    "answerLatex": "y = \\frac{3}{5}x",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
   },
   {
     "id": "openstax:8d50f53231c9c54e",
@@ -1438,5 +1282,161 @@
     "promptLatex": "Find the slope of each line: $x = 5$",
     "answerLatex": "\\text{undefined}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
+  },
+  {
+    "id": "openstax:0bc8f75652a6cdb5",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the slope of each line: $y = -1$",
+    "answerLatex": "0",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82488"
+  },
+  {
+    "id": "openstax:19111615d75911eb",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $y = -7x+3$",
+    "answerLatex": "m = -7;(0,3)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
+  },
+  {
+    "id": "openstax:8a4b50d101756847",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $3x+y = 5$",
+    "answerLatex": "m = -3;(0,5)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
+  },
+  {
+    "id": "openstax:c910e6e1b975cdf3",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $6x+4y = 12$",
+    "answerLatex": "m = -\\frac{3}{2};(0,3)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
+  },
+  {
+    "id": "openstax:d720a2c93fc325ef",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Identify the slope and y-intercept of each line: $5x-2y = 6$",
+    "answerLatex": "m = \\frac{5}{2};(0,-3)",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
+  },
+  {
+    "id": "openstax:ef97dfea0caa54e8",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel, perpendicular, or neither: $x = 5; x = -6$",
+    "answerLatex": "\\text{parallel}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
+  },
+  {
+    "id": "openstax:f754c5ef9bc1009b",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines are parallel, perpendicular, or neither: $y = 2; y = 6$",
+    "answerLatex": "\\text{parallel}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81370"
+  },
+  {
+    "id": "openstax:c0161468d69f598c",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the equation of a horizontal line containing the point $(-3,8)$",
+    "answerLatex": "y = 8",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81371"
+  },
+  {
+    "id": "openstax:b8d716bda8e6a4b7",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the equation of a horizontal line containing the point $(-1,4)$",
+    "answerLatex": "y = 4",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81371"
+  },
+  {
+    "id": "openstax:0a4aed7ddd3cc5f9",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the slope given rise and run: A roof with a rise $= 14$ and run $= 24$",
+    "answerLatex": "\\frac{7}{12}",
+    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81354"
+  },
+  {
+    "id": "openstax:e0f70cbc8ffdc0db",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the slope given rise and run: A roof with a rise $= 15$ and run $= 36$",
+    "answerLatex": "\\frac{5}{12}",
+    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81354"
+  },
+  {
+    "id": "openstax:c61f8873c1e92e2d",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the slope of the line $y = 2$",
+    "answerLatex": "0",
+    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81354"
+  },
+  {
+    "id": "openstax:d0498e8b84b78179",
+    "course": "MTH1W",
+    "unitId": "mth1w-linear",
+    "lessonId": "mth1w-slope",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the slope of the line that passes through the points $(-2,6)$ and $(1,4)$",
+    "answerLatex": "m = -\\frac{2}{3}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51253"
   }
 ]

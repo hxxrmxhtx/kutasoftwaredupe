@@ -203,3 +203,10 @@ export function formatRadical(n: number): string {
   if (inside === 1) return String(outside);
   return `${outside === 1 ? "" : outside}\\sqrt{${inside}}`;
 }
+
+/** "a 40" / "an 80" / "an 11": the indefinite article English uses before a spoken number. */
+export function withArticle(n: number): string {
+  const s = String(Math.abs(Math.trunc(n)));
+  const an = s.startsWith("8") || /^1[18](\d{3})*$/.test(s);
+  return `${an ? "an" : "a"} ${n}`;
+}

@@ -1,5 +1,5 @@
 import { defineGenerator, type Built } from "../define";
-import { formatFixed, formatFraction, frac } from "@/lib/mathFormat";
+import { formatFixed, formatNumber, frac } from "@/lib/mathFormat";
 
 const median = (xs: number[]) => {
   const s = [...xs].sort((a, b) => a - b);
@@ -39,7 +39,7 @@ export const centralTendency = defineGenerator(
       return {
         ktca: "K",
         promptLatex: `Find the mean, median and mode of: $${shuffled.join(", ")}$`,
-        answerLatex: `\\text{mean} = ${mean}, \\ \\text{median} = ${formatFraction(med.n, med.d)}, \\ \\text{mode} = ${modes.join(", ")}`,
+        answerLatex: `\\text{mean} = ${mean}, \\ \\text{median} = ${formatNumber(med.n / med.d)}, \\ \\text{mode} = ${modes.join(", ")}`,
         check: {
           kind: "all",
           checks: [

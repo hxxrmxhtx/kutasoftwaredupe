@@ -1,12 +1,12 @@
 # Validation report: scripts/output/webwork/raw.json
 
-Raw items: 479 · accepted: 135 · rejected: 344
-Automatically verified answers: 135
+Raw items: 479 · accepted: 58 · rejected: 421
+Automatically verified answers: 58
 
 ## Accepted by lesson
 | lesson | items |
 |---|---|
-| MTH1W mth1w-simplify-expressions | 89 |
+| MTH1W mth1w-simplify-expressions | 12 |
 | MCR3U mcr3u-function-notation | 11 |
 | MCR3U mcr3u-special-angles | 9 |
 | MCR3U mcr3u-rational-exponents | 5 |
@@ -21,19 +21,22 @@ Automatically verified answers: 135
 ## Accepted by difficulty / KTCA
 | tag | items |
 |---|---|
-| mild | 106 |
-| medium | 29 |
-| KTCA K | 109 |
-| KTCA A | 25 |
+| mild | 41 |
+| medium | 17 |
+| KTCA K | 44 |
+| KTCA A | 13 |
 | KTCA T | 1 |
 
 ## Rejection reasons
 | reason | items |
 |---|---|
-| no matching Ontario lesson | 301 |
+| no matching Ontario lesson | 289 |
+| needs specific technology | 49 |
+| imperial units (Ontario uses metric) | 38 |
 | unsupported macro \sum | 17 |
 | unsupported macro \int | 11 |
 | KaTeX | 10 |
 | unsupported macro \begin | 2 |
 | unsupported macro \mathbf | 2 |
+| refers to a figure or earlier question | 2 |
 | multi-part question | 1 |

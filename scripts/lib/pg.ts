@@ -347,7 +347,19 @@ function interpolate(text: string, interp: Interp, pgml: boolean): string {
     const labelOnly = /^((your )?answer( is)?|[A-Za-z]+( [A-Za-z]+){0,2})\s*:?$/i.test(paras[last]);
     if (last > 0 && (labelOnly || /^\$[^$]*=\s*\$$|^\$\s*[a-z]\s*\$$/i.test(paras[last]))) paras.pop();
   }
-  return paras.map((p) => p.replace(/\s*\u0001\s*/g, " ____ ").trim()).join("\n\n");
+  if (paras.length) {
+    paras[0] = paras[0].replace(/^[;:,.\s]+/, "");
+    const l = paras.length - 1;
+    // A trailing answer label after the question ("... = 4x+7$. $x$") is noise.
+    paras[l] = paras[l].replace(/([.?!:])\s*\$\s*[a-zA-Z]\s*=?\s*\$\s*$/, "$1");
+  }
+  // PG's "a(n)" placeholder, resolved now that the following word is known ("a(n) 8" -> "an 8").
+  const article = (_: string, next: string) =>
+    `${/^([aeiou]|8|1[18](\D|$))/i.test(next.replace(/^\$/, "")) ? "an" : "a"} ${next}`;
+  return paras
+    .map((p) => p.replace(/\s*\u0001\s*/g, " ____ ").replace(/\ba\(n\)\s+(\S+)/g, article).trim())
+    .filter(Boolean)
+    .join("\n\n");
 }
 
 /** Count the answer blanks a student would see. */

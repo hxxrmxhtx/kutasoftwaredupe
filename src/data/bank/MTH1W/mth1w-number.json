@@ -20,7 +20,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Multiply $(3 \\times {10}^{-2})(3 \\times {10}^{-1})$. Write answers in decimal form.",
-    "answerLatex": "\\text{0.009}",
+    "answerLatex": "0.009",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -44,7 +44,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Divide $\\frac{8 \\times {10}^4}{2 \\times {10}^{-1}}$. Write answers in decimal form.",
-    "answerLatex": "\\text{400,000}",
+    "answerLatex": "400,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -68,7 +68,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Divide $\\frac{8 \\times {10}^2}{4 \\times {10}^{-2}}$. Write answers in decimal form.",
-    "answerLatex": "\\text{20,000}",
+    "answerLatex": "20,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -104,7 +104,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert to decimal form: $1.3 \\times {10}^3$",
-    "answerLatex": "\\text{1,300}",
+    "answerLatex": "1,300",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -116,7 +116,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Divide. Write your answer in decimal form: $\\frac{5 \\times {10}^{-2}}{1 \\times {10}^{-10}}$",
-    "answerLatex": "\\text{500,000,000}",
+    "answerLatex": "500,000,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -128,7 +128,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert to decimal form: $9.25 \\times {10}^4$",
-    "answerLatex": "\\text{92,500}",
+    "answerLatex": "92,500",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -140,7 +140,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Divide. Write your answer in decimal form: $\\frac{8 \\times {10}^6}{4 \\times {10}^{-1}}$",
-    "answerLatex": "\\text{20,000,000}",
+    "answerLatex": "20,000,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -152,7 +152,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert to decimal form: $1.2 \\times {10}^{-4}$",
-    "answerLatex": "\\text{0.00012}",
+    "answerLatex": "0.00012",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -176,7 +176,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert to decimal form: $7.5 \\times {10}^{-2}$",
-    "answerLatex": "\\text{0.075}",
+    "answerLatex": "0.075",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -192,15 +192,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:c681e5499a55aacc",
+    "id": "openstax:1d7ee23e78b20978",
     "course": "MTH1W",
     "unitId": "mth1w-number",
     "lessonId": "mth1w-scientific-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply. Write answers in decimal form: $(4 \\times {10}^5)(2 \\times {10}^{-7})$",
-    "answerLatex": "(4 \\times {10}^5) (2 \\times {10}^{-7}), \\ \\text{Use the Commutative Property to rearrange the factors.} 4 \\cdot 2 \\cdot {10}^5 \\cdot {10}^{-7}, \\ \\text{Multiply.} 8 \\times {10}^{-2}, \\ \\text{Change to decimal form by moving the decimal two places left.} 0.08",
+    "promptLatex": "Multiply $(3 \\times {10}^6)(2 \\times {10}^{-8})$. Write answers in decimal form.",
+    "answerLatex": "0.06",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -216,15 +216,15 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
   {
-    "id": "openstax:1d7ee23e78b20978",
+    "id": "openstax:12fb11a0f20d6638",
     "course": "MTH1W",
     "unitId": "mth1w-number",
     "lessonId": "mth1w-scientific-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply $(3 \\times {10}^6)(2 \\times {10}^{-8})$. Write answers in decimal form.",
-    "answerLatex": "\\text{0.06}",
+    "promptLatex": "Write each number in scientific notation: 340,000",
+    "answerLatex": "3.4 \\times {10}^5",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -240,30 +240,6 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
   {
-    "id": "openstax:12fb11a0f20d6638",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Write each number in scientific notation: 340,000",
-    "answerLatex": "3.4 \\times {10}^5",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
-  },
-  {
-    "id": "openstax:ee0015b2eec26dd7",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Multiply. Write answers in decimal form: $(3 \\times {10}^{-2})(3 \\times {10}^{-1})$",
-    "answerLatex": "\\text{0.009}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
-  },
-  {
     "id": "openstax:bacc6b2fa54b4276",
     "course": "MTH1W",
     "unitId": "mth1w-number",
@@ -276,15 +252,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:b6e3b5f25c2f358c",
+    "id": "openstax:5fc40d75f1a07389",
     "course": "MTH1W",
     "unitId": "mth1w-number",
     "lessonId": "mth1w-scientific-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Divide. Write answers in decimal form: $\\frac{8 \\times {10}^4}{2 \\times {10}^{-1}}$",
-    "answerLatex": "\\text{400,000}",
+    "promptLatex": "Multiply or divide and write your answer in decimal form: $(2.1 \\times {10}^{-4})(3.5 \\times {10}^{-2})$",
+    "answerLatex": "0.00000735",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
@@ -300,15 +276,15 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:02cd64da7a3877e5",
+    "id": "openstax:82615464c4db7cf7",
     "course": "MTH1W",
     "unitId": "mth1w-number",
     "lessonId": "mth1w-scientific-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Divide. Write answers in decimal form: $\\frac{8 \\times {10}^2}{4 \\times {10}^{-2}}$",
-    "answerLatex": "\\text{20,000}",
+    "promptLatex": "Multiply or divide and write your answer in decimal form: $\\frac{5 \\times {10}^{-3}}{1 \\times {10}^{-10}}$",
+    "answerLatex": "50,000,000",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
@@ -324,16 +300,16 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:5fc40d75f1a07389",
+    "id": "openstax:0035de593fcbf0d7",
     "course": "MTH1W",
     "unitId": "mth1w-number",
     "lessonId": "mth1w-scientific-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply or divide and write your answer in decimal form: $(2.1 \\times {10}^{-4})(3.5 \\times {10}^{-2})$",
-    "answerLatex": "\\text{0.00000735}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
+    "promptLatex": "Multiply and write your answer in decimal form: $\\frac{6 \\times {10}^9}{2 \\times {10}^{-1}}$",
+    "answerLatex": "30,000,000,000",
+    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81347"
   },
   {
     "id": "openstax:73b3c849568bd4c2",
@@ -344,20 +320,20 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert each number to decimal form: $8.3 \\times {10}^2$",
-    "answerLatex": "\\text{830}",
+    "answerLatex": "830",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:87c27b64942a01da",
+    "id": "openstax:3e7676be5e9d8815",
     "course": "MTH1W",
     "unitId": "mth1w-number",
     "lessonId": "mth1w-scientific-notation",
     "difficulty": "medium",
-    "ktca": "K",
+    "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Multiply or divide and write your answer in decimal form: $\\frac{8 \\times {10}^6}{4 \\times {10}^{-1}}$",
-    "answerLatex": "\\text{20,000,000}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
+    "promptLatex": "Planck’s constant is an important unit of measure in quantum physics. It describes the relationship between energy and frequency. The constant is written as $6.62606957\\times {10}^{-34}$ Write Planck’s constant in standard notation.",
+    "answerLatex": "0.000000000000000000000000000000000662606957",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
   },
   {
     "id": "openstax:331ad9666fdd2a5c",
@@ -368,20 +344,8 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert each number to decimal form: $1.6 \\times {10}^{10}$",
-    "answerLatex": "\\text{16,000,000,000}",
+    "answerLatex": "16,000,000,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
-  },
-  {
-    "id": "openstax:82615464c4db7cf7",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Multiply or divide and write your answer in decimal form: $\\frac{5 \\times {10}^{-3}}{1 \\times {10}^{-10}}$",
-    "answerLatex": "\\text{50,000,000}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
     "id": "openstax:06ebe6d1f7f46503",
@@ -392,20 +356,8 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert each number to decimal form: $3.8 \\times {10}^{-2}$",
-    "answerLatex": "\\text{0.038}",
+    "answerLatex": "0.038",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
-  },
-  {
-    "id": "openstax:610ecfd67a5579b6",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Calculator display Many calculators automatically show answers in scientific notation if there are more digits than can fit in the calculator’s display. To find the number of ways Barbara could make a collage with $6$ of her $50$ favorite photographs, she multiplied $50\\cdot 49\\cdot 48\\cdot 47\\cdot 46\\cdot 45$ Her calculator gave the answer $1.1441304 \\times {10}^{10}$ Write the number in decimal notation.",
-    "answerLatex": "\\text{11,441,304,000}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
     "id": "openstax:a75face933656b54",
@@ -416,20 +368,8 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert each number to decimal form: $1.93 \\times {10}^{-5}$",
-    "answerLatex": "\\text{0.0000193}",
+    "answerLatex": "0.0000193",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
-  },
-  {
-    "id": "openstax:0035de593fcbf0d7",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Multiply and write your answer in decimal form: $\\frac{6 \\times {10}^9}{2 \\times {10}^{-1}}$",
-    "answerLatex": "\\text{30,000,000,000}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81347"
   },
   {
     "id": "openstax:e19f79c3f731b011",
@@ -440,20 +380,8 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Multiply. Write your answer in decimal form: $(2 \\times {10}^2)(1 \\times {10}^{-4})$",
-    "answerLatex": "\\text{0.02}",
+    "answerLatex": "0.02",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
-  },
-  {
-    "id": "openstax:bcf821791d21b05b",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "An average human body contains around 30,000,000,000,000 red blood cells. Each cell measures approximately 0.000008 m long. Write each number in scientific notation and find the total length if the cells were laid end-to-end. Write the answer in both scientific and standard notations.",
-    "answerLatex": "\\text{Number of cells: } 3\\times {10}^{13} \\text{ length of a cell: } 8\\times {10}^{-6} \\text{ m; total length: } 2.4\\times {10}^8 \\text{ m or } 240,000,000 \\text{ m}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
   },
   {
     "id": "openstax:16e053753fc6441c",
@@ -466,18 +394,6 @@
     "promptLatex": "The population of the world on July 4, 2010 was more than 6,850,000,000. Write the number in scientific notation",
     "answerLatex": "6.85 \\times {10}^9",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
-  },
-  {
-    "id": "openstax:3e7676be5e9d8815",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Planck’s constant is an important unit of measure in quantum physics. It describes the relationship between energy and frequency. The constant is written as $6.62606957\\times {10}^{-34}$ Write Planck’s constant in standard notation.",
-    "answerLatex": "\\text{0.000000000000000000000000000000000662606957}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
   },
   {
     "id": "openstax:303d486ec69eab4f",
@@ -500,7 +416,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "At the start of 2012, the US federal budget had a deficit of more than $\\$1.5 \\times {10}^{13}$. Convert this number to decimal form.",
-    "answerLatex": "\\text{15,000,000,000,000}",
+    "answerLatex": "15,000,000,000,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -512,7 +428,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "The width of a proton is $1 \\times {10}^{-5}$ of the width of an atom. Convert this number to decimal form.",
-    "answerLatex": "\\text{0.00001}",
+    "answerLatex": "0.00001",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -596,7 +512,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Simplify, and write your answer in decimal form: $(3.4 \\times {10}^9)(2.2 \\times {10}^{-5})$",
-    "answerLatex": "\\text{74,800}",
+    "answerLatex": "74,800",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
@@ -636,18 +552,6 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
   {
-    "id": "openstax:a264ac0b0d6af2a6",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Multiply. Write answers in decimal form: $(3 \\times {10}^6)(2 \\times {10}^{-8})$",
-    "answerLatex": "\\text{0.06}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
-  },
-  {
     "id": "openstax:9ea9fd0e831fd294",
     "course": "MTH1W",
     "unitId": "mth1w-number",
@@ -656,7 +560,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert each number to decimal form: $2.8 \\times {10}^{-2}$",
-    "answerLatex": "\\text{0.028}",
+    "answerLatex": "0.028",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
@@ -668,7 +572,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Convert each number to decimal form: $6.15 \\times {10}^{-8}$",
-    "answerLatex": "\\text{0.0000000615}",
+    "answerLatex": "0.0000000615",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
@@ -684,18 +588,6 @@
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
-    "id": "openstax:b9e0b0c723d98385",
-    "course": "MTH1W",
-    "unitId": "mth1w-number",
-    "lessonId": "mth1w-scientific-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: The width of a proton is $1 \\times {10}^{-5}$ of the width of an atom.",
-    "answerLatex": "\\text{0.00001}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
-  },
-  {
     "id": "openstax:84d469d3ffddd388",
     "course": "MTH1W",
     "unitId": "mth1w-number",
@@ -704,7 +596,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Multiply or divide and write your answer in decimal form: $(3 \\times {10}^2)(1 \\times {10}^{-5})$",
-    "answerLatex": "\\text{0.003}",
+    "answerLatex": "0.003",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81342"
   },
   {
@@ -716,7 +608,67 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Multiply and write your answer in decimal form: $(3 \\times {10}^7)(2 \\times {10}^{-4})$",
-    "answerLatex": "\\text{6,000}",
+    "answerLatex": "6,000",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81347"
+  },
+  {
+    "id": "openstax:9e372d5b4a28f0f0",
+    "course": "MTH1W",
+    "unitId": "mth1w-number",
+    "lessonId": "mth1w-scientific-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Express the decimal in scientific notation: 0.0000314",
+    "answerLatex": "3.14\\times {10}^{-5}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
+  },
+  {
+    "id": "openstax:e79e492c0b75fffa",
+    "course": "MTH1W",
+    "unitId": "mth1w-number",
+    "lessonId": "mth1w-scientific-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "A dime is the thinnest coin in U.S. currency. A dime’s thickness measures $1.35\\times {10}^{-3}$ m. Rewrite the number in standard notation.",
+    "answerLatex": "\\text{0.00135 m}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
+  },
+  {
+    "id": "openstax:e5b6faf0cc3d7938",
+    "course": "MTH1W",
+    "unitId": "mth1w-number",
+    "lessonId": "mth1w-scientific-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "A terabyte is made of approximately 1,099,500,000,000 bytes. Rewrite in scientific notation.",
+    "answerLatex": "1.0995\\times {10}^{12}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
+  },
+  {
+    "id": "openstax:403c243c69e9faff",
+    "course": "MTH1W",
+    "unitId": "mth1w-number",
+    "lessonId": "mth1w-scientific-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "One picometer is approximately $3.397\\times {10}^{-11}$ in. Rewrite this length using standard notation.",
+    "answerLatex": "\\text{0.00000000003397 in}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51241"
+  },
+  {
+    "id": "openstax:664d41a199aca3e0",
+    "course": "MTH1W",
+    "unitId": "mth1w-number",
+    "lessonId": "mth1w-scientific-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Write the number in scientific notation: 16,340,000",
+    "answerLatex": "1.634 \\times {10}^7",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51248"
   }
 ]

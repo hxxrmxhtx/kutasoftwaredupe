@@ -292,18 +292,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
   },
   {
-    "id": "openstax:666dd4cd09b308f5",
-    "course": "MPM2D",
-    "unitId": "mpm2d-quadratics",
-    "lessonId": "mpm2d-factor-quadratics",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor $3x{(x+2)}^{\\frac{-1}{3}}+4{(x+2)}^{\\frac{2}{3}}$",
-    "answerLatex": "\\text{Factor out the term with the lowest value of the exponent. In this case, that would be } {(x+2)}^{-\\frac{1}{3}} ,\\ {(x+2)}^{-\\frac{1}{3}}(3x+4(x+2)) \\text{Factor out the GCF}.,\\ {(x+2)}^{-\\frac{1}{3}}(3x+4x+8) \\text{Simplify}.,\\ {(x+2)}^{-\\frac{1}{3}}(7x+8)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
-  },
-  {
     "id": "openstax:6a52862486fc3987",
     "course": "MPM2D",
     "unitId": "mpm2d-quadratics",
@@ -364,18 +352,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
   },
   {
-    "id": "openstax:c9f319f7867ee1ac",
-    "course": "MPM2D",
-    "unitId": "mpm2d-quadratics",
-    "lessonId": "mpm2d-factor-quadratics",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor $2{(5a-1)}^{\\frac{3}{4}}+7a{(5a-1)}^{-\\frac{1}{4}}$",
-    "answerLatex": "{(5a-1)}^{-\\frac{1}{4}}(17a-2)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
-  },
-  {
     "id": "openstax:7b56b1723fef6f87",
     "course": "MPM2D",
     "unitId": "mpm2d-quadratics",
@@ -434,18 +410,6 @@
     "promptLatex": "Solve: $45b^2-2b = -17b$.",
     "answerLatex": "b = 0,b = -\\frac{1}{3}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
-  },
-  {
-    "id": "openstax:5f79be4fc2c3f6db",
-    "course": "MPM2D",
-    "unitId": "mpm2d-quadratics",
-    "lessonId": "mpm2d-factor-quadratics",
-    "difficulty": "spicy",
-    "ktca": "C",
-    "sourceType": "openstax",
-    "promptLatex": "If the terms of a polynomial do not have a GCF, does that mean it is not factorable? Explain.",
-    "answerLatex": "\\text{The terms of a polynomial do not have to have a common factor for the entire polynomial to be factorable. For example, } 4x^2 \\text{ and } -9y^2 \\text{ don’t have a common factor, but the whole polynomial is still factorable: } 4x^2-9y^2 = (2x+3y)(2x-3y)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
   },
   {
     "id": "openstax:88ad598a56e978e3",
@@ -1060,18 +1024,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
   {
-    "id": "openstax:26f364dfb2c42c77",
-    "course": "MPM2D",
-    "unitId": "mpm2d-quadratics",
-    "lessonId": "mpm2d-solve-quadratic",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Area of a patio If each side of a square patio is increased by 4 feet, the area of the patio would be 196 square feet. Solve the equation ${(s+4)}^2 = 196$ for s to find the length of a side of the patio.",
-    "answerLatex": "\\text{10 feet}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
-  },
-  {
     "id": "openstax:c8774dee3464a265",
     "course": "MPM2D",
     "unitId": "mpm2d-quadratics",
@@ -1260,7 +1212,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Find the GCF of 48 and 80.",
-    "answerLatex": "\\text{16}",
+    "answerLatex": "16",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82564"
   },
   {
@@ -1320,7 +1272,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Find the GCF of 18 and 40.",
-    "answerLatex": "\\text{2}",
+    "answerLatex": "2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82564"
   },
   {
@@ -1741,6 +1693,18 @@
     "sourceType": "openstax",
     "promptLatex": "Factor: $-16z-64$.",
     "answerLatex": "-16(z+4)",
+    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82564"
+  },
+  {
+    "id": "openstax:3cdd045e70203209",
+    "course": "MPM2D",
+    "unitId": "mpm2d-quadratics",
+    "lessonId": "mpm2d-factor-quadratics",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Factor: $-9y-27$.",
+    "answerLatex": "-9(y+3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82564"
   }
 ]

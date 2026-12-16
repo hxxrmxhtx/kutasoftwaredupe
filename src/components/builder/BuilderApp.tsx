@@ -22,7 +22,7 @@ import { KTCA_CATEGORIES, KTCA_LABEL, type KTCACategory } from "@/lib/types";
 import { ModeSettings } from "./ModeSettings";
 import { QuestionCard } from "./QuestionCard";
 
-const STORAGE_KEY = "openkuta.builder.v1";
+const STORAGE_KEY = "ppg.builder.v1";
 
 interface Header extends DocxHeader {
   titleTouched: boolean;
@@ -355,7 +355,7 @@ export function BuilderApp() {
                 {section.title && <h3 className="mb-1 font-semibold">{section.title}</h3>}
                 <ol className={columns === 2 ? "columns-2 gap-8" : ""}>
                   {its.map(({ item, number }) => (
-                    <li key={item.uid} className="mb-1 break-inside-avoid">
+                    <li key={item.uid} className="mb-1 min-w-0 break-inside-avoid [overflow-wrap:anywhere]">
                       <span className="font-semibold">{number}.</span> <MathLatex latex={item.problem.answerLatex} />
                     </li>
                   ))}

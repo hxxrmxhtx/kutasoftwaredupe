@@ -128,7 +128,7 @@ export function QuestionCard(props: Props) {
           )}
         </div>
         {!editing && (
-          <div className="flex shrink-0 gap-0.5 opacity-0 transition group-hover:opacity-100 focus-within:opacity-100 print:hidden">
+          <div className="pointer-events-none absolute right-1 top-1 z-10 flex gap-0.5 rounded-md bg-white/95 opacity-0 shadow-sm ring-1 ring-slate-200 transition group-hover:pointer-events-auto group-hover:opacity-100 focus-within:pointer-events-auto focus-within:opacity-100 print:hidden">
             <IconButton label={item.locked ? "Unkeep (allow regenerate)" : "Keep (lock during regenerate)"} onClick={props.onToggleLock} active={item.locked}>
               {item.locked ? "🔒" : "🔓"}
             </IconButton>

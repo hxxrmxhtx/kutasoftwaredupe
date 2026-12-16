@@ -1,6 +1,6 @@
 import { createRng } from "@/lib/rng";
 import { DIFFICULTIES, DIFFICULTY_LABEL, KTCA_CATEGORIES, KTCA_LABEL, type Difficulty, type KTCACategory, type MathProblem } from "@/lib/types";
-import { generateProblem } from "./problemEngine";
+import { generateProblem, skeletonKey } from "./problemEngine";
 
 export type WorksheetMode = "daily" | "tiered" | "ktca" | "custom";
 
@@ -160,7 +160,9 @@ export function buildWorksheet(
     if (!it.locked) continue;
     lockedBySection.set(it.section, [...(lockedBySection.get(it.section) ?? []), it]);
   }
-  const avoid = new Set<string>(previous.filter((p) => p.locked).flatMap((p) => [p.problem.id, p.problem.promptLatex]));
+  const avoid = new Set<string>(
+    previous.filter((p) => p.locked).flatMap((p) => [p.problem.id, p.problem.promptLatex, skeletonKey(p.problem.promptLatex)]),
+  );
   const items: WorksheetItem[] = [];
   // Rotate lessons so a multi-lesson sheet mixes skills evenly.
   const lessonOrder = rng.shuffle(lessonIds);
@@ -178,6 +180,7 @@ export function buildWorksheet(
       if (problem) {
         avoid.add(problem.id);
         avoid.add(problem.promptLatex);
+        avoid.add(skeletonKey(problem.promptLatex));
         items.push({ uid: newUid(), section: slot.section, problem, locked: false, edited: false, request });
         return;
       }
@@ -190,7 +193,7 @@ export function buildWorksheet(
 
 /** Swap: a fresh problem for the same lesson / difficulty / category. */
 export function swapItem(item: WorksheetItem, items: WorksheetItem[], seed: number): WorksheetItem {
-  const avoid = new Set(items.flatMap((i) => [i.problem.id, i.problem.promptLatex]));
+  const avoid = new Set(items.flatMap((i) => [i.problem.id, i.problem.promptLatex, skeletonKey(i.problem.promptLatex)]));
   const problem = generateProblem({ ...item.request, seed, avoid }) ?? item.problem;
   return { ...item, uid: newUid(), problem, edited: false };
 }

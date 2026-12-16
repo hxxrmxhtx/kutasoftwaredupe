@@ -13,7 +13,7 @@ import { isAllowed, parseRobots, type RobotsRules } from "./robots";
  *   licence note, so re-parsing never hits the server again.
  * Pages can be rendered with Playwright for JS-built math (see render()).
  */
-export const USER_AGENT = "OpenKutaBot/0.1 (open-source worksheet generator; polite crawler)";
+export const USER_AGENT = "PracticeProblemBot/0.1 (open-source worksheet generator; polite crawler)";
 
 export interface CachedPage {
   url: string;

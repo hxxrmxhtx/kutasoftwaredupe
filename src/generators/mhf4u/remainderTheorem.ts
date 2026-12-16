@@ -51,9 +51,10 @@ export const remainderTheorem = defineGenerator(
     const a = rng.nonZero(-3, 3);
     const b = rng.int(-6, 6);
     const c = rng.int(-8, 8);
-    const r = rng.int(-10, 10);
-    // P(x) = x^3 + k x^2 + b x + c, P(a) = a^3 + k a^2 + b a + c = r  ->  k = (r - a^3 - b a - c) / a^2
-    const k = frac(r - a ** 3 - b * a - c, a * a);
+    // Answer-first: choose an integer k, then the remainder r = P(a) it produces.
+    const kInt = rng.nonZero(-5, 5);
+    const r = a ** 3 + kInt * a * a + b * a + c;
+    const k = frac(kInt, 1);
     const shown = ["x^3 + kx^2", formatSigned(b, "x"), formatSigned(c)].filter(Boolean).join(" ");
     return {
       ktca: "T",

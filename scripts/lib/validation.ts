@@ -37,8 +37,25 @@ export function lowValueAnswer(answer: string): string | null {
   if (/answers? (will )?vary|answers may vary|explanations? (will )?vary|see (the )?(graph|figure|explanation)/i.test(plain))
     return "open-ended answer";
   if (/^\s*(\\text\{[^{}]*\}\s*)+$/.test(answer.replace(/\$/g, "")) && plain.split(/\s+/).length > 3) return "prose-only answer";
+  const textWords = (answer.match(/\\text\{([^{}]*)\}/g) ?? []).join(" ").split(/\s+/).filter((w) => /[a-z]{2,}/i.test(w)).length;
+  if (textWords > 8) return "worked explanation instead of a final answer";
   if (/(^|[^a-z\\])i($|[^a-z])/.test(answer.replace(/\\text\{[^{}]*\}/g, "").replace(/\\[a-zA-Z]+/g, "")) && /\d\s*i\b|[+-]\s*i\b|\bi\s*\\sqrt/.test(answer))
     return "complex-number answer (not in Ontario 9-12)";
+  return null;
+}
+
+/** Prompts that lean on something we did not import (a figure, an earlier question, a spinner). */
+export function missingContext(prompt: string): string | null {
+  const words = prompt.replace(/\$[^$]*\$/g, " ").trim();
+  if (/\b(the (family|spinner|table|graph|figure|diagram|chart|picture|map|dartboard)|shown|pictured|below|above|this (graph|table|figure)|previous (question|exercise|problem)|exercise \d+|landing on|winning numbers)\b/i.test(words))
+    return "refers to a figure or earlier question";
+  // Probability stems split from a shared setup ("A coin is tossed three times…").
+  if (/\b(tossing|tossed|flipping)\b/i.test(words) && !/\b(coins?|die|dice|cubes?)\b/i.test(words)) return "depends on a missing setup";
+  if (/\b(rolling|rolled) a (pair|sum|total)\b/i.test(words) && !/\b(dice|die|cubes?)\b/i.test(words)) return "depends on a missing setup";
+  if (/\bthe (photographer|player|team|class|committee|club|band|actors)\b/i.test(words) && words.split(/\s+/).length < 16) return "depends on a missing setup";
+  if (/\b(miles?|feet|foot|ft|inch(es)?|pounds?|lbs?|yards?|gallons?|ounces?|oz|mph|°F|Fahrenheit)\b/i.test(words))
+    return "imperial units (Ontario uses metric)";
+  if (/\b(calculator|TI-\d+|ClassPad|graphing utility|spreadsheet|technology)\b/i.test(words)) return "needs specific technology";
   return null;
 }
 
@@ -65,6 +82,11 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
       reject(r, "multi-part question");
       continue;
     }
+    const context = missingContext(r.promptLatex);
+    if (context) {
+      reject(r, context);
+      continue;
+    }
     const lowValue = lowValueAnswer(r.answerLatex);
     if (lowValue) {
       reject(r, lowValue);
@@ -82,7 +104,10 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
       continue;
     }
     const hash = promptHash(prompt.text);
-    if (seen.has(hash)) {
+    // Same exercise under a different instruction ("Solve each system..." / "Solve the systems..."): compare the math alone.
+    const math = (prompt.text.match(/\$[^$]+\$/g) ?? []).join(" ");
+    const mathHash = math.replace(/\s/g, "").length >= 12 ? `m:${promptHash(math)}` : null;
+    if (seen.has(hash) || (mathHash && seen.has(mathHash))) {
       reject(r, "duplicate");
       continue;
     }
@@ -102,6 +127,7 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
       continue;
     }
     seen.add(hash);
+    if (mathHash) seen.add(mathHash);
     const problem: MathProblem = {
       id: `${r.sourceType}:${hash}`,
       course: tag.course,

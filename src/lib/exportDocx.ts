@@ -7,6 +7,7 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import remarkParse from "remark-parse";
 import { unified } from "unified";
+import { answerToMixed, hasLongText } from "./answerText";
 import { KTCA_CATEGORIES, KTCA_LABEL, type KTCACategory } from "./types";
 
 /**
@@ -95,8 +96,8 @@ const parse = (md: string): RootContent[] => (parser.parse(docxSafeMarkdown(md))
 /** Escape characters that Markdown would treat as syntax inside plain header text. */
 const mdEscape = (s: string) => s.replace(/([\\`*_{}[\]<>#|$])/g, "\\$1");
 
-/** Answer keys are pure LaTeX; wrap them as one inline equation. */
-const answerMd = (latex: string) => `$${latex.replace(/\$/g, "\\$")}$`;
+/** Answer keys are pure LaTeX: one inline equation, or prose + equations when the answer explains in words. */
+const answerMd = (latex: string) => (hasLongText(latex) ? answerToMixed(latex) : `$${latex.replace(/\$/g, "\\$")}$`);
 
 const NBSP = "\u00a0";
 
@@ -174,7 +175,7 @@ export async function worksheetToDocx<T extends "blob" | "nodebuffer" = "blob">(
   };
   const raw = (await toDocx(root, {
     plugins: [mathPlugin(), tablePlugin()],
-    docxProps: { title: ws.header.title || "Worksheet", creator: "OpenKuta" },
+    docxProps: { title: ws.header.title || "Worksheet", creator: "Practice Problem Generator" },
     sectionProps: { useTitle: false },
     outputType: "uint8array",
   })) as Uint8Array;

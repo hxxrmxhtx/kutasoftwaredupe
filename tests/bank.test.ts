@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import JSZip from "jszip";
 import { BANK_LESSONS, BANK_LOADERS } from "@/data/bank";
 import { LESSON_INDEX } from "@/data/curriculum";
-import { mathErrors } from "@/lib/renderMath";
+import { answerToMixed, mathErrors } from "@/lib/renderMath";
 import { DIFFICULTIES, KTCA_CATEGORIES, type MathProblem } from "@/lib/types";
 import { worksheetToDocx, type DocxWorksheet } from "@/lib/exportDocx";
 
@@ -38,6 +38,10 @@ describe("static problem banks", async () => {
         for (const p of items as MathProblem[]) {
           expect(mathErrors(p.promptLatex), `${p.id} prompt`).toBeNull();
           expect(mathErrors(`$${p.answerLatex}$`), `${p.id} answer`).toBeNull();
+          const wrapped = answerToMixed(p.answerLatex);
+          expect(mathErrors(wrapped), `${p.id} wrapped answer`).toBeNull();
+          expect(wrapped.replace(/\\\$/g, "").split("$").length % 2, `${p.id} unbalanced $: ${wrapped}`).toBe(1);
+          if (!p.answerLatex.includes("\\$")) expect(wrapped, `${p.id} escaped $`).not.toMatch(/\\\$/);
         }
       });
 

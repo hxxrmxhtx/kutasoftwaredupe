@@ -86,7 +86,11 @@ export function solutionToAnswerLatex(markdown: string): string {
 const VERB = /\b(solve|simplify|factor|find|evaluate|write|graph|determine|expand|multiply|divide|add|subtract|calculate|compute|convert|express|rewrite|state|identify|use|show|explain|describe|translate|round|estimate|list|name|compare|verify|prove|sketch|differentiate|integrate)\b|\?/i;
 
 /** Prepend the section's shared instruction when the exercise itself has no verb. */
+/** Marker: the exercises below depend on a setup paragraph we do not copy into each one. */
+export const SHARED_SETUP = "\u0000shared-setup";
+
 export function withInstruction(e: Extracted, instruction: string): Extracted {
+  if (instruction === SHARED_SETUP) return { ...e, unsupported: e.unsupported ?? "depends on a shared scenario" };
   if (!e.text || VERB.test(e.text.replace(/\$[^$]*\$/g, ""))) return e;
   if (!instruction) return { ...e, unsupported: e.unsupported ?? "no instruction" };
   return { ...e, text: `${instruction}: ${e.text}` };
@@ -111,8 +115,13 @@ export function moduleExercises(doc: XNode): { title: string; exercises: CnxmlEx
       if (c.tag === "para") {
         // "In the following exercises, factor completely." applies to the exercises after it.
         const t = textContent(c).replace(/\s+/g, " ").trim();
-        const m = t.match(/^In the following exercises?,?\s*(.+)$/i);
-        if (m) instruction = m[1].charAt(0).toUpperCase() + m[1].slice(1).replace(/\.$/, "");
+        const m = t.match(/^(?:In|For) the following exercises?,?\s*(.+)$/i);
+        if (m) {
+          // A shared scenario/table/graph ("use this scenario: ...") isn't carried into each exercise.
+          instruction = /scenario|information|the (table|graph|figure|data|diagram)|refer to|given (below|above)|following (situation|description)|use the|consider the/i.test(m[1])
+            ? SHARED_SETUP
+            : m[1].charAt(0).toUpperCase() + m[1].slice(1).replace(/\.$/, "");
+        }
         continue;
       }
       if (c.tag === "section") {

@@ -7,7 +7,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "webwork",
-    "promptLatex": "The domain of the function $f(x) = \\frac { 41 } {12 x - 21}$ is all real numbers $x$ except for $x$ where $x$ equals",
+    "promptLatex": "The domain of the function $f(x) = \\frac { 41 } {12 x - 21}$ is all real numbers $x $ except for $x $ where $x$ equals",
     "answerLatex": "1.75",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra15Functions/s0_1_10.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra15Functions/s0_1_10.pg"
   },
@@ -19,7 +19,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "webwork",
-    "promptLatex": "If $f(x)=7-7 x$, find $f^{-1}(5)$.",
+    "promptLatex": "If $f(x)=7-7 x $, find $f^{-1}(5)$.",
     "answerLatex": "\\frac{2}{7}",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra18FunInverse/sw4_8_19.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra18FunInverse/sw4_8_19.pg"
   },
@@ -55,7 +55,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "webwork",
-    "promptLatex": "The domain of the function $f(x) = \\frac { 47 } {15 x - 20}$ is all real numbers $x$ except for $x$ where $x$ equals",
+    "promptLatex": "The domain of the function $f(x) = \\frac { 47 } {15 x - 20}$ is all real numbers $x $ except for $x $ where $x$ equals",
     "answerLatex": "\\frac{4}{3}",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra15Functions/s0_1_10.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra15Functions/s0_1_10.pg"
   },
@@ -67,7 +67,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "webwork",
-    "promptLatex": "If $f(x)=8-9 x$, find $f^{-1}(4)$.",
+    "promptLatex": "If $f(x)=8-9 x $, find $f^{-1}(4)$.",
     "answerLatex": "\\frac{4}{9}",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra18FunInverse/sw4_8_19.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra18FunInverse/sw4_8_19.pg"
   },
@@ -180,18 +180,6 @@
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra15Functions/ur_fn_1_4.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra15Functions/ur_fn_1_4.pg"
   },
   {
-    "id": "openstax:1610148bf78a3aa9",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-transformations",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Write a formula for the toolkit square root function horizontally stretched by a factor of 3.",
-    "answerLatex": "g(x) = f(\\frac{1}{3}x) \\text{ so using the square root function we get } g(x) = \\sqrt{\\frac{1}{3}x}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
-  },
-  {
     "id": "openstax:115a124e060d060b",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
@@ -226,6 +214,18 @@
     "promptLatex": "Determine whether or not the given functions are inverses: $f(x) = x+8$ and $g(x) = x-8$",
     "answerLatex": "g(f(x)) = x \\text{ and } f(g(x)) = x \\text{ so they are inverses}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:c39f8a7ef84a3606",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents a function: $\\{(a,b),(b,c),(c,c)\\}$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:b06487d41ec5c2d0",
@@ -271,9 +271,21 @@
     "difficulty": "spicy",
     "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "Determine whether or not the given functions are inverses: $f(x) = 7x$ and $g(x) = \\frac{x}{7}$",
+    "promptLatex": "Determine whether or not the given functions are inverses: $f(x) = 7x $ and $g(x) = \\frac{x}{7}$",
     "answerLatex": "g(f(x)) = x \\text{ and } f(g(x)) = x \\text{ so they are inverses}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:9f665111865dacfb",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $y = x^2$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:774d5399f67832c8",
@@ -312,15 +324,15 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:d8af2df752419cdd",
+    "id": "openstax:f6b7fd0cba9e6f3e",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Does the equation $x^2+y^2 = 1$ represent a function with $x$ as input and $y$ as output? If so, express the relationship as a function $y = f(x)$",
-    "answerLatex": "\\text{First we subtract } x^2 \\text{ from both sides. } y^2 = 1-x^2 \\text{ We now try to solve for } y \\text{ in this equation. } y = \\pm \\sqrt{1-x^2},\\ = +\\sqrt{1-x^2} \\text{and }-\\sqrt{1-x^2} \\text{ We get two outputs corresponding to the same input, so this relationship cannot be represented as a single function } y = f(x)",
+    "promptLatex": "Evaluate f(−3),f(2),f(−a),−f(a),f(a+h): $f(x) = \\sqrt{2-x}+5$",
+    "answerLatex": "f(-3) = \\sqrt{5}+5 ,\\ f(2) = 5 ,\\ f(-a) = \\sqrt{2+a}+5 ,\\ -f(a) = -\\sqrt{2-a}-5 ,\\ f(a+h) = \\sqrt{2-a-h}+5",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
@@ -334,6 +346,30 @@
     "promptLatex": "Determine whether or not the given functions are inverses: $f(x) = 7x+3$ and $g(x) = \\frac{x-3}{7}$",
     "answerLatex": "g(f(x)) = x \\text{ and } f(g(x)) = x \\text{ so they are inverses}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:caa8510183f7a3f8",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $3x^2+y = 14$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+  },
+  {
+    "id": "openstax:79063ebdbcd53ccc",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-transformations",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the function is odd, even, or neither: $f(x) = 3x^4$",
+    "answerLatex": "\\text{even}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
   },
   {
     "id": "openstax:f72347d77947c840",
@@ -360,15 +396,15 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:e07f6a358ae68e39",
+    "id": "openstax:e49e985ed9316145",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Given the function $g(x) = x^2+2x$ evaluate $\\frac{g(x)-g(a)}{x-a},x\\neq a$",
-    "answerLatex": "\\frac{g(x)-g(a)}{x-a} = x+a+2, x\\neq a",
+    "promptLatex": "Evaluate f(−3),f(2),f(−a),−f(a),f(a+h): $f(x) = |x-1|-|x+1|$",
+    "answerLatex": "f(-3) = 2 ,\\ f(2) = 1-3 = -2 ,\\ f(-a) = |-a-1|-|-a+1| ,\\ -f(a) = -|a-1|+|a+1| ,\\ f(a+h) = |a+h-1|-|a+h+1|",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
@@ -379,21 +415,45 @@
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "The function $h(t) = -4.9t^2+30t$ gives the height $h$ of a ball (in meters) thrown upward from the ground after $t$ seconds. Suppose the ball was instead thrown from the top of a 10-m building. Relate this new height function $b(t)$ to $h(t)$ and then find a formula for $b(t)$",
+    "promptLatex": "The function $h(t) = -4.9t^2+30t $ gives the height $h $ of a ball (in meters) thrown upward from the ground after $t $ seconds. Suppose the ball was instead thrown from the top of a 10-m building. Relate this new height function $b(t)$ to $h(t)$ and then find a formula for $b(t)$",
     "answerLatex": "b(t) = h(t)+10 = -4.9t^2+30t+10",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
   },
   {
-    "id": "openstax:ba6ca171b59d53d9",
+    "id": "openstax:eb621727a67f20f7",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $y = -2x^2+40x$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+  },
+  {
+    "id": "openstax:7d162815b114fad6",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-transformations",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the function is odd, even, or neither: $h(x) = \\frac{1}{x}+3x$",
+    "answerLatex": "\\text{odd}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
+  },
+  {
+    "id": "openstax:67518ffea2fa7be0",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "spicy",
-    "ktca": "T",
+    "ktca": "C",
     "sourceType": "openstax",
-    "promptLatex": "Determine whether or not the given functions are inverses: $f(x) = \\sqrt{x+2}$ and $g(x) = x^2-2(x > 0)$",
-    "answerLatex": "g(f(x)) = x \\text{ and } f(g(x)) = x \\text{ so they are inverses (for nonnegative } x)",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+    "promptLatex": "Can a function be its own inverse? Explain.",
+    "answerLatex": "\\text{Yes. For example, } f(x) = \\frac{1}{x} \\text{ is its own inverse}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
     "id": "openstax:a0b4dec69074f6f6",
@@ -420,16 +480,16 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:4c31da012156cf3d",
+    "id": "openstax:e07f6a358ae68e39",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain of the function: \n\n$\\{(-5,4),(0,0),(5,-4),(10,-8),(15,-12)\\}$",
-    "answerLatex": "\\{-5, 0, 5, 10, 15\\}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+    "promptLatex": "Given the function $g(x) = x^2+2x $ evaluate $\\frac{g(x)-g(a)}{x-a},x\\neq a$",
+    "answerLatex": "\\frac{g(x)-g(a)}{x-a} = x+a+2, x\\neq a",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:d8251e4dbc2e6ba1",
@@ -444,16 +504,40 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
   },
   {
-    "id": "openstax:9e39c85e5572f903",
+    "id": "openstax:f2e68a8347516664",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $x = \\frac{3y+5}{7y-1}$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+  },
+  {
+    "id": "openstax:81cd9801257f87ce",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-transformations",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the function is odd, even, or neither: $g(x) = 2x^4$",
+    "answerLatex": "\\text{even}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
+  },
+  {
+    "id": "openstax:ea30ed68713656fe",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "spicy",
-    "ktca": "C",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Describe why the horizontal line test is an effective way to determine whether a function is one-to-one?",
-    "answerLatex": "\\text{Each output of a function must have exactly one output for the function to be one-to-one. If any horizontal line crosses the graph of a function more than once, that means that } y \\text{ -values repeat and the function is not one-to-one. If no horizontal line crosses the graph of the function more than once, then no } y \\text{ -values repeat and the function is one-to-one}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+    "promptLatex": "Use composition to determine which pairs of functions are inverses: $f(x) = x^2+2x+1,x\\geq -1, g(x) = -1+\\sqrt{x},x\\geq 0$",
+    "answerLatex": "\\text{These are inverses}",
+    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
   },
   {
     "id": "openstax:e91bc305bffbf592",
@@ -465,66 +549,6 @@
     "sourceType": "openstax",
     "promptLatex": "Find the inverse of the function $f(x) = \\sqrt[5]{3x-2}$",
     "answerLatex": "f^{-1}(x) = \\frac{x^5+2}{3}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
-  },
-  {
-    "id": "openstax:33e09a275ee378fe",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Determine if the set of ordered pairs represents a function and if so, is the function one-to-one: $(-3,-5),(-2,-3),(-1,-1)$,\n\n$(0,1),(1,3),(2,5),(3,7)\\}$",
-    "answerLatex": "\\text{One-to-one function}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
-  },
-  {
-    "id": "openstax:96be968eb34f7771",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-function-notation",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the domain of the function: $f(x) = 5-x+x^3$",
-    "answerLatex": "(-\\infty,\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
-  },
-  {
-    "id": "openstax:9723829e4f0801b8",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-transformations",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Write the formula for the function that we get when we stretch the identity toolkit function by a factor of 3, and then shift it down by 2 units.",
-    "answerLatex": "g(x) = 3x-2",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
-  },
-  {
-    "id": "openstax:67518ffea2fa7be0",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "spicy",
-    "ktca": "C",
-    "sourceType": "openstax",
-    "promptLatex": "Can a function be its own inverse? Explain.",
-    "answerLatex": "\\text{Yes. For example, } f(x) = \\frac{1}{x} \\text{ is its own inverse}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
-  },
-  {
-    "id": "openstax:68ce9a6fbdd32ac4",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of the function $f(x) = \\sqrt[4]{6x-7}$",
-    "answerLatex": "f^{-1}(x) = \\frac{x^4+7}{6}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
@@ -540,51 +564,51 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:9be7c3d247a3c949",
+    "id": "openstax:41f9c6423c421d56",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain of the function: $f(x) = \\frac{1+4x}{2x-1}$",
-    "answerLatex": "(-\\infty,\\frac{1}{2})\\cup (\\frac{1}{2},\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+    "promptLatex": "Evaluate the function f at the values f( −2 ),f(−1),f(0),f(1), and f(2): $f(x) = 3+\\sqrt{x+3}$",
+    "answerLatex": "f(-2) = 4; f(-1) = 4.414; f(0) = 4.732; f(1) = 5; f(2) = 5.236",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
-    "id": "openstax:5ac129d113ae677b",
+    "id": "openstax:9723829e4f0801b8",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-transformations",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Write the equation for function described below. Give the horizontal asymptote, the domain, and the range. \n\n- $f(x) = e^x$ is compressed vertically by a factor of $\\frac{1}{3}$ reflected across the x-axis and then shifted down $2$ units.",
-    "answerLatex": "f(x) = -\\frac{1}{3}e^x-2 \\text{ the domain is } (-\\infty,\\infty) \\text{ the range is } (-\\infty,-2) \\text{ the horizontal asymptote is } y = -2",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49362"
+    "promptLatex": "Write the formula for the function that we get when we stretch the identity toolkit function by a factor of 3, and then shift it down by 2 units.",
+    "answerLatex": "g(x) = 3x-2",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
   },
   {
-    "id": "openstax:37dfa5c6398fd060",
+    "id": "openstax:c4693f249fa2c20a",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
+    "lessonId": "mcr3u-function-notation",
     "difficulty": "spicy",
-    "ktca": "C",
+    "ktca": "T",
     "sourceType": "openstax",
-    "promptLatex": "To convert from $x$ degrees Celsius to $y$ degrees Fahrenheit, we use the formula $f(x) = \\frac{9}{5}x+32$ Find the inverse function, if it exists, and explain its meaning.",
-    "answerLatex": "f^{-1}(x) = \\frac{5}{9}(x-32) \\text{ Given the Fahrenheit temperature, } x \\text{ this formula allows you to calculate the Celsius temperature}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+    "promptLatex": "Determine whether the relation represents y as a function of x: $y = \\frac{3x+5}{7x-1}$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
-    "id": "openstax:5de522f5d4105ad6",
+    "id": "openstax:68ce9a6fbdd32ac4",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Determine if the set of ordered pairs represents a function and if so, is the function one-to-one: $(-3,9),(-2,4),(-1,1),(0,0)$,\n\n$(1,1),(2,4),(3,9)\\}$",
-    "answerLatex": "\\text{Function; not one-to-one}",
+    "promptLatex": "Find the inverse of the function $f(x) = \\sqrt[4]{6x-7}$",
+    "answerLatex": "f^{-1}(x) = \\frac{x^4+7}{6}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
@@ -596,32 +620,44 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Find the inverse of each function: $f(x) = \\sqrt[4]{9x-5}$ $x\\geq \\frac{5}{9}$",
-    "answerLatex": "f^{-1}(x) = \\frac{x^4+5}{9} \\text{, } x\\geq 0",
+    "answerLatex": "f^{-1}(x) = \\frac{x^4+5}{9} , x\\geq 0",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:8503143e0decfc3c",
+    "id": "openstax:4c31da012156cf3d",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain and range of $f(x) = -\\sqrt{2-x}$",
-    "answerLatex": "\\text{domain: } (-\\infty,2] \\text{ range: } (-\\infty,0]",
+    "promptLatex": "Find the domain of the function: \n\n$\\{(-5,4),(0,0),(5,-4),(10,-8),(15,-12)\\}$",
+    "answerLatex": "\\{-5, 0, 5, 10, 15\\}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
-    "id": "openstax:d4c3920193a4495d",
+    "id": "openstax:01d1378db59628a4",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "spicy",
-    "ktca": "C",
+    "lessonId": "mcr3u-transformations",
+    "difficulty": "medium",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "[T] Use a calculator to evaluate ${\\text{tan}}^{-1}(\\text{tan}(2.1))$ and ${\\text{cos}}^{-1}(\\text{cos}(2.1))$ Explain the results of each.",
-    "answerLatex": "{\\text{tan}}^{-1}(\\text{tan}(2.1))\\approx -1.0416 \\text{ the expression does not equal 2.1 since } 2.1 > 1.57 = \\frac{\\pi }{2} \\text{—in other words, it is not in the restricted domain of } \\text{tan} x. {\\text{cos}}^{-1}(\\text{cos}(2.1)) = 2.1 \\text{ since 2.1 is in the restricted domain of } \\text{cos} x",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
+    "promptLatex": "Determine the interval(s) on which the function is increasing and decreasing: $g(x) = 5{(x+3)}^2-2$",
+    "answerLatex": "\\text{decreasing on } (-\\infty,-3) \\text{ and increasing on } (-3,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
+  },
+  {
+    "id": "openstax:53fbed29d006888b",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $2xy = 1$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:65369827e9c4d5c7",
@@ -648,16 +684,40 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:7df188441d779700",
+    "id": "openstax:96be968eb34f7771",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
-    "ktca": "A",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "A museum charges \\$5 per person for a guided tour with a group of 1 to 9 people or a fixed \\$50 fee for a group of 10 or more people. Write a function relating the number of people, $n$ to the cost, $C$ Since one cannot have fractions of a person, this is really a discrete function. However, for this exercise we will treat it as a continuous function.",
-    "answerLatex": "\\text{Two different formulas will be needed. For n-values under 10, } C = 5n \\text{ For values of } n \\text{ that are 10 or greater, } C = 50 ,\\ C(n) = \\{5n \\text{if} 0 < n < 10,\\ 50 \\text{if} n\\geq 10",
+    "promptLatex": "Find the domain of the function: $f(x) = 5-x+x^3$",
+    "answerLatex": "(-\\infty,\\infty)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:5c34e5214ba07c22",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-transformations",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Determine the interval(s) on which the function is increasing and decreasing: $k(x) = -3\\sqrt{x}-1$",
+    "answerLatex": "\\text{decreasing on } (0, \\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51266"
+  },
+  {
+    "id": "openstax:cbc894f76986e34a",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $y = x^3$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:f8c923f90f901473",
@@ -672,28 +732,40 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:b910e1ba9ad8f841",
+    "id": "openstax:fe38053140b887d4",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "For each set of ordered pairs, determine if it represents a function and if so, is the function one-to-one: $(-3,0),(-2,-2),(-1,0),(0,1)$\n\n$(1,2),(2,1),(3,-1)\\}$",
-    "answerLatex": "\\text{Function; not one-to-one}",
+    "promptLatex": "Verify that the functions are inverse functions: $f(x) = 3x+7$ and\n\n$g(x) = \\frac{x-7}{3}$",
+    "answerLatex": "g(f(x)) = x \\text{ and } f(g(x)) = x \\text{ so they are inverses}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
   {
-    "id": "openstax:fc5dddcf101867c6",
+    "id": "openstax:9be7c3d247a3c949",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain and range of $f(x) = 2{(x-\\frac{4}{7})}^2+\\frac{8}{11}$",
-    "answerLatex": "\\text{The domain is all real numbers. The range is } f(x)\\geq \\frac{8}{11} \\text{ or } [\\frac{8}{11},\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51274"
+    "promptLatex": "Find the domain of the function: $f(x) = \\frac{1+4x}{2x-1}$",
+    "answerLatex": "(-\\infty,\\frac{1}{2})\\cup (\\frac{1}{2},\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:bbeb162cc8d37696",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $x = \\pm \\sqrt{1-y}$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:0b2b709fe12b767f",
@@ -708,28 +780,40 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:94c34d85bb13ae5c",
+    "id": "openstax:8503143e0decfc3c",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
-    "difficulty": "mild",
+    "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "A function $N = f(y)$ gives the number of police officers, $N$ in a town in year $y$ What does $f(2005) = 300$ represent?",
-    "answerLatex": "\\text{When we read } f(2005) = 300 \\text{ we see that the input year is 2005. The value for the output, the number of police officers } (N) \\text{ is 300. Remember, } N = f(y) \\text{ The statement } f(2005) = 300 \\text{ tells us that in the year 2005 there were 300 police officers in the town}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+    "promptLatex": "Find the domain and range of $f(x) = -\\sqrt{2-x}$",
+    "answerLatex": "\\text{domain: } (-\\infty,2] \\text{ range: } (-\\infty,0]",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
-    "id": "openstax:fe38053140b887d4",
+    "id": "openstax:9786f5c62e555469",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "medium",
-    "ktca": "K",
+    "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "Verify that the functions are inverse functions: $f(x) = 3x+7$ and\n\n$g(x) = \\frac{x-7}{3}$",
-    "answerLatex": "g(f(x)) = x \\text{ and } f(g(x)) = x \\text{ so they are inverses}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
+    "promptLatex": "Find a domain on which each function f is one-to-one and non-decreasing. Write the domain in interval notation. Then find the inverse of f restricted to that domain: $f(x) = {(x+7)}^2$",
+    "answerLatex": "\\text{domain of } f(x): [-7,\\infty); f^{-1}(x) = \\sqrt{x}-7",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:13d2b589d0714d87",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents y as a function of x: $y^2 = x^2$",
+    "answerLatex": "\\text{not a function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
     "id": "openstax:b20fff27a2b98039",
@@ -741,78 +825,6 @@
     "sourceType": "openstax",
     "promptLatex": "Find the inverse of each function: $f(x) = 9x$",
     "answerLatex": "f^{-1}(x) = \\frac{x}{9}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
-  },
-  {
-    "id": "openstax:87501c18aa961d8d",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-function-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Use function notation to express the weight of a pig in pounds as a function of its age in days $d$",
-    "answerLatex": "w = f(d)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
-  },
-  {
-    "id": "openstax:734b9a074e6704fb",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of the function $f(x) = \\frac{2}{x-3}+4$",
-    "answerLatex": "y = \\frac{2}{x-3}+4 \\text{Set up an equation}.,\\ y-4 = \\frac{2}{x-3} \\text{Subtract 4 from both sides}.,\\ x-3 = \\frac{2}{y-4} \\text{Multiply both sides by }x-3 \\text{and divide by }y-4.,\\ x = \\frac{2}{y-4}+3 \\text{Add 3 to both sides} \\text{ So } f^{-1}(y) = \\frac{2}{y-4}+3 \\text{ or } f^{-1}(x) = \\frac{2}{x-4}+3",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
-  },
-  {
-    "id": "openstax:429af1f188abccf5",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of each function: $f(x) = \\frac{x}{6}$",
-    "answerLatex": "f^{-1}(x) = 6x",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
-  },
-  {
-    "id": "openstax:7fc5c078020a287c",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-function-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Given the function $h(p) = p^2+2p$ evaluate $h(4)$",
-    "answerLatex": "\\text{To evaluate } h(4) \\text{ we substitute the value 4 for the input variable } p \\text{ in the given function. } h(p) = p^2+2p,\\ h(4) = {(4)}^2+2(4),\\ = 16+8,\\ = 24 \\text{ Therefore, for an input of 4, we have an output of 24}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
-  },
-  {
-    "id": "openstax:3e271a9dd15830fd",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of the function $f(x) = 2+\\sqrt{x-4}$",
-    "answerLatex": "y = 2+\\sqrt{x-4},\\ {(y-2)}^2 = x-4,\\ x = {(y-2)}^2+4 \\text{ So } f^{-1}(x) = {(x-2)}^2+4 \\text{ The domain of } f \\text{ is } [4,\\infty) \\text{ Notice that the range of } f \\text{ is } [2,\\infty) \\text{ so this means that the domain of the inverse function } f^{-1} \\text{ is also } [2,\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
-  },
-  {
-    "id": "openstax:dd948ea799c0467c",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of each function: $f(x) = 6x-7$",
-    "answerLatex": "f^{-1}(x) = \\frac{x+7}{6}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
@@ -828,6 +840,138 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
+    "id": "openstax:952f601fe486e09d",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = 3-\\sqrt{6-2x}$",
+    "answerLatex": "(-\\infty,3]",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:47ed073b59cbe469",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "medium",
+    "ktca": "A",
+    "sourceType": "openstax",
+    "promptLatex": "Find a domain on which each function f is one-to-one and non-decreasing. Write the domain in interval notation. Then find the inverse of f restricted to that domain: $f(x) = x^2-5$",
+    "answerLatex": "\\text{domain of } f(x): [0,\\infty); f^{-1}(x) = \\sqrt{x+5}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:b372a28308def3e9",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation represents a function: $\\{(3,4),(4,5),(5,6)\\}$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+  },
+  {
+    "id": "openstax:429af1f188abccf5",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the inverse of each function: $f(x) = \\frac{x}{6}$",
+    "answerLatex": "f^{-1}(x) = 6x",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:d03035f7bd22fbc0",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "If $x-8y^3 = 0$ express $y $ as a function of $x$",
+    "answerLatex": "y = f(x) = \\frac{\\sqrt[3]{x}}{2}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+  },
+  {
+    "id": "openstax:f985ab5523fc6688",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\sqrt[]{x^2+4}$",
+    "answerLatex": "(-\\infty,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:b3d3922647300ddd",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use function composition to verify that f(x) and g(x) are inverse functions: $f(x) = \\sqrt[3]{x-1}$ and $g(x) = x^3+1$",
+    "answerLatex": "f(g(x)) = x, g(f(x)) = x",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:e8ccdb266b118649",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation is a function: $\\{(a,b),(c,d),(e,d)\\}$",
+    "answerLatex": "\\text{function}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:dd948ea799c0467c",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the inverse of each function: $f(x) = 6x-7$",
+    "answerLatex": "f^{-1}(x) = \\frac{x+7}{6}",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:ffb3d73adea2341a",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Evaluate f(−3),f(2),f(−a),−f(a),f(a+h): $f(x) = 2x-5$",
+    "answerLatex": "f(-3) = -11 ,\\ f(2) = -1 ,\\ f(-a) = -2a-5 ,\\ -f(a) = -2a+5 ,\\ f(a+h) = 2a+2h-5",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
+  },
+  {
+    "id": "openstax:fbc1665d69ab21db",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\frac{3x+1}{4x+2}$",
+    "answerLatex": "(-\\infty,-\\frac{1}{2})\\cup (-\\frac{1}{2},\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
     "id": "openstax:5b2779293fbbb73f",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
@@ -837,6 +981,18 @@
     "sourceType": "openstax",
     "promptLatex": "If $f^{-1}(-4) = -8$ find $f(-8)$",
     "answerLatex": "-4",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:5986f1f144de0d65",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the relation is a function: $y^2+4 = x $ for $x $ the independent variable and $y$ the dependent variable",
+    "answerLatex": "\\text{not a function}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
@@ -852,27 +1008,51 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:d03035f7bd22fbc0",
+    "id": "openstax:c7c82c195f451b84",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "If $x-8y^3 = 0$ express $y$ as a function of $x$",
-    "answerLatex": "y = f(x) = \\frac{\\sqrt[3]{x}}{2}",
+    "promptLatex": "Evaluate the function f at the values f( −2 ),f(−1),f(0),f(1), and f(2): $f(x) = 8-3x$",
+    "answerLatex": "f(-2) = 14; f(-1) = 11; f(0) = 8; f(1) = 5; f(2) = 2",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
-    "id": "openstax:03c2dd50f7b41648",
+    "id": "openstax:2519536b415d6664",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\frac{x-3}{x^2+9x-22}$",
+    "answerLatex": "(-\\infty,-11)\\cup (-11,2)\\cup (2,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:95840735a4d5272a",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "medium",
     "ktca": "A",
     "sourceType": "openstax",
-    "promptLatex": "A car travels at a constant speed of 50 miles per hour. The distance the car travels in miles is a function of time, $t$ in hours given by $d(t) = 50t$ Find the inverse function by expressing the time of travel in terms of the distance traveled. Call this function $t(d)$ Find $t(180)$ and interpret its meaning.",
-    "answerLatex": "t(d) = \\frac{d}{50} ,\\ t(180) = \\frac{180}{50} \\text{ The time for the car to travel 180 miles is 3.6 hours}",
+    "promptLatex": "Find a domain on which the function f is one-to-one and non-decreasing. Write the domain in interval notation. Then find the inverse of f restricted to that domain: $f(x) = x^2+1$",
+    "answerLatex": "f^{-1}(x) = \\sqrt{x-1}",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:2e6b4ca62fa0e912",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "spicy",
+    "ktca": "T",
+    "sourceType": "openstax",
+    "promptLatex": "Determine whether the functions are one-to-one: $f(x) = -3x+5$",
+    "answerLatex": "\\text{one-to-one}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
@@ -888,28 +1068,40 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:b87938d1112841e3",
+    "id": "openstax:338175aa68e6386a",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve $f(x) = 1$",
-    "answerLatex": "f(x) = 1,x = 2",
+    "promptLatex": "Evaluate the function f at the values f( −2 ),f(−1),f(0),f(1), and f(2): $f(x) = 3^x$",
+    "answerLatex": "f(-2) = \\frac{1}{9}; f(-1) = \\frac{1}{3}; f(0) = 1; f(1) = 3; f(2) = 9",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
-    "id": "openstax:f393e8a94e9c8f2f",
+    "id": "openstax:91ead469474289fd",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\frac{2x^3-250}{x^2-2x-15}$",
+    "answerLatex": "(-\\infty,-3)\\cup (-3,5)\\cup (5,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:aefbee132f7663a9",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Given $f(x) = 2x^2-5x$ find $f(a+1)-f(1)$ in simplest form.",
-    "answerLatex": "2a^2-a",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+    "promptLatex": "Use composition to determine which pairs of functions are inverses: $f(x) = \\frac{1}{x-1},x\\neq 1,g(x) = \\frac{1}{x}+1,x\\neq 0$",
+    "answerLatex": "\\text{These are inverses}",
+    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
   },
   {
     "id": "openstax:08be4480586d9143",
@@ -924,28 +1116,28 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
-    "id": "openstax:b448cbc464feb45a",
+    "id": "openstax:473a418e2504926f",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain of the following function: $\\{(2, 10),(3, 10),(4, 20),(5, 30),(6, 40)\\}$.",
-    "answerLatex": "\\text{First identify the input values. The input value is the first coordinate in an ordered pair. There are no restrictions, as the ordered pairs are simply listed. The domain is the set of the first coordinates of the ordered pairs. } \\{2,3,4,5,6\\}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+    "promptLatex": "Evaluate the expressions, given functions f,g, and h:: $f(\\frac{7}{3})-h(-2)$",
+    "answerLatex": "20",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
   {
-    "id": "openstax:50ed5796085ec889",
+    "id": "openstax:cb0a0421d22a70b0",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
+    "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the average rate of change of the function $f(x) = 3-2x^2+x$ by finding $\\frac{f(b)-f(a)}{b-a}$ in simplest form.",
-    "answerLatex": "-2(a+b)+1",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\frac{2x+1}{\\sqrt{5-x}}$",
+    "answerLatex": "(-\\infty,5)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
     "id": "openstax:bb84a72b43988e6e",
@@ -957,78 +1149,6 @@
     "sourceType": "openstax",
     "promptLatex": "Find the inverse of each function: $f(x) = \\frac{1}{x+2}$",
     "answerLatex": "f^{-1}(x) = \\frac{1}{x}-2",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
-  },
-  {
-    "id": "openstax:18e81497335cba3b",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-function-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the domain of the function $f(x) = x^2-1$",
-    "answerLatex": "\\text{The input value, shown by the variable } x \\text{ in the equation, is squared and then the result is lowered by one. Any real number may be squared and then be lowered by one, so there are no restrictions on the domain of this function. The domain is the set of real numbers. In interval form, the domain of } f \\text{ is } (-\\infty,\\infty)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
-  },
-  {
-    "id": "openstax:a887cc9cf5e70749",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "Approximate the local minimum of the function. Express the answer as an ordered pair. The ordered pair should include both the $x$ value as well as the $g(x)$ value.",
-    "answerLatex": "(1.1,-0.9)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
-  },
-  {
-    "id": "openstax:a4f0fc375bf25873",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of each function: $f(x) = \\sqrt{x-2}$ $x\\geq 2$",
-    "answerLatex": "f^{-1}(x) = x^2+2 \\text{, } x\\geq 0",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
-  },
-  {
-    "id": "openstax:eeff3801867af3d1",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-function-notation",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the domain of the function $f(x) = \\sqrt{7-x}$",
-    "answerLatex": "\\text{When there is an even root in the formula, we exclude any real numbers that result in a negative number in the radicand. Set the radicand greater than or equal to zero and solve for } x ,\\ 7-x \\geq 0,\\ -x \\geq -7,\\ x \\leq 7 \\text{ Now, we will exclude any number greater than 7 from the domain. The answers are all real numbers less than or equal to } 7 \\text{ or } (-\\infty,7]",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
-  },
-  {
-    "id": "openstax:58e48da599935285",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Given $f(x) = -2x+11$ find $f^{-1}(x)$",
-    "answerLatex": "f^{-1}(x) = -\\frac{x-11}{2}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
-  },
-  {
-    "id": "openstax:208ae9a7962ac869",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the inverse of each function: $f(x) = \\sqrt[3]{x-3}$",
-    "answerLatex": "f^{-1}(x) = x^3+3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
   },
   {
@@ -1044,16 +1164,88 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
-    "id": "openstax:8a7d034f5016e716",
+    "id": "openstax:1fd6b7c73b23f9ca",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
+    "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Given $f(x) = 2x^2-5x$ find $f(a+1)-f(1)$",
-    "answerLatex": "2a^2-a",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49320"
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\frac{\\sqrt{x-6}}{\\sqrt{x-4}}$",
+    "answerLatex": "[6,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:a4f0fc375bf25873",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the inverse of each function: $f(x) = \\sqrt{x-2}$ $x\\geq 2$",
+    "answerLatex": "f^{-1}(x) = x^2+2 , x\\geq 0",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:b4bbaafa27717c63",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = 5-2x^2$",
+    "answerLatex": "(-\\infty,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:22ae866bbb7e2059",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\frac{x^2-9x}{x^2-81}$",
+    "answerLatex": "(-\\infty,-9)\\cup (-9,9)\\cup (9,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:208ae9a7962ac869",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the inverse of each function: $f(x) = \\sqrt[3]{x-3}$",
+    "answerLatex": "f^{-1}(x) = x^3+3",
+    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81408"
+  },
+  {
+    "id": "openstax:98dc7db840cc2435",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the domain of each function using interval notation: $f(x) = \\sqrt[3]{x-1}$",
+    "answerLatex": "(-\\infty,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
+  },
+  {
+    "id": "openstax:42c5ccfa33d1066c",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "medium",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Write the domain for the piecewise function in interval notation: $f(x) = \\{x^2-2 \\text{if} x < 1,\\ -x^2+2 \\text{if} x > 1$",
+    "answerLatex": "\\text{domain: } (-\\infty,1)\\cup (1,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
     "id": "openstax:14995b38a829f2e2",
@@ -1068,28 +1260,28 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
   {
-    "id": "openstax:59b88254ab2d28bc",
+    "id": "openstax:848e76fa18ca3e5a",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain and range of $f(x) = 2x^3-x$",
-    "answerLatex": "\\text{There are no restrictions on the domain, as any real number may be cubed and then subtracted from the result. The domain is } (-\\infty,\\infty) \\text{ and the range is also } (-\\infty,\\infty)",
+    "promptLatex": "Given each function f, evaluate f(−3),f(−2),f(−1), and f(0): $f(x) = \\{1 \\text{if }x\\leq -3,\\ 0 \\text{if }x > -3$",
+    "answerLatex": "f(-3) = 1; f(-2) = 0; f(-1) = 0; f(0) = 0",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
-    "id": "openstax:5072fa47f093d7bd",
+    "id": "openstax:d17f7bed6a76c810",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
+    "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the average rate of change of the function $f(x) = 3-2x^2+x$ by finding $\\frac{f(b)-f(a)}{b-a}$",
-    "answerLatex": "-2(a+b)+1",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49320"
+    "promptLatex": "Evaluate f(−3);f(2);f(−a);−f(a);f(a+h): $f(x) = -2x^2+3x$",
+    "answerLatex": "f(-3) = -27 ,\\ f(2) = -2 ,\\ f(-a) = -2a^2-3a ,\\ -f(a) = 2a^2-3a ,\\ f(a+h) = -2a^2+3a-4ah+3h-2h^2",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
     "id": "openstax:7a878b8833e71fe0",
@@ -1104,28 +1296,28 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
   {
-    "id": "openstax:b7659eaef684ff39",
+    "id": "openstax:200a7b77dd534525",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain and range of $f(x) = \\frac{2}{x+1}$",
-    "answerLatex": "\\text{We cannot evaluate the function at } -1 \\text{ because division by zero is undefined. The domain is } (-\\infty,-1)\\cup (-1,\\infty) \\text{ Because the function is never zero, we exclude 0 from the range. The range is } (-\\infty,0)\\cup (0,\\infty)",
+    "promptLatex": "Given each function f, evaluate f(−1),f(0),f(2), and f(4): $f(x) = \\{7x+3 \\text{if} x < 0,\\ 7x+6 \\text{if} x\\geq 0$",
+    "answerLatex": "f(-1) = -4; f(0) = 6; f(2) = 20; f(4) = 34",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
-    "id": "openstax:d94cddba45f09bcd",
+    "id": "openstax:fc20de87d4bf82e0",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
+    "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
-    "ktca": "A",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Consider $f(x) = 1/x^2$ restricted to the domain $(-\\infty,0)$ Verify that $f$ is one-to-one on this domain. Determine the domain and range of the inverse of $f$ and find a formula for $f^{-1}$",
-    "answerLatex": "\\text{The domain of } f^{-1} \\text{ is } (0,\\infty) \\text{ The range of } f^{-1} \\text{ is } (-\\infty,0) \\text{ The inverse function is given by the formula } f^{-1}(x) = -1/\\sqrt{x}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
+    "promptLatex": "Find the domain of each function, expressing answers using interval notation: $f(x) = \\frac{x-3}{x^2-4x-12}$",
+    "answerLatex": "(-\\infty,-2)\\cup (-2,6)\\cup (6,\\infty)",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
     "id": "openstax:f7efd10eedc99769",
@@ -1140,39 +1332,63 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
   {
-    "id": "openstax:ac946d49381d9787",
+    "id": "openstax:189cf160deae693a",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-function-notation",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find the domain and range of $f(x) = 2\\sqrt{x+4}$",
-    "answerLatex": "\\text{We cannot take the square root of a negative number, so the value inside the radical must be nonnegative. } x+4\\geq 0 \\text{when }x\\geq -4 \\text{ The domain of } f(x) \\text{ is } [-4,\\infty) \\text{ We then find the range. We know that } f(-4) = 0 \\text{ and the function value increases as } x \\text{ increases without any upper limit. We conclude that the range of } f \\text{ is } [0,\\infty)",
+    "promptLatex": "Given each function f, evaluate f(−1),f(0),f(2), and f(4): $f(x) = \\{5x \\text{if} x < 0,\\ 3 \\text{if} 0\\leq x\\leq 3,\\ x^2 \\text{if} x > 3$",
+    "answerLatex": "f(-1) = -5; f(0) = 3; f(2) = 3; f(4) = 16",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51262"
   },
   {
-    "id": "openstax:8e11aded0bd25501",
+    "id": "openstax:ccd9e1fcb608760e",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
+    "lessonId": "mcr3u-function-notation",
     "difficulty": "medium",
-    "ktca": "A",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "[T] The velocity V (in centimeters per second) of blood in an artery at a distance x cm from the center of the artery can be modeled by the function $V = f(x) = 500(0.04-x^2)$ for $0\\leq x\\leq 0.2$ \n\n- Find $x = f^{-1}(V)$ \n\n- Interpret what the inverse function is used for. \n\n- Find the distance from the center of an artery with a velocity of 15 cm/sec, 10 cm/sec, and 5 cm/sec.",
-    "answerLatex": "\\text{a. } x = f^{-1}(V) = \\sqrt{0.04-\\frac{V}{500}} \\text{ b. The inverse function determines the distance from the center of the artery at which blood is flowing with velocity V. c. 0.1 cm; 0.14 cm; 0.17 cm}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
+    "promptLatex": "Find the domain of each function using interval notation: $,\\ f (x) = \\sqrt[]{x^2+4}$",
+    "answerLatex": "(-\\infty,\\infty)",
+    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49304"
   },
   {
-    "id": "openstax:ab49cde0fb74761b",
+    "id": "openstax:b63c1323982b23e8",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "If for a particular one-to-one function $f(2) = 4$ and $f(5) = 12$ what are the corresponding input and output values for the inverse function?",
-    "answerLatex": "\\text{The inverse function reverses the input and output quantities, so if } f(2) = 4, \\text{then }f^{-1}(4) = 2;,\\ f(5) = 12,{ \\text{then f}}^{-1}(12) = 5 \\text{ Alternatively, if we want to name the inverse function } g \\text{ then } g(4) = 2 \\text{ and } g(12) = 5",
+    "promptLatex": "What is the inverse of the function $f(x) = 2-\\sqrt{x}?$ State the domains of both the function and the inverse function.",
+    "answerLatex": "f^{-1}(x) = {(2-x)}^2 ,\\ \\text{domain} \\text{of} f: [0,\\infty) ,\\ \\text{domain} \\text{of} f^{-1}: (-\\infty,2]",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:cd23e325a69af752",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-function-notation",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use to approximate the values: $f(-2)$",
+    "answerLatex": "2",
+    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
+  },
+  {
+    "id": "openstax:108eb7184ff6b229",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "If $f(6) = 7$ find $f^{-1}(7)$",
+    "answerLatex": "6",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
@@ -1188,63 +1404,75 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
-    "id": "openstax:070dfe134a36ffa5",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "[T] The average temperature (in degrees Celsius) of a city in the northern United States can be modeled by the function \n\n$T(x) = 5+18 \\text{sin}[\\frac{\\pi }{6}(x-4.6)]$ where $x$ is time in months and $x = 1.00$ corresponds to January 1. Determine the day(s) (month and day) when the average temperature is $21^\\circ C$ Use the integer portion of your answer(s) as the month and calculate the day of the month from the decimal portion.",
-    "answerLatex": "x\\approx 6.69,8.51 \\text{ so, the temperature occurs on June 21 and August 15}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
-  },
-  {
-    "id": "openstax:ae18d4a90414c542",
+    "id": "openstax:1aaab85c4e9cdff8",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "The domain of function $f$ is $(1,\\infty)$ and the range of function $f$ is $(-\\infty,-2)$ Find the domain and range of the inverse function.",
-    "answerLatex": "\\text{The domain of function } f^{-1} \\text{ is } (-\\infty,-2) \\text{ and the range of function } f^{-1} \\text{ is } (1,\\infty)",
+    "promptLatex": "If $f(5) = 2$ find $f^{-1}(2)$",
+    "answerLatex": "5",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
-    "id": "openstax:b4c6c0bb435b1462",
-    "course": "MCR3U",
-    "unitId": "mcr3u-functions",
-    "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "[T] An object moving in simple harmonic motion is modeled by the function \n\n$s(t) = -6 \\text{cos}(\\frac{\\pi t}{2})$ where $s$ is measured in inches and $t$ is measured in seconds. Determine the first time when the distance moved is 4.5 in.",
-    "answerLatex": "~1.5 \\text{sec}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
-  },
-  {
-    "id": "openstax:4ec8fb17f682c658",
+    "id": "openstax:06fa31d8cf08b564",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve for $x$ in terms of $y$ given $y = \\frac{1}{3}(x-5)$",
-    "answerLatex": "x = 3y+5",
+    "promptLatex": "Find the inverse of the function: $f(x) = 3x-5$",
+    "answerLatex": "f^{-1}(x) = \\frac{x+5}{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51268"
   },
   {
-    "id": "openstax:582409749e9dc48a",
+    "id": "openstax:544d6ece0a2af9e6",
     "course": "MCR3U",
     "unitId": "mcr3u-functions",
     "lessonId": "mcr3u-inverse-linear",
-    "difficulty": "medium",
-    "ktca": "A",
+    "difficulty": "mild",
+    "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "[T] The position of a moving hockey puck after $t$ seconds is $s(t) = {\\text{tan}}^{-1}t$ where $s$ is in meters. \n\n- Find the velocity of the hockey puck at any time $t$ \n\n- Find the acceleration of the puck at any time $t$ \n\n- Evaluate a. and b. for $t = 2,4$ and $6$ seconds. \n\n- What conclusion can be drawn from the results in c.?",
-    "answerLatex": "\\text{a. } v(t) = \\frac{1}{1+t^2} \\text{ b. } a(t) = \\frac{-2t}{{(1+t^2)}^2} \\text{ c. } (a)0.2,0.06,0.03;(b)-0.16,-0.028,-0.0088 \\text{ d. The hockey puck is decelerating/slowing down at 2, 4, and 6 seconds}",
+    "promptLatex": "A. find the inverse function, and b. find the domain and range of the inverse function: $f(x) = x^2-4,x\\geq 0$",
+    "answerLatex": "\\text{a. } f^{-1}(x) = \\sqrt{x+4} \\text{ b. Domain } : x\\geq -4,\\text{range}: y\\geq 0",
+    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
+  },
+  {
+    "id": "openstax:1f3fc19dedbb42e1",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "A. find the inverse function, and b. find the domain and range of the inverse function: $f(x) = \\sqrt{x-1}$",
+    "answerLatex": "\\text{a. } f^{-1}(x) = x^2+1 \\text{ b. Domain: } x\\geq 0 \\text{ range: } y\\geq 1",
+    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
+  },
+  {
+    "id": "openstax:6e797649b8374612",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Use composition to determine which pairs of functions are inverses: $f(x) = 8x,g(x) = \\frac{x}{8}$",
+    "answerLatex": "\\text{These are inverses}",
+    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53480"
+  },
+  {
+    "id": "openstax:02a4d10ab89fa176",
+    "course": "MCR3U",
+    "unitId": "mcr3u-functions",
+    "lessonId": "mcr3u-inverse-linear",
+    "difficulty": "mild",
+    "ktca": "K",
+    "sourceType": "openstax",
+    "promptLatex": "Find the derivative of $g(x) = \\sqrt[5]{x}$ by applying the inverse function theorem.",
+    "answerLatex": "g(x) = \\frac{1}{5}x^{-4/5}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53584"
   }
 ]

@@ -1,5 +1,5 @@
 import { defineGenerator, type Built } from "../define";
-import { formatFraction, formatPower, frac, fracAdd, fracMul } from "@/lib/mathFormat";
+import { formatFraction, formatPower, frac, fracAdd, fracMul, withArticle } from "@/lib/mathFormat";
 
 /** Perfect powers: base = root^n so base^(m/n) = root^m is an integer. */
 const ROOTS: Record<number, number[]> = { 2: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 3: [2, 3, 4, 5], 4: [2, 3], 5: [2] };
@@ -75,7 +75,7 @@ export const rationalExponents = defineGenerator(
     const left = frac(start, 2 ** halvings);
     return {
       ktca: "A",
-      promptLatex: `A medical isotope has a half-life of ${half} hours. The amount left from a ${start} mg dose is $A = ${start}\\left(\\frac{1}{2}\\right)^{\\frac{t}{${half}}}$. How much is left after ${t} hours?`,
+      promptLatex: `A medical isotope has a half-life of ${half} hours. The amount left from ${withArticle(start)} mg dose is $A = ${start}\\left(\\frac{1}{2}\\right)^{\\frac{t}{${half}}}$. How much is left after ${t} hours?`,
       answerLatex: `${formatFraction(left.n, left.d)} \\text{ mg}`,
       check: { kind: "numeric", expr: `${start} * (1/2)^(${t}/${half})`, expected: left.n / left.d, tol: 1e-9 },
     };

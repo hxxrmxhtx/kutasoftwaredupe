@@ -32,6 +32,12 @@ export function normalizeLatex(latex: string): string {
     .replace(/\\lt(?![a-zA-Z])/g, "<")
     .replace(/\\mbox\{/g, "\\text{")
     .replace(/\\(?:Big|big|Bigg|bigg)[lr]?(?![a-zA-Z])\s*/g, "")
+    .replace(/\\text\{\s*(log|ln|sin|cos|tan)\s*\}/g, "\\$1 ")
+    .replace(/\\text\{\s*(-?[\d.,]+)\s*\}/g, "$1")
+    .replace(/[\u2329\u27e8\u3008]/g, "[").replace(/[\u232a\u27e9\u3009]/g, "]")
+    .replace(/\\langle\s*/g, "[").replace(/\s*\\rangle/g, "]")
+    .replace(/\{\s*\\(log|ln)\s*\}/g, "\\$1")
+    .replace(/\\frac\{-([^{}]+)\}\{([^{}]+)\}/g, "-\\frac{$1}{$2}")
     .replace(/\\lbrace/g, "\\{")
     .replace(/\\rbrace/g, "\\}")
     // An unmatched opening brace of a system ("\{x+y=3,\ x-y=1") renders badly: drop it.
@@ -71,6 +77,8 @@ export function checkPrompt(prompt: string): { text: string; problems: string[] 
       return seg.type === "display" ? `$$${tex}$$` : `$${tex}$`;
     })
     .join("")
+    // "by$\$16000$" -> "by $\$16000$": a word glued to inline math.
+    .replace(/([A-Za-z,])\$(?!\$)(?=[^$]+\$)/g, "$1 $")
     .replace(/[ \t]+/g, " ")
     .trim();
   return { text, problems };
