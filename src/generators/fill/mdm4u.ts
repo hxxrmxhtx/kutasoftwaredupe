@@ -277,18 +277,26 @@ export const e10 = lessonGen("mdm4u-e10", "T", {
     ...pickFacts([
       ["In a matched-pairs design, how are subjects paired?", "\\text{by similar characteristics, one of each pair gets each treatment}"],
       ["What is blocking in an experiment?", "\\text{grouping similar subjects, then randomizing within each group}"],
+      ["What is a placebo?", "\\text{a fake treatment with no active effect}"],
+      ["In a double-blind experiment, who does not know which treatment each subject gets?", "\\text{both the subjects and the researchers}"],
+      ["What is the purpose of a control group?", "\\text{to compare against the group that gets the treatment}"],
     ]),
   ],
   medium: [
     ...pickFacts([
       ["Why might a study be repeated by other researchers?", "\\text{to check the result is reliable and not due to chance}"],
       ["A drug is tested on twins, one twin getting each treatment. What design is this?", "\\text{matched pairs}"],
+      ["A fertilizer is tested on fields with different soil types, randomizing within each soil type. What design is this?", "\\text{randomized block design}"],
+      ["Why are subjects assigned to treatments at random?", "\\text{to spread out unknown factors evenly between groups}"],
+      ["Subjects improve just because they think they are being treated. What is this effect called?", "\\text{the placebo effect}"],
     ], "T"),
   ],
   spicy: [
     ...pickFacts([
       ["An AI system is trained on photos mostly of one group of people. What data ethics problem can result?", "\\text{biased results for groups that are under-represented}"],
       ["Name two questions to ask before using a public data set for a project.", "\\text{who collected it and how; is consent and privacy respected?}"],
+      ["Why is it unethical to give a known harmful treatment in an experiment?", "\\text{subjects must not be put at risk of harm}"],
+      ["A company publishes only the studies that favour its product. What problem does this create?", "\\text{publication bias: the evidence looks stronger than it is}"],
     ], "C"),
   ],
 });
@@ -443,18 +451,25 @@ export const d70 = lessonGen("mdm4u-d70", "C", {
     ...pickFacts([
       ["Name the independent and dependent variables in \"Does sleep affect reaction time?\"", "\\text{independent: sleep; dependent: reaction time}"],
       ["List three parts of an investigation plan.", "\\text{question, data source, method of analysis (and timeline)}"],
+      ["Name the independent and dependent variables in \"Does the number of hours worked affect marks?\"", "\\text{independent: hours worked; dependent: marks}"],
+      ["Is data from Statistics Canada primary or secondary data for a student project?", "\\text{secondary}"],
+      ["Is data you collect with your own survey primary or secondary data?", "\\text{primary}"],
     ]),
   ],
   medium: [
     ...pickFacts([
       ["Why should an investigation plan include a timeline?", "\\text{to finish collecting and analyzing data on time}"],
       ["Name one ethical issue to consider when collecting data from classmates.", "\\text{consent and privacy}"],
+      ["Why should an investigation question be narrow and specific?", "\\text{so it can be answered with the data available}"],
+      ["Which sampling method helps make a survey sample represent the population?", "\\text{a random sampling method, such as simple random sampling}"],
     ], "T"),
   ],
   spicy: [
     ...pickFacts([
       ["A student plans to compare marks across schools using data from friends. Suggest a better data source.", "\\text{an official source such as the school board or EQAO}"],
       ["What should you do if your planned data source is not available?", "\\text{revise the question or find another reliable source}"],
+      ["A plan asks \"Is social media bad?\" Rewrite it as a question that data can answer.", "\\text{e.g. \"How does daily social media time relate to hours of sleep?\"}"],
+      ["A survey question reads \"Don't you agree that homework is too long?\" What is wrong with it, and how would you fix it?", "\\text{leading question; ask \"How long do you spend on homework each night?\"}"],
     ], "T"),
   ],
 });
@@ -497,18 +512,25 @@ export const d74 = lessonGen("mdm4u-d74", "C", {
     ...pickFacts([
       ["Name one limitation that should be reported in an investigation's conclusion.", "\\text{e.g. small or biased sample, missing data}"],
       ["A study finds $r = 0.2$. How strong is the evidence of a linear relationship?", "\\text{weak}"],
+      ["A study finds $r = -0.85$. Describe the linear relationship.", "\\text{strong negative}"],
+      ["Name one way to present the results of an investigation clearly.", "\\text{e.g. a labelled graph with a short summary of the findings}"],
+      ["What should the conclusion of an investigation answer?", "\\text{the original question}"],
     ]),
   ],
   medium: [
     ...pickFacts([
       ["Your conclusion says \"studying causes higher marks\" from survey data. How should it be reworded?", "\\text{studying is associated with higher marks}"],
       ["Give one next question a student might ask after finding a strong correlation.", "\\text{e.g. Does the relationship hold in another group?}"],
+      ["A survey of 20 students found a strong correlation. Why should the conclusion be cautious?", "\\text{the sample is small and may not represent the population}"],
+      ["Your data has one extreme outlier. What should your report say about it?", "\\text{report it, check if it is an error, and show results with and without it}"],
     ], "T"),
   ],
   spicy: [
     ...pickFacts([
       ["What makes evidence in a statistical study strong?", "\\text{large random sample, strong relationship, few limitations}"],
       ["Why should a conclusion answer the original question directly?", "\\text{so the investigation's purpose is met clearly}"],
+      ["A study shows ice cream sales and drownings are correlated. Name a hidden variable and explain.", "\\text{hot weather increases both}"],
+      ["Why might two studies of the same question reach different conclusions?", "\\text{different samples, methods or definitions of the variables}"],
     ], "C"),
   ],
 });

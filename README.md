@@ -127,9 +127,11 @@ a commercial product, remove the bank shards or re-run `promote.ts` with only co
 
 ## Roadmap
 
-- 372 of the 517 daily lessons have problems today. Most of the rest are investigation, coding, data-project or proof
-  days, which the sidebar greys out. Good next generators: graphs of sinusoidal functions, planes and their
-  intersections, optimization, and two-variable statistics.
+- All 517 daily lessons have problems. The lessons that had none (investigation, coding, data-project and proof days
+  among them) are covered by the generators in `src/generators/fill/`. Some of those use a short list of fixed
+  questions, so about 80 lessons fill a 12-question daily sheet with 7 to 11 different questions; more templates there
+  would help.
+- Procedural generators reuse one template with new numbers, so a sheet can show several questions of the same shape.
 
 - Port the most common WeBWorK blueprints (see `scripts/output/webwork/summary.md`) into new generators.
 - Hand-review the bank items and tune the classifier (it is rule based and errs on the side of rejecting).

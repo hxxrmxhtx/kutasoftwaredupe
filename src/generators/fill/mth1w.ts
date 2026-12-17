@@ -156,7 +156,7 @@ export const e3 = lessonGen("mth1w-e3", "K", {
       const [a, b, m, n] = rng.pick([[2, 3, 30, 20], [2, 5, 30, 15], [3, 5, 20, 10], [2, 3, 60, 40]] as const);
       const g = gcd(m, n), A = a ** (m / g), B = b ** (n / g);
       const big = A > B ? `${a}^{${m}}` : `${b}^{${n}}`;
-      return { ktca: "T", promptLatex: `Without a calculator, decide which is larger: $${a}^{${m}}$ or $${b}^{${n}}$. (Hint: write both as powers with exponent ${g}.)`, answerLatex: `${a}^{${m}} = ${A}^{${g}}, \\ ${b}^{${n}} = ${B}^{${g}}; \\ ${big} \\text{ is larger}`, check: ok(A !== B, "compare bases after a common exponent") };
+      return { ktca: "T", promptLatex: `Without evaluating the powers, decide which is larger: $${a}^{${m}}$ or $${b}^{${n}}$. (Hint: write both as powers with exponent ${g}.)`, answerLatex: `${a}^{${m}} = ${A}^{${g}}, \\ ${b}^{${n}} = ${B}^{${g}}; \\ ${big} \\text{ is larger}`, check: ok(A !== B, "compare bases after a common exponent") };
     },
   ],
 });
@@ -167,19 +167,19 @@ export const d23 = lessonGen("mth1w-d23", "K", {
   mild: [
     (rng) => {
       const a = rng.int(2, 7), b = rng.int(-3, 6), t = [1, 2, 3, 4].map((n) => a * n + b);
-      return { ktca: "K", promptLatex: `A pattern of tiles has ${t.join(", ")} tiles in figures 1 to 4. Write a rule for the number of tiles in figure $n$.`, answerLatex: `t_n = ${formatLinear(a, b, "n")}`, check: eq(`${a}*4 + (${b})`, `${t[3]}`) };
+      return { ktca: "K", promptLatex: `A pattern of tiles has ${t.join(", ")} tiles in stages 1 to 4. Write a rule for the number of tiles in stage $n$.`, answerLatex: `t_n = ${formatLinear(a, b, "n")}`, check: eq(`${a}*4 + (${b})`, `${t[3]}`) };
     },
   ],
   medium: [
     (rng) => {
       const a = rng.int(2, 9), b = rng.int(-5, 8), k = rng.pick([20, 25, 50, 100]), t = [1, 2, 3].map((n) => a * n + b);
-      return { ktca: "A", promptLatex: `The first three figures in a growing pattern have ${t.join(", ")} squares. How many squares are in figure ${k}?`, answerLatex: `${a * k + b}`, check: eq(`${a}*${k} + (${b})`, `${a * k + b}`) };
+      return { ktca: "A", promptLatex: `The first three stages of a growing pattern have ${t.join(", ")} squares. How many squares are in stage ${k}?`, answerLatex: `${a * k + b}`, check: eq(`${a}*${k} + (${b})`, `${a * k + b}`) };
     },
   ],
   spicy: [
     (rng) => {
       const c = rng.int(0, 5), t = [1, 2, 3, 4].map((n) => n * n + c);
-      return { ktca: "T", promptLatex: `A pattern has ${t.join(", ")} dots in figures 1 to 4. Each figure is a square of dots plus a few extra. Write a rule for figure $n$.`, answerLatex: `t_n = n^2${c ? ` + ${c}` : ""}`, check: eq(`4^2 + ${c}`, `${t[3]}`) };
+      return { ktca: "T", promptLatex: `A pattern has ${t.join(", ")} dots in stages 1 to 4. Each stage is a square of dots plus a few extra. Write a rule for stage $n$.`, answerLatex: `t_n = n^2${c ? ` + ${c}` : ""}`, check: eq(`4^2 + ${c}`, `${t[3]}`) };
     },
   ],
 });
@@ -189,13 +189,29 @@ export const e5 = lessonGen("mth1w-e5", "C", {
     ...facts([
       ["Write a general even integer and a general odd integer using an integer $n$.", "2n \\text{ and } 2n + 1"],
       ["Let $n$ be an integer. Write the next two consecutive integers after $n$.", "n + 1, \\ n + 2"],
+      ["Let $n$ be an integer. Write the previous integer and the next integer.", "n - 1 \\text{ and } n + 1"],
+      ["Write a general multiple of 5 using an integer $n$.", "5n"],
     ]),
+    (rng) => {
+      const h = rng.int(2, 6), b = rng.int(1, 9), q = Math.floor(b / 2), r = b % 2;
+      const inner = q === 0 ? `${h}n` : `${h}n + ${q}`;
+      return { ktca: "C", promptLatex: `Show that $${2 * h}n + ${b}$ is always ${r ? "odd" : "even"} for any integer $n$ by writing it as ${r ? "$2k + 1$" : "$2k$"}.`, answerLatex: `${2 * h}n + ${b} = 2(${inner})${r ? " + 1" : ""}`, check: { kind: "equivalent", a: `${2 * h}*n + ${b}`, b: `2*(${h}*n + ${q}) + ${r}`, vars: ["n"] } };
+    },
   ],
   medium: [
     (rng) => {
       const k = rng.pick([3, 5]);
       const sum = k === 3 ? "3n + 3 = 3(n + 1)" : "5n + 10 = 5(n + 2)";
       return { ktca: "C", promptLatex: `Let ${k} consecutive integers be $n, n + 1, \\ldots$. Simplify their sum and factor it to show it is always a multiple of ${k}.`, answerLatex: sum, check: { kind: "equivalent", a: Array.from({ length: k }, (_, i) => `(n + ${i})`).join(" + "), b: k === 3 ? "3*(n + 1)" : "5*(n + 2)", vars: ["n"] } };
+    },
+    (rng) => {
+      const k = rng.pick([2, 3, 4]);
+      const terms = Array.from({ length: k }, (_, i) => (i === 0 ? "2n" : `2n + ${2 * i}`));
+      const c = k * (k - 1);
+      const ans = k === 2 ? "4n + 2 = 2(2n + 1)" : k === 3 ? "6n + 6 = 6(n + 1)" : "8n + 12 = 4(2n + 3)";
+      const mult = k === 2 ? 2 : k === 3 ? 6 : 4;
+      const bExpr = k === 2 ? "2*(2*n + 1)" : k === 3 ? "6*(n + 1)" : "4*(2*n + 3)";
+      return { ktca: "C", promptLatex: `The ${k} consecutive even numbers $${terms.join(", ")}$ are added. Simplify the sum and factor it to show it is always a multiple of ${mult}.`, answerLatex: ans, check: { kind: "equivalent", a: `${2 * k}*n + ${c}`, b: bExpr, vars: ["n"] } };
     },
   ],
   spicy: [
@@ -533,14 +549,22 @@ export const d66 = lessonGen("mth1w-d66", "C", {
   mild: facts([
     ["Question: \"Does the number of hours of practice affect free-throw success?\" Name the independent and dependent variables.", "\\text{independent: hours of practice; dependent: free-throw success}"],
     ["Question: \"Does the price of a ticket affect how many tickets are sold?\" Name the independent and dependent variables.", "\\text{independent: price; dependent: tickets sold}"],
+    ["Question: \"Does the temperature outside affect how much ice cream a shop sells?\" Name the independent and dependent variables.", "\\text{independent: temperature; dependent: ice cream sales}"],
+    ["Question: \"Does the length of a pendulum affect the time of one swing?\" Name the independent and dependent variables.", "\\text{independent: length; dependent: swing time}"],
+    ["Question: \"Does the amount of fertilizer affect how tall a plant grows?\" Name the independent and dependent variables.", "\\text{independent: fertilizer; dependent: plant height}"],
   ]),
   medium: facts([
     ["List the stages of the modelling cycle in order.", "\\text{question, assumptions and variables, collect data, build model, test and refine, report}"],
     ["A student wants to model how screen time affects sleep. Give one assumption they might make.", "\\text{e.g. other factors such as caffeine stay the same}"],
+    ["In the modelling cycle, what do you do if the model's predictions do not match new data?", "\\text{revise the assumptions or the model and test again}"],
+    ["A model predicts phone battery life from screen brightness. Name one other variable that could affect the result.", "\\text{e.g. apps running, battery age, temperature}"],
+    ["Why is it important to state the assumptions of a model?", "\\text{so others know when the model applies}"],
   ], "C"),
   spicy: facts([
     ["Why is \"What is the best phone?\" a poor modelling question? Rewrite it.", "\\text{not measurable; e.g. \"How does price relate to battery life?\"}"],
     ["A student plans to collect data by asking 5 friends. Suggest an improvement to the collection plan.", "\\text{use a larger random sample from the whole population}"],
+    ["A linear model of plant height works for the first month but over-predicts after that. What should the student conclude?", "\\text{the model only applies over a limited range; a non-linear model may fit better}"],
+    ["Rewrite \"Is exercise good?\" as a question that can be answered with data.", "\\text{e.g. \"How does weekly exercise time relate to resting heart rate?\"}"],
   ], "T"),
 });
 
