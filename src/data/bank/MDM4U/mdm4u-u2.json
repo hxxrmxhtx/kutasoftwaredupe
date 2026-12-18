@@ -463,7 +463,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(a+b)}^8$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(a+b)}^8$",
     "answerLatex": "a^8+8a^7b+28a^6b^2+56a^5b^3 ,\\ +70a^4b^4+56a^3b^5+28a^2b^6 ,\\ +8ab^7+b^8",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -475,7 +475,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(p+q)}^9$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(p+q)}^9$",
     "answerLatex": "p^9+9p^8q+36p^7q^2+84p^6q^3 ,\\ +126p^5q^4+126p^4q^5+84p^3q^6 ,\\ +36p^2q^7+9pq^8+q^9",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -487,7 +487,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(a-b)}^6$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(a-b)}^6$",
     "answerLatex": "a^6-6a^5b+15a^4b^2-20a^3b^3 ,\\ +15a^2b^4-6ab^5+b^6",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -499,7 +499,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(x+5)}^3$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(x+5)}^3$",
     "answerLatex": "x^3+15x^2+75x+125",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -511,7 +511,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(y+1)}^7$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(y+1)}^7$",
     "answerLatex": "y^7+7y^6+21y^5+35y^4+35y^3 ,\\ +21y^2+7y+1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -523,7 +523,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(z-2)}^6$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(z-2)}^6$",
     "answerLatex": "z^6-12z^5+60z^4-160z^3+240z^2 ,\\ -192z+64",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -535,7 +535,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(3x-1)}^5$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(3x-1)}^5$",
     "answerLatex": "243x^5-405x^4+270x^3-90x^2 ,\\ +15x-1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -547,7 +547,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(3x-5)}^3$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(3x-5)}^3$",
     "answerLatex": "27x^3-135x^2+225x-125",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -559,7 +559,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial using Pascal’s Triangle: ${(3x+5y)}^3$",
+    "promptLatex": "Expand the binomial using Pascal’s Triangle: ${(3x+5y)}^3$",
     "answerLatex": "27x^3+135x^2y+225xy^2+125y^3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -571,7 +571,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial: ${(m+n)}^5$",
+    "promptLatex": "Expand the binomial: ${(m+n)}^5$",
     "answerLatex": "m^5+5m^4n+10m^3n^2+10m^2n^3 ,\\ +5mn^4+n^5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -583,7 +583,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial: ${(s+t)}^7$",
+    "promptLatex": "Expand the binomial: ${(s+t)}^7$",
     "answerLatex": "s^7+7s^6t+21s^5t^2+35s^4t^3 ,\\ +35s^3t^4+21s^2t^5+7st^6+t^7",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -595,7 +595,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial: ${(y-3)}^4$",
+    "promptLatex": "Expand the binomial: ${(y-3)}^4$",
     "answerLatex": "y^4-12y^3+54y^2-108y+81",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -607,7 +607,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial: ${(q-4)}^3$",
+    "promptLatex": "Expand the binomial: ${(q-4)}^3$",
     "answerLatex": "q^3-12q^2+48q-64",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -619,7 +619,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial: ${(5x-2y)}^4$",
+    "promptLatex": "Expand the binomial: ${(5x-2y)}^4$",
     "answerLatex": "625x^4-1000x^3y+600x^2y^2 ,\\ -160xy^3+16y^4",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },
@@ -631,7 +631,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Expand each binomial: ${(3x+4y)}^5$",
+    "promptLatex": "Expand the binomial: ${(3x+4y)}^5$",
     "answerLatex": "243x^5+1620x^4y+4320x^3y^2 ,\\ +5760x^2y^3+3840xy^4+1024y^5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81420"
   },

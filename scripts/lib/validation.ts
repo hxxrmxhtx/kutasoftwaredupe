@@ -11,7 +11,9 @@ import type { MathProblem } from "../../src/lib/types";
 import { tryAutoVerify } from "./autoVerify";
 import { classify } from "./classify";
 import { checkAnswer, checkPrompt, promptHash } from "./latexCheck";
+import { outOfScope } from "./gradeRules";
 import { effectiveContext } from "./lessonRules";
+import { LESSON_INDEX } from "../../src/data/curriculum";
 import type { AcceptedItem, RawItem, RejectedItem } from "./types";
 
 export interface ValidationResult {
@@ -139,7 +141,10 @@ export function validateItems(raw: RawItem[], seen: Set<string> = new Set()): Va
     }
     const book = r.attribution.split(",")[0];
     const sortContext = r.sourceType === "openstax" ? effectiveContext(book, r.context, sectionTitles) : r.context;
-    const tags = classify({ context: sortContext, prompt: prompt.text, answer: answer.tex, level: r.hints?.level });
+    const tags = classify({ context: sortContext, prompt: prompt.text, answer: answer.tex, level: r.hints?.level }).filter((tag) => {
+      const ref = LESSON_INDEX[tag.lessonId];
+      return !ref || !outOfScope({ course: tag.course, ...ref.lesson }, prompt.text, answer.tex);
+    });
     if (!tags.length) {
       reject(r, "no matching Ontario lesson");
       continue;

@@ -31,7 +31,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $2^{x^2+2x} = \\frac{1}{2}$",
+    "promptLatex": "Solve the equation: $2^{x^2+2x} = \\frac{1}{2}$",
     "answerLatex": "x = -1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81409"
   },
@@ -67,7 +67,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $5^{x^2+2x} = \\frac{1}{5}$",
+    "promptLatex": "Solve the equation: $5^{x^2+2x} = \\frac{1}{5}$",
     "answerLatex": "x = -1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
@@ -91,7 +91,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $2^{3x-8} = 16$",
+    "promptLatex": "Solve the equation: $2^{3x-8} = 16$",
     "answerLatex": "x = 4",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81409"
   },
@@ -103,7 +103,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $3^{x+3} = 9$",
+    "promptLatex": "Solve the equation: $3^{x+3} = 9$",
     "answerLatex": "x = -1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81409"
   },
@@ -127,7 +127,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $4^{x+2} = 64$",
+    "promptLatex": "Solve the equation: $4^{x+2} = 64$",
     "answerLatex": "x = 1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81409"
   },
@@ -151,7 +151,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $6^{4x-17} = 216$",
+    "promptLatex": "Solve the equation: $6^{4x-17} = 216$",
     "answerLatex": "x = 5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
@@ -235,7 +235,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $6 = \\log_264$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $6 = \\log_264$",
     "answerLatex": "64 = 2^6",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -247,7 +247,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $m^{\\frac{5}{2}}\\sqrt{289}$",
+    "promptLatex": "Simplify the expression: $m^{\\frac{5}{2}}\\sqrt{289}$",
     "answerLatex": "17m^2\\sqrt{m}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51242"
   },
@@ -403,7 +403,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $\\frac{\\sqrt{8}-\\sqrt{16}}{4-\\sqrt{2}}-2^{\\frac{1}{2}}$",
+    "promptLatex": "Simplify the expression: $\\frac{\\sqrt{8}-\\sqrt{16}}{4-\\sqrt{2}}-2^{\\frac{1}{2}}$",
     "answerLatex": "\\frac{-5\\sqrt{2}-6}{7}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51242"
   },
@@ -439,7 +439,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $5 = \\log_x32$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $5 = \\log_x32$",
     "answerLatex": "32 = x^5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -540,18 +540,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49368"
   },
   {
-    "id": "openstax:cfbb7ab90b2518af",
-    "course": "MCR3U",
-    "unitId": "mcr3u-u4",
-    "lessonId": "mcr3u-d37",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Compute dy/dx by differentiating lny: $y = \\sqrt{x^2+1}\\sqrt{x^2-1}$",
-    "answerLatex": "\\frac{2x^3}{\\sqrt{x^2+1}\\sqrt{x^2-1}}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53650"
-  },
-  {
     "id": "openstax:d8178bb6e40e9c67-mcr3u",
     "course": "MCR3U",
     "unitId": "mcr3u-u4",
@@ -571,7 +559,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $\\frac{{(-10n^{-2})}^3{(4n^5)}^2}{{(2n^8)}^2}$",
+    "promptLatex": "Simplify the expression: $\\frac{{(-10n^{-2})}^3{(4n^5)}^2}{{(2n^8)}^2}$",
     "answerLatex": "-\\frac{4000}{n^{12}}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81384"
   },
@@ -595,7 +583,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $0 = \\log_71$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $0 = \\log_71$",
     "answerLatex": "1 = 7^0",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -672,18 +660,6 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53481"
   },
   {
-    "id": "openstax:2044cd49083e74c1",
-    "course": "MCR3U",
-    "unitId": "mcr3u-u4",
-    "lessonId": "mcr3u-d37",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Compute dy/dx by differentiating lny: $y = x^{-1/x}$",
-    "answerLatex": "x^{-2-(1/x)}(\\ln x-1)",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53650"
-  },
-  {
     "id": "openstax:0ae93841d4194204-mcr3u",
     "course": "MCR3U",
     "unitId": "mcr3u-u4",
@@ -703,7 +679,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression by applying several properties: ${(\\frac{3xy^3}{4x^4y^{-2}})}^2{(\\frac{6xy^4}{8x^3y^{-2}})}^{-1}$",
+    "promptLatex": "Simplify the expression by applying several properties: ${(\\frac{3xy^3}{4x^4y^{-2}})}^2{(\\frac{6xy^4}{8x^3y^{-2}})}^{-1}$",
     "answerLatex": "\\frac{3y^4}{4x^4}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -739,7 +715,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $1 = \\log_99$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $1 = \\log_99$",
     "answerLatex": "9 = 9^1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -816,18 +792,6 @@
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53586"
   },
   {
-    "id": "openstax:2fffacedde85f42e",
-    "course": "MCR3U",
-    "unitId": "mcr3u-u4",
-    "lessonId": "mcr3u-d37",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Compute dy/dx by differentiating lny: $y = \\sqrt{x} \\sqrt[3]{x} \\sqrt[6]{x}$",
-    "answerLatex": "1",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53650"
-  },
-  {
     "id": "openstax:f2f744a1afb4280b-mcr3u",
     "course": "MCR3U",
     "unitId": "mcr3u-u4",
@@ -871,7 +835,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $4^{x^2} = 4$",
+    "promptLatex": "Solve the equation: $4^{x^2} = 4$",
     "answerLatex": "x = -1,x = 1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81409"
   },
@@ -883,21 +847,9 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $3 = \\log_{10}1,000$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $3 = \\log_{10}1,000$",
     "answerLatex": "1,000 = {10}^3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
-  },
-  {
-    "id": "openstax:40514baef592d376",
-    "course": "MCR3U",
-    "unitId": "mcr3u-u4",
-    "lessonId": "mcr3u-d37",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Compute dy/dx by differentiating lny: $y = x^e$",
-    "answerLatex": "ex^{e-1}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53650"
   },
   {
     "id": "openstax:b91525275c47737c-mcr3u",
@@ -979,7 +931,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $x = \\log_e43$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $x = \\log_e43$",
     "answerLatex": "43 = e^x",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1075,7 +1027,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $w^{\\frac{3}{2}}\\sqrt{32}-w^{\\frac{3}{2}}\\sqrt{50}$",
+    "promptLatex": "Simplify the expression: $w^{\\frac{3}{2}}\\sqrt{32}-w^{\\frac{3}{2}}\\sqrt{50}$",
     "answerLatex": "-w\\sqrt{2w}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51242"
   },
@@ -1135,7 +1087,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $2^{x^2} = 16$",
+    "promptLatex": "Solve the equation: $2^{x^2} = 16$",
     "answerLatex": "x = -2,x = 2",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
@@ -1171,7 +1123,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $3.8 \\times {10}^{-2}$",
+    "promptLatex": "Convert the number to decimal form: $3.8 \\times {10}^{-2}$",
     "answerLatex": "0.038",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1231,7 +1183,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $1.93 \\times {10}^{-5}$",
+    "promptLatex": "Convert the number to decimal form: $1.93 \\times {10}^{-5}$",
     "answerLatex": "0.0000193",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1387,7 +1339,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_a81 = 2$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_a81 = 2$",
     "answerLatex": "a = 9",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1447,7 +1399,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_a27 = 3$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_a27 = 3$",
     "answerLatex": "a = 3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1483,7 +1435,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_a24 = 3$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_a24 = 3$",
     "answerLatex": "a = 2\\sqrt[3]{3}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1519,7 +1471,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\ln x = 4$",
+    "promptLatex": "Solve the logarithmic equation: $\\ln x = 4$",
     "answerLatex": "x = e^4",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1543,7 +1495,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $5.5 \\times {10}^{-1}$",
+    "promptLatex": "Convert the number to decimal form: $5.5 \\times {10}^{-1}$",
     "answerLatex": "0.55",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1555,7 +1507,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_2(6x+2) = 5$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_2(6x+2) = 5$",
     "answerLatex": "x = 5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1579,7 +1531,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_3(5x-4) = 4$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_3(5x-4) = 4$",
     "answerLatex": "x = 17",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1591,7 +1543,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_4(3x-2) = 2$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_4(3x-2) = 2$",
     "answerLatex": "x = 6",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1603,7 +1555,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\ln e^{2x} = 6$",
+    "promptLatex": "Solve the logarithmic equation: $\\ln e^{2x} = 6$",
     "answerLatex": "x = 3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1615,7 +1567,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log (x^2-25) = 2$",
+    "promptLatex": "Solve the logarithmic equation: $\\log (x^2-25) = 2$",
     "answerLatex": "x = -5\\sqrt{5},x = 5\\sqrt{5}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1627,7 +1579,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\log_3(x^2+2) = 3$",
+    "promptLatex": "Solve the logarithmic equation: $\\log_3(x^2+2) = 3$",
     "answerLatex": "x = -5,x = 5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81410"
   },
@@ -1639,7 +1591,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each logarithmic equation to exponential form: $5 = \\log 100,000$",
+    "promptLatex": "Convert the logarithmic equation to exponential form: $5 = \\log 100,000$",
     "answerLatex": "100000 = {10}^5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
@@ -1675,7 +1627,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\ln x = -3$",
+    "promptLatex": "Solve the logarithmic equation: $\\ln x = -3$",
     "answerLatex": "x = e^{-3}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
@@ -1687,7 +1639,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each logarithmic equation: $\\ln e^{3x} = 24$",
+    "promptLatex": "Solve the logarithmic equation: $\\ln e^{3x} = 24$",
     "answerLatex": "x = 8",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81450"
   },
@@ -1711,7 +1663,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite each equation in exponential form: $\\log_x(64) = y$",
+    "promptLatex": "Rewrite the equation in exponential form: $\\log_x(64) = y$",
     "answerLatex": "x^y = 64",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49363"
   },
@@ -1723,7 +1675,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite each equation in exponential form: $\\log_{13}(142) = a$",
+    "promptLatex": "Rewrite the equation in exponential form: $\\log_{13}(142) = a$",
     "answerLatex": "{13}^a = 142",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49363"
   },
@@ -1735,7 +1687,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite each equation in exponential form: $\\ln (w) = n$",
+    "promptLatex": "Rewrite the equation in exponential form: $\\ln (w) = n$",
     "answerLatex": "e^n = w",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49363"
   },

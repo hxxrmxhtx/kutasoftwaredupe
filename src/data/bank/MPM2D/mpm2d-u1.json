@@ -96,18 +96,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
   {
-    "id": "openstax:7d018e9dd671d8c2-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d1",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the rational equation: $\\frac{2}{x-2}+\\frac{1}{x+1} = \\frac{1}{x^2-x-2}$",
-    "answerLatex": "x = \\frac{1}{3}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51253"
-  },
-  {
     "id": "openstax:d6d72ccbd0d1740b-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u1",
@@ -151,7 +139,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables on both sides: $-11r-8 = -7r$",
+    "promptLatex": "Solve the equation with variables on both sides: $-11r-8 = -7r$",
     "answerLatex": "r = -2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -175,7 +163,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $8c+7 = -3c-37$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $8c+7 = -3c-37$",
     "answerLatex": "c = -4",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -199,7 +187,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $7x-17 = -8x+13$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $7x-17 = -8x+13$",
     "answerLatex": "x = 2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -223,7 +211,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $\\frac{7}{4}m-7 = \\frac{3}{4}m-13$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $\\frac{7}{4}m-7 = \\frac{3}{4}m-13$",
     "answerLatex": "m = -6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -247,7 +235,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $11-\\frac{1}{5}a = \\frac{4}{5}a+4$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $11-\\frac{1}{5}a = \\frac{4}{5}a+4$",
     "answerLatex": "a = 7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -271,7 +259,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $\\frac{5}{4}a+15 = \\frac{3}{4}a-5$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $\\frac{5}{4}a+15 = \\frac{3}{4}a-5$",
     "answerLatex": "a = -40",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -295,7 +283,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $\\frac{3}{5}p+2 = \\frac{4}{5}p-1$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $\\frac{3}{5}p+2 = \\frac{4}{5}p-1$",
     "answerLatex": "p = 15",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -367,7 +355,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $12x-8 = 64$",
+    "promptLatex": "Solve the equation with constants on both sides: $12x-8 = 64$",
     "answerLatex": "x = 6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -391,7 +379,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $15y+7 = 97$",
+    "promptLatex": "Solve the equation with constants on both sides: $15y+7 = 97$",
     "answerLatex": "y = 6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -415,7 +403,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $3m+9 = -15$",
+    "promptLatex": "Solve the equation with constants on both sides: $3m+9 = -15$",
     "answerLatex": "m = -8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -439,7 +427,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $-77 = 9b-5$",
+    "promptLatex": "Solve the equation with constants on both sides: $-77 = 9b-5$",
     "answerLatex": "b = -8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -463,7 +451,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $60 = -21x-24$",
+    "promptLatex": "Solve the equation with constants on both sides: $60 = -21x-24$",
     "answerLatex": "x = -4",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -499,7 +487,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $x = 4,\\ 3 x - 2 y = 24$",
+    "promptLatex": "Solve the system by graphing: $x = 4,\\ 3 x - 2 y = 24$",
     "answerLatex": "(4,-6)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -511,7 +499,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $y = 3 x,\\ 6 x - 2 y = 0$",
+    "promptLatex": "Solve the system of equations by substitution: $y = 3 x,\\ 6 x - 2 y = 0$",
     "answerLatex": "\\text{Infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -991,7 +979,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = 2 x + 2,\\ y = - x - 4$",
+    "promptLatex": "Solve the system by graphing: $y = 2 x + 2,\\ y = - x - 4$",
     "answerLatex": "(-2,-2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -1015,7 +1003,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $y = -2 x - 1,\\ y = - \\frac{1}{3} x + 4$",
+    "promptLatex": "Solve the system of equations by substitution: $y = -2 x - 1,\\ y = - \\frac{1}{3} x + 4$",
     "answerLatex": "(-3,5)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -1039,7 +1027,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $x + y = -8,\\ x - y = -6$",
+    "promptLatex": "Solve the system of equations by elimination: $x + y = -8,\\ x - y = -6$",
     "answerLatex": "(-7,-1)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -1111,7 +1099,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $x + \\frac{1}{3} y = -1,\\ \\frac{1}{2} x - \\frac{1}{3} y = -2$",
+    "promptLatex": "Solve the system of equations by elimination: $x + \\frac{1}{3} y = -1,\\ \\frac{1}{2} x - \\frac{1}{3} y = -2$",
     "answerLatex": "(-2,3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -1195,7 +1183,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = 3 x + 3,\\ y = - x + 7$",
+    "promptLatex": "Solve the system by graphing: $y = 3 x + 3,\\ y = - x + 7$",
     "answerLatex": "(1,6)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -1219,7 +1207,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $y = 2 x - 8,\\ y = \\frac{3}{5} x + 6$",
+    "promptLatex": "Solve the system of equations by substitution: $y = 2 x - 8,\\ y = \\frac{3}{5} x + 6$",
     "answerLatex": "\\text{(10, 12)}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -1243,21 +1231,9 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $-7 x + 6 y = -10,\\ x - 6 y = 22$",
+    "promptLatex": "Solve the system of equations by elimination: $-7 x + 6 y = -10,\\ x - 6 y = 22$",
     "answerLatex": "(-2,-4)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
-  },
-  {
-    "id": "openstax:66ef20a87ad03d33-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d2",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "The angles in a triangle are such that one angle is twice the smallest angle, while the third angle is three times as large as the smallest angle. Find the measures of all three angles.",
-    "answerLatex": "30^\\circ,60^\\circ,90^\\circ",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81364"
   },
   {
     "id": "openstax:543f56f85873ca98",
@@ -1303,7 +1279,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $x + \\frac{1}{2} y = \\frac{3}{2},\\ \\frac{1}{5} x - \\frac{1}{5} y = 3$",
+    "promptLatex": "Solve the system of equations by elimination: $x + \\frac{1}{2} y = \\frac{3}{2},\\ \\frac{1}{5} x - \\frac{1}{5} y = 3$",
     "answerLatex": "(6,-9)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
   },
@@ -1375,7 +1351,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $- x + y = 1,\\ 2 x + y = 10$",
+    "promptLatex": "Solve the system by graphing: $- x + y = 1,\\ 2 x + y = 10$",
     "answerLatex": "(3,4)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -1399,7 +1375,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $y = -4 x,\\ 4 x + y = 1$",
+    "promptLatex": "Solve the system of equations by substitution: $y = -4 x,\\ 4 x + y = 1$",
     "answerLatex": "\\text{No solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -1423,21 +1399,9 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $5 x + 2 y = 1,\\ -5 x - 4 y = -7$",
+    "promptLatex": "Solve the system of equations by elimination: $5 x + 2 y = 1,\\ -5 x - 4 y = -7$",
     "answerLatex": "(-1,3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
-  },
-  {
-    "id": "openstax:444c75f8b61d0794-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d2",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "The width of the rectangle is 0.7 meters less than the length. The perimeter of a rectangle is 52.6 meters. Find the dimensions of the rectangle.",
-    "answerLatex": "13.5 \\text{ m, } 12.8 \\text{ m}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81364"
   },
   {
     "id": "openstax:a69cef4405ef4ba1",
@@ -1483,7 +1447,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $\\frac{1}{3} x - y = -3,\\ \\frac{2}{3} x + \\frac{5}{2} y = 3$",
+    "promptLatex": "Solve the system of equations by elimination: $\\frac{1}{3} x - y = -3,\\ \\frac{2}{3} x + \\frac{5}{2} y = 3$",
     "answerLatex": "(-3,2)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81427"
   },
@@ -1555,7 +1519,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $2 x + y = 6,\\ x + y = 1$",
+    "promptLatex": "Solve the system by graphing: $2 x + y = 6,\\ x + y = 1$",
     "answerLatex": "(5,-4)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -1579,7 +1543,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $y = \\frac{7}{8} x + 4,\\ -7 x + 8 y = 6$",
+    "promptLatex": "Solve the system of equations by substitution: $y = \\frac{7}{8} x + 4,\\ -7 x + 8 y = 6$",
     "answerLatex": "\\text{No solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -1603,7 +1567,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $x + y = 12,\\ x - y = -10$",
+    "promptLatex": "Solve the system of equations by elimination: $x + y = 12,\\ x - y = -10$",
     "answerLatex": "(1,11)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82499"
   },
@@ -1630,18 +1594,6 @@
     "promptLatex": "Solve the system of equations by using substitution: $9 x^2 + y^2 = 9,\\ y = 3 x + 3$",
     "answerLatex": "(-1,0),(0,3)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81453"
-  },
-  {
-    "id": "openstax:9f02397b6daa18a0-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d2",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "A traffic cone has height $75$ centimeters. The radius of the base is $20$ centimeters. Find the volume of the cone. Round to the nearest tenth.",
-    "answerLatex": "\\text{31,400 cubic inches}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81329"
   },
   {
     "id": "openstax:82f609200fe79771",
@@ -1723,7 +1675,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $x + y = 6,\\ x - y = 2$",
+    "promptLatex": "Solve the system by graphing: $x + y = 6,\\ x - y = 2$",
     "answerLatex": "(4,2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -1759,7 +1711,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $y = -5 x,\\ 5 x + y = 6$",
+    "promptLatex": "Solve the system of equations by substitution: $y = -5 x,\\ 5 x + y = 6$",
     "answerLatex": "\\text{no solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82499"
   },
@@ -1867,7 +1819,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $x + y = 2,\\ x - y = -8$",
+    "promptLatex": "Solve the system by graphing: $x + y = 2,\\ x - y = -8$",
     "answerLatex": "(-3,5)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -1987,7 +1939,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = -1,\\ x + 3 y = 6$",
+    "promptLatex": "Solve the system by graphing: $y = -1,\\ x + 3 y = 6$",
     "answerLatex": "(9,-1)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -2059,7 +2011,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by substitution: $\\frac{1}{2} x + \\frac{1}{3} y = 16,\\ \\frac{1}{6} x + \\frac{1}{4} y = 9$",
+    "promptLatex": "Solve the system by substitution: $\\frac{1}{2} x + \\frac{1}{3} y = 16,\\ \\frac{1}{6} x + \\frac{1}{4} y = 9$",
     "answerLatex": "(\\frac{72}{5},\\frac{132}{5})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
@@ -2095,7 +2047,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = - \\frac{1}{4} x + 2,\\ x + 4 y = - 8$",
+    "promptLatex": "Solve the system by graphing: $y = - \\frac{1}{4} x + 2,\\ x + 4 y = - 8$",
     "answerLatex": "\\text{no solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -2167,7 +2119,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by addition: $\\frac{5}{6} x + \\frac{1}{4} y = 0,\\ \\frac{1}{8} x - \\frac{1}{2} y = - \\frac{43}{120}$",
+    "promptLatex": "Solve the system by addition: $\\frac{5}{6} x + \\frac{1}{4} y = 0,\\ \\frac{1}{8} x - \\frac{1}{2} y = - \\frac{43}{120}$",
     "answerLatex": "(-\\frac{1}{5},\\frac{2}{3})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
@@ -2191,7 +2143,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = 3 x - 1,\\ 6 x - 2 y = 6$",
+    "promptLatex": "Solve the system by graphing: $y = 3 x - 1,\\ 6 x - 2 y = 6$",
     "answerLatex": "\\text{no solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -2215,7 +2167,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $-3 x + y = -9,\\ x - 2 y = -12$",
+    "promptLatex": "Solve the system of equations by elimination: $-3 x + y = -9,\\ x - 2 y = -12$",
     "answerLatex": "\\text{(6, 9)}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2251,7 +2203,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by any method: $\\frac{7}{3}x-\\frac{1}{6}y = 2,\\ -\\frac{21}{6}x+\\frac{3}{12}y = -3$",
+    "promptLatex": "Solve the system by any method: $\\frac{7}{3}x-\\frac{1}{6}y = 2,\\ -\\frac{21}{6}x+\\frac{3}{12}y = -3$",
     "answerLatex": "(x,2(7x-6))",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49420"
   },
@@ -2287,7 +2239,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = - 3 x - 6,\\ 6 x + 2 y = - 12$",
+    "promptLatex": "Solve the system by graphing: $y = - 3 x - 6,\\ 6 x + 2 y = - 12$",
     "answerLatex": "\\text{infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -2311,7 +2263,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $3 x - y = -7,\\ 4 x + 2 y = -6$",
+    "promptLatex": "Solve the system of equations by elimination: $3 x - y = -7,\\ 4 x + 2 y = -6$",
     "answerLatex": "(-2,1)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2383,7 +2335,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by graphing: $y = \\frac{1}{2} x - 4,\\ 2 x - 4 y = 16$",
+    "promptLatex": "Solve the system by graphing: $y = \\frac{1}{2} x - 4,\\ 2 x - 4 y = 16$",
     "answerLatex": "\\text{infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82490"
   },
@@ -2407,7 +2359,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $3 x - 4 y = -11,\\ x - 2 y = -5$",
+    "promptLatex": "Solve the system of equations by elimination: $3 x - 4 y = -11,\\ x - 2 y = -5$",
     "answerLatex": "(-1,2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2479,7 +2431,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $6 x - 5 y = -75,\\ - x - 2 y = -13$",
+    "promptLatex": "Solve the system of equations by elimination: $6 x - 5 y = -75,\\ - x - 2 y = -13$",
     "answerLatex": "(-5,9)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2539,7 +2491,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $2 x + y = -4,\\ 3 x - 2 y = -6$",
+    "promptLatex": "Solve the system of equations by substitution: $2 x + y = -4,\\ 3 x - 2 y = -6$",
     "answerLatex": "(-2,0)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2551,7 +2503,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $2 x - 5 y = 7,\\ 3 x - y = 17$",
+    "promptLatex": "Solve the system of equations by elimination: $2 x - 5 y = 7,\\ 3 x - y = 17$",
     "answerLatex": "\\text{(6, 1)}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2611,7 +2563,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $x - 2 y = -5,\\ 2 x - 3 y = -4$",
+    "promptLatex": "Solve the system of equations by substitution: $x - 2 y = -5,\\ 2 x - 3 y = -4$",
     "answerLatex": "(7,6)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2623,7 +2575,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $7 x + y = -4,\\ 13 x + 3 y = 4$",
+    "promptLatex": "Solve the system of equations by elimination: $7 x + y = -4,\\ 13 x + 3 y = 4$",
     "answerLatex": "(-2,10)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2683,7 +2635,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $5 x - 2 y = -6,\\ y = 3 x + 3$",
+    "promptLatex": "Solve the system of equations by substitution: $5 x - 2 y = -6,\\ y = 3 x + 3$",
     "answerLatex": "(0,3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2695,7 +2647,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $3 x - 5 y = -9,\\ 5 x + 2 y = 16$",
+    "promptLatex": "Solve the system of equations by elimination: $3 x - 5 y = -9,\\ 5 x + 2 y = 16$",
     "answerLatex": "\\text{(2, 3)}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2755,7 +2707,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $2 x + 3 y = 3,\\ y = - x + 3$",
+    "promptLatex": "Solve the system of equations by substitution: $2 x + 3 y = 3,\\ y = - x + 3$",
     "answerLatex": "(6,-3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2767,7 +2719,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $4 x + 7 y = 14,\\ -2 x + 3 y = 32$",
+    "promptLatex": "Solve the system of equations by elimination: $4 x + 7 y = 14,\\ -2 x + 3 y = 32$",
     "answerLatex": "(-7,6)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2803,7 +2755,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $2 x + 5 y = 1,\\ y = \\frac{1}{3} x - 2$",
+    "promptLatex": "Solve the system of equations by substitution: $2 x + 5 y = 1,\\ y = \\frac{1}{3} x - 2$",
     "answerLatex": "(3,-1)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2815,7 +2767,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $3 x + 8 y = -3,\\ 2 x + 5 y = -3$",
+    "promptLatex": "Solve the system of equations by elimination: $3 x + 8 y = -3,\\ 2 x + 5 y = -3$",
     "answerLatex": "(-9,3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2851,7 +2803,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $3 x - 2 y = 6,\\ y = \\frac{2}{3} x + 2$",
+    "promptLatex": "Solve the system of equations by substitution: $3 x - 2 y = 6,\\ y = \\frac{2}{3} x + 2$",
     "answerLatex": "(6,6)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2863,7 +2815,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $3 x + 8 y = 67,\\ 5 x + 3 y = 60$",
+    "promptLatex": "Solve the system of equations by elimination: $3 x + 8 y = 67,\\ 5 x + 3 y = 60$",
     "answerLatex": "\\text{(9, 5)}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2899,7 +2851,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $2 x + y = 10,\\ - x + y = -5$",
+    "promptLatex": "Solve the system of equations by substitution: $2 x + y = 10,\\ - x + y = -5$",
     "answerLatex": "(5,0)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2911,7 +2863,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $\\frac{1}{3} x - y = -3,\\ x + \\frac{5}{2} y = 2$",
+    "promptLatex": "Solve the system of equations by elimination: $\\frac{1}{3} x - y = -3,\\ x + \\frac{5}{2} y = 2$",
     "answerLatex": "(-3,2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2947,7 +2899,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $3 x + y = 1,\\ -4 x + y = 15$",
+    "promptLatex": "Solve the system of equations by substitution: $3 x + y = 1,\\ -4 x + y = 15$",
     "answerLatex": "(-2,7)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -2959,7 +2911,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $2 x + y = 3,\\ 6 x + 3 y = 9$",
+    "promptLatex": "Solve the system of equations by elimination: $2 x + y = 3,\\ 6 x + 3 y = 9$",
     "answerLatex": "\\text{infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -2971,7 +2923,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by elimination: $3x-4y+2z = -15,\\ 2x+4y+z = 16,\\ 2x+3y+5z = 20$",
+    "promptLatex": "Solve the system by elimination: $3x-4y+2z = -15,\\ 2x+4y+z = 16,\\ 2x+3y+5z = 20$",
     "answerLatex": "(-1,4,2)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -2995,7 +2947,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $x + 3 y = 1,\\ 3 x + 5 y = -5$",
+    "promptLatex": "Solve the system of equations by substitution: $x + 3 y = 1,\\ 3 x + 5 y = -5$",
     "answerLatex": "(-5,2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -3007,7 +2959,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $-3 x - y = 8,\\ 6 x + 2 y = -16$",
+    "promptLatex": "Solve the system of equations by elimination: $-3 x - y = 8,\\ 6 x + 2 y = -16$",
     "answerLatex": "\\text{infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -3019,7 +2971,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by elimination: $5x+2y+4z = 9,\\ -3x+2y+z = 10,\\ 4x-3y+5z = -3$",
+    "promptLatex": "Solve the system by elimination: $5x+2y+4z = 9,\\ -3x+2y+z = 10,\\ 4x-3y+5z = -3$",
     "answerLatex": "(-\\frac{85}{107},\\frac{312}{107},\\frac{191}{107})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3043,7 +2995,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $2 x + y = 5,\\ x - 2 y = -15$",
+    "promptLatex": "Solve the system of equations by substitution: $2 x + y = 5,\\ x - 2 y = -15$",
     "answerLatex": "(-1,7)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -3055,7 +3007,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $3 x + 2 y = 6,\\ -6 x - 4 y = -12$",
+    "promptLatex": "Solve the system of equations by elimination: $3 x + 2 y = 6,\\ -6 x - 4 y = -12$",
     "answerLatex": "\\text{infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -3067,7 +3019,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by elimination: $5x-2y+3z = 4,\\ -4x+6y-7z = -1,\\ 3x+2y-z = 4$",
+    "promptLatex": "Solve the system by elimination: $5x-2y+3z = 4,\\ -4x+6y-7z = -1,\\ 3x+2y-z = 4$",
     "answerLatex": "(1,\\frac{1}{2},0)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3091,7 +3043,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $4 x + 2 y = 8,\\ 8 x - y = 1$",
+    "promptLatex": "Solve the system of equations by substitution: $4 x + 2 y = 8,\\ 8 x - y = 1$",
     "answerLatex": "(\\frac{1}{2},3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -3103,7 +3055,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $-11 x + 12 y = 60,\\ -22 x + 24 y = 90$",
+    "promptLatex": "Solve the system of equations by elimination: $-11 x + 12 y = 60,\\ -22 x + 24 y = 90$",
     "answerLatex": "\\text{inconsistent, no solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -3115,7 +3067,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $2x-y+3z = 17,\\ -5x+4y-2z = -46,\\ 2y+5z = -7$",
+    "promptLatex": "Solve the system by Gaussian elimination: $2x-y+3z = 17,\\ -5x+4y-2z = -46,\\ 2y+5z = -7$",
     "answerLatex": "(4,-6,1)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3139,7 +3091,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $15 x + 2 y = 6,\\ -5 x + 2 y = -4$",
+    "promptLatex": "Solve the system of equations by substitution: $15 x + 2 y = 6,\\ -5 x + 2 y = -4$",
     "answerLatex": "(\\frac{1}{2},-\\frac{3}{4})",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -3151,7 +3103,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by elimination: $5 x - 3 y = 15,\\ y = \\frac{5}{3} x - 2$",
+    "promptLatex": "Solve the system of equations by elimination: $5 x - 3 y = 15,\\ y = \\frac{5}{3} x - 2$",
     "answerLatex": "\\text{inconsistent, no solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82495"
   },
@@ -3163,7 +3115,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $2x+3y-6z = 1,\\ -4x-6y+12z = -2,\\ x+2y+5z = 10$",
+    "promptLatex": "Solve the system by Gaussian elimination: $2x+3y-6z = 1,\\ -4x-6y+12z = -2,\\ x+2y+5z = 10$",
     "answerLatex": "(x,\\frac{1}{27}(65-16x),\\frac{x+28}{27})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3187,7 +3139,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $2 x + 16 y = 8,\\ - x - 8 y = -4$",
+    "promptLatex": "Solve the system of equations by substitution: $2 x + 16 y = 8,\\ - x - 8 y = -4$",
     "answerLatex": "\\text{Infinitely many solutions}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82494"
   },
@@ -3199,7 +3151,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $2x+3y-4z = 5,\\ -3x+2y+z = 11,\\ -x+5y+3z = 4$",
+    "promptLatex": "Solve the system by Gaussian elimination: $2x+3y-4z = 5,\\ -3x+2y+z = 11,\\ -x+5y+3z = 4$",
     "answerLatex": "(-\\frac{45}{13},\\frac{17}{13},-2)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3223,7 +3175,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $3 x - y = -5,\\ y = 2 x + 4$",
+    "promptLatex": "Solve the system of equations by substitution: $3 x - y = -5,\\ y = 2 x + 4$",
     "answerLatex": "(-1,2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82499"
   },
@@ -3235,7 +3187,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $x+y+z = 14,\\ 2y+3z = -14,\\ -16y-24z = -112$",
+    "promptLatex": "Solve the system by Gaussian elimination: $x+y+z = 14,\\ 2y+3z = -14,\\ -16y-24z = -112$",
     "answerLatex": "\\text{No solutions exist}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3259,7 +3211,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the systems of equations by substitution: $x - y = 0,\\ 2 x + 5 y = -14$",
+    "promptLatex": "Solve the system of equations by substitution: $x - y = 0,\\ 2 x + 5 y = -14$",
     "answerLatex": "(-2,-2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82499"
   },
@@ -3271,7 +3223,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $x+y+z = 0,\\ 2x-y+3z = 0,\\ x-z = 0$",
+    "promptLatex": "Solve the system by Gaussian elimination: $x+y+z = 0,\\ 2x-y+3z = 0,\\ x-z = 0$",
     "answerLatex": "(0,0,0)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3307,7 +3259,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $x+y+z = 0,\\ 2x-y+3z = 0,\\ x-z = 1$",
+    "promptLatex": "Solve the system by Gaussian elimination: $x+y+z = 0,\\ 2x-y+3z = 0,\\ x-z = 1$",
     "answerLatex": "(\\frac{4}{7},-\\frac{1}{7},-\\frac{3}{7})",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
   },
@@ -3331,21 +3283,9 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $6x-5y+6z = 38,\\ \\frac{1}{5}x-\\frac{1}{2}y+\\frac{3}{5}z = 1,\\ -4x-\\frac{3}{2}y-z = -74$",
+    "promptLatex": "Solve the system by Gaussian elimination: $6x-5y+6z = 38,\\ \\frac{1}{5}x-\\frac{1}{2}y+\\frac{3}{5}z = 1,\\ -4x-\\frac{3}{2}y-z = -74$",
     "answerLatex": "(7,20,16)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
-    "id": "openstax:baf9f9d2c5cdd15c-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d2",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "The length of a rectangle is 12 cm more than the width. The perimeter is 74 cm. Find the length and the width.",
-    "answerLatex": "24.5 \\text{ cm, } 12.5 \\text{ cm}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81426"
   },
   {
     "id": "openstax:d7b6c7e727775ecb",
@@ -3355,21 +3295,9 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $- \\frac{1}{3} x - \\frac{1}{2} y - \\frac{1}{4} z = \\frac{3}{4},\\ -\\frac{1}{2}x-\\frac{1}{4}y-\\frac{1}{2}z = 2,\\ -\\frac{1}{4}x-\\frac{3}{4}y-\\frac{1}{2}z = -\\frac{1}{2}$",
+    "promptLatex": "Solve the system by Gaussian elimination: $- \\frac{1}{3} x - \\frac{1}{2} y - \\frac{1}{4} z = \\frac{3}{4},\\ -\\frac{1}{2}x-\\frac{1}{4}y-\\frac{1}{2}z = 2,\\ -\\frac{1}{4}x-\\frac{3}{4}y-\\frac{1}{2}z = -\\frac{1}{2}$",
     "answerLatex": "(-6,2,1)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
-    "id": "openstax:1c62e6280f701454-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d2",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "The sum of $13$ and twice a number is $-19$ Find the number.",
-    "answerLatex": "-16",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81329"
   },
   {
     "id": "openstax:e5c047b2f7fb8883",
@@ -3379,20 +3307,8 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each system by Gaussian elimination: $\\frac{4}{5}x-\\frac{7}{8}y+\\frac{1}{2}z = 1,\\ -\\frac{4}{5}x-\\frac{3}{4}y+\\frac{1}{3}z = -8,\\ -\\frac{2}{5}x-\\frac{7}{8}y+\\frac{1}{2}z = -5$",
+    "promptLatex": "Solve the system by Gaussian elimination: $\\frac{4}{5}x-\\frac{7}{8}y+\\frac{1}{2}z = 1,\\ -\\frac{4}{5}x-\\frac{3}{4}y+\\frac{1}{3}z = -8,\\ -\\frac{2}{5}x-\\frac{7}{8}y+\\frac{1}{2}z = -5$",
     "answerLatex": "(5,12,15)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49419"
-  },
-  {
-    "id": "openstax:5bb7bc8fe95f311d-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u1",
-    "lessonId": "mpm2d-d2",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the complement of a $52^\\circ$ angle.",
-    "answerLatex": "\\text{38°}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81329"
   }
 ]

@@ -222,7 +222,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "The product of two consecutive integers is $240$. Find the integers.",
-    "answerLatex": "-15,-16 \\text{and} 15,16",
+    "answerLatex": "-15,-16 \\text{ and } 15,16",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
   },
   {
@@ -370,18 +370,6 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81402"
   },
   {
-    "id": "openstax:0a8f4bfeb3f1d522-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u5",
-    "lessonId": "mpm2d-d57",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "A soccer stadium holds 62,000 spectators. With a ticket price of \\$11, the average attendance has been 26,000. When the price dropped to \\$9, the average attendance rose to 31,000. Assuming that attendance is linearly related to ticket price, what ticket price would maximize revenue?",
-    "answerLatex": "\\text{\\$10.70}",
-    "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49337"
-  },
-  {
     "id": "openstax:9ad891435b4fe285-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u5",
@@ -389,7 +377,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Write each expression in terms of i and simplify if possible: $(-7-\\sqrt{-50})-(-32-\\sqrt{-18})$",
+    "promptLatex": "Write the expression in terms of i and simplify if possible: $(-7-\\sqrt{-50})-(-32-\\sqrt{-18})$",
     "answerLatex": "25-2\\sqrt{2}i",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81448"
   },
@@ -438,7 +426,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "The product of two consecutive integers is $420$. Find the integers.",
-    "answerLatex": "-21,-20 \\text{and} 20,21",
+    "answerLatex": "-21,-20 \\text{ and } 20,21",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
   },
   {
@@ -701,7 +689,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2+3x-4\\geq 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2+3x-4\\geq 0$",
     "answerLatex": "(-\\infty,-4]\\cup [1,\\infty)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -881,7 +869,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2-7x+10 < 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2-7x+10 < 0$",
     "answerLatex": "(2,5)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1049,7 +1037,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2+8x > -15$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2+8x > -15$",
     "answerLatex": "(-\\infty,-5)\\cup (-3,\\infty)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1217,7 +1205,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2-4x+2\\leq 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2-4x+2\\leq 0$",
     "answerLatex": "[2-\\sqrt{2},2+\\sqrt{2}]",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1349,7 +1337,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2-10x > -19$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2-10x > -19$",
     "answerLatex": "(-\\infty,5-\\sqrt{6})\\cup (5+\\sqrt{6},\\infty)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1493,7 +1481,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2+3x+5 > 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2+3x+5 > 0$",
     "answerLatex": "(-\\infty,\\infty)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1613,7 +1601,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2-6x+8 < 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2-6x+8 < 0$",
     "answerLatex": "(2,4)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1745,7 +1733,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $x^2-6x+4\\leq 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $x^2-6x+4\\leq 0$",
     "answerLatex": "[3-\\sqrt{5},3+\\sqrt{5}]",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1805,7 +1793,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Write each expression in terms of i and simplify if possible: $\\sqrt{-75}+\\sqrt{-48}$",
+    "promptLatex": "Write the expression in terms of i and simplify if possible: $\\sqrt{-75}+\\sqrt{-48}$",
     "answerLatex": "9\\sqrt{3}i",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81448"
   },
@@ -1877,7 +1865,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality algebraically and write any solution in interval notation: $2x^2+x-10 > 0$",
+    "promptLatex": "Solve the inequality algebraically and write any solution in interval notation: $2x^2+x-10 > 0$",
     "answerLatex": "(-\\infty,-\\frac{5}{2})\\cup (2,\\infty)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81406"
   },
@@ -1937,7 +1925,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Write each expression in terms of i and simplify if possible: $\\sqrt{-50}+\\sqrt{-18}$",
+    "promptLatex": "Write the expression in terms of i and simplify if possible: $\\sqrt{-50}+\\sqrt{-18}$",
     "answerLatex": "8\\sqrt{2}i",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81448"
   },
@@ -2000,18 +1988,6 @@
     "promptLatex": "Multiply using the Product of Complex Conjugates Pattern: $(9-2i)(9+2i)$",
     "answerLatex": "85",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81448"
-  },
-  {
-    "id": "openstax:6f2d644a0a6d8d44-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u5",
-    "lessonId": "mpm2d-e13",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve ${\\sin }^2\\theta = 2 \\cos \\theta +2,0\\leq \\theta \\leq 2\\pi$ [Hint: Make a substitution to express the equation only in terms of cosine.]",
-    "answerLatex": "\\cos \\theta = -1,\\theta = \\pi",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
   {
     "id": "openstax:09470f7fb85f7cbb-mpm2d",
@@ -2134,18 +2110,6 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81448"
   },
   {
-    "id": "openstax:4b89e65bed3a5d91-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u5",
-    "lessonId": "mpm2d-e13",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the quadratic equation $2 {\\cos }^2\\theta +\\cos \\theta = 0$",
-    "answerLatex": "\\frac{\\pi }{2},\\frac{2\\pi }{3},\\frac{4\\pi }{3},\\frac{3\\pi }{2}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
-  },
-  {
     "id": "openstax:1aa7c46960e95b4f-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u5",
@@ -2153,7 +2117,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $\\frac{2}{5}a^2+3 = 11$",
+    "promptLatex": "Solve the quadratic equation: $\\frac{2}{5}a^2+3 = 11$",
     "answerLatex": "a = \\pm 2\\sqrt{5}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2261,7 +2225,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: ${(r-\\frac{1}{2})}^2 = \\frac{3}{4}$",
+    "promptLatex": "Solve the quadratic equation: ${(r-\\frac{1}{2})}^2 = \\frac{3}{4}$",
     "answerLatex": "r = \\frac{1}{2}\\pm \\frac{\\sqrt{3}}{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2333,7 +2297,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $a^2 = 49$",
+    "promptLatex": "Solve the quadratic equation: $a^2 = 49$",
     "answerLatex": "a = \\pm 7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2369,7 +2333,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: ${(a-7)}^2+5 = 55$",
+    "promptLatex": "Solve the quadratic equation: ${(a-7)}^2+5 = 55$",
     "answerLatex": "a = 7\\pm 5\\sqrt{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2453,7 +2417,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $r^2-24 = 0$",
+    "promptLatex": "Solve the quadratic equation: $r^2-24 = 0$",
     "answerLatex": "r = \\pm 2\\sqrt{6}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2489,7 +2453,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: ${(5c+1)}^2 = -27$",
+    "promptLatex": "Solve the quadratic equation: ${(5c+1)}^2 = -27$",
     "answerLatex": "\\text{no real solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2573,7 +2537,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $u^2-300 = 0$",
+    "promptLatex": "Solve the quadratic equation: $u^2-300 = 0$",
     "answerLatex": "u = \\pm 10\\sqrt{3}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2609,7 +2573,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $m^2-4m+4 = 8$",
+    "promptLatex": "Solve the quadratic equation: $m^2-4m+4 = 8$",
     "answerLatex": "m = 2\\pm 2\\sqrt{2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2681,7 +2645,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $4m^2 = 36$",
+    "promptLatex": "Solve the quadratic equation: $4m^2 = 36$",
     "answerLatex": "m = \\pm 3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2705,7 +2669,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $25x^2-30x+9 = 36$",
+    "promptLatex": "Solve the quadratic equation: $25x^2-30x+9 = 36$",
     "answerLatex": "x = -\\frac{3}{5},x = \\frac{9}{5}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2753,7 +2717,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $x^2+20 = 0$",
+    "promptLatex": "Solve the quadratic equation: $x^2+20 = 0$",
     "answerLatex": "\\text{no real solution}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },
@@ -2825,7 +2789,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following quadratic equations: $7p^2+10 = 26$",
+    "promptLatex": "Solve the quadratic equation: $7p^2+10 = 26$",
     "answerLatex": "p = \\pm \\frac{4\\sqrt{7}}{7}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82555"
   },

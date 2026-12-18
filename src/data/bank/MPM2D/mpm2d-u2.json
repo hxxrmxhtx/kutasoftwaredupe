@@ -31,7 +31,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 8 \\text{and} y = -6$ are parallel.",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 8 \\text{ and } y = -6$ are parallel.",
     "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -67,7 +67,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $2x+5y = 5 \\text{and} y = -\\frac{2}{5}x-4$ are parallel.",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $2x+5y = 5 \\text{ and } y = -\\frac{2}{5}x-4$ are parallel.",
     "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -103,7 +103,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 1 \\text{and} y = -5$ are parallel.",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $y = 1 \\text{ and } y = -5$ are parallel.",
     "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },
@@ -139,7 +139,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Use slopes and y-intercepts to determine if the lines $4x-3y = 6 \\text{and} y = \\frac{4}{3}x-1$ are parallel.",
+    "promptLatex": "Use slopes and y-intercepts to determine if the lines $4x-3y = 6 \\text{ and } y = \\frac{4}{3}x-1$ are parallel.",
     "answerLatex": "\\text{parallel}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82485"
   },

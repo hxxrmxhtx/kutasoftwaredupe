@@ -859,7 +859,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression. Do not evaluate: ${\\cos }^2(32^\\circ){\\tan }^2(32^\\circ)$",
+    "promptLatex": "Simplify the expression. Do not evaluate: ${\\cos }^2(32^\\circ){\\tan }^2(32^\\circ)$",
     "answerLatex": "\\frac{1-\\cos ({64}^{\\circ })}{2}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51292"
   },
@@ -1111,7 +1111,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the trigonometric equations on the interval 0≤θ<2π: $2 \\sin \\theta -1 = 0$",
+    "promptLatex": "Solve the trigonometric equation on the interval 0≤θ<2π: $2 \\sin \\theta -1 = 0$",
     "answerLatex": "\\{\\frac{\\pi }{6},\\frac{5\\pi }{6}\\}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1171,7 +1171,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Reduce the equations to powers of one, and then check the answer graphically: ${\\sin }^2x{ \\cos }^2x$",
+    "promptLatex": "Reduce the equation to powers of one, and then check the answer graphically: ${\\sin }^2x{ \\cos }^2x$",
     "answerLatex": "\\frac{1-\\cos (4x)}{8}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
@@ -1195,7 +1195,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the trigonometric equations on the interval 0≤θ<2π: $2{\\tan }^2\\theta = 2$",
+    "promptLatex": "Solve the trigonometric equation on the interval 0≤θ<2π: $2{\\tan }^2\\theta = 2$",
     "answerLatex": "\\{\\frac{\\pi }{4},\\frac{3\\pi }{4},\\frac{5\\pi }{4},\\frac{7\\pi }{4}\\}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1231,7 +1231,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression. Do not evaluate: $2{\\cos }^2(37^\\circ)-1$",
+    "promptLatex": "Simplify the expression. Do not evaluate: $2{\\cos }^2(37^\\circ)-1$",
     "answerLatex": "\\cos (74^\\circ)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
@@ -1243,7 +1243,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Reduce the equations to powers of one, and then check the answer graphically: ${\\tan }^4x{ \\cos }^2x$",
+    "promptLatex": "Reduce the equation to powers of one, and then check the answer graphically: ${\\tan }^4x{ \\cos }^2x$",
     "answerLatex": "\\frac{3+\\cos (4x)-4\\cos (2x)}{4(\\cos (2x)+1)}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
@@ -1267,7 +1267,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the trigonometric equations on the interval 0≤θ<2π: $\\sqrt{3}\\text{cot} \\theta +1 = 0$",
+    "promptLatex": "Solve the trigonometric equation on the interval 0≤θ<2π: $\\sqrt{3}\\text{cot} \\theta +1 = 0$",
     "answerLatex": "\\{\\frac{2\\pi }{3},\\frac{5\\pi }{3}\\}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1303,7 +1303,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression. Do not evaluate: ${\\cos }^2(9x)-{\\sin }^2(9x)$",
+    "promptLatex": "Simplify the expression. Do not evaluate: ${\\cos }^2(9x)-{\\sin }^2(9x)$",
     "answerLatex": "\\cos (18x)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
@@ -1315,7 +1315,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Reduce the equations to powers of one, and then check the answer graphically: ${\\cos }^2(2x)\\sin x$",
+    "promptLatex": "Reduce the equation to powers of one, and then check the answer graphically: ${\\cos }^2(2x)\\sin x$",
     "answerLatex": "\\frac{(1+\\cos (4x))\\sin x}{2}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
@@ -1327,7 +1327,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the trigonometric equations on the interval 0≤θ<2π: $2 \\cos \\theta \\sin \\theta = \\sin \\theta$",
+    "promptLatex": "Solve the trigonometric equation on the interval 0≤θ<2π: $2 \\cos \\theta \\sin \\theta = \\sin \\theta$",
     "answerLatex": "\\{0,\\pi,\\frac{\\pi }{3},\\frac{5\\pi }{3}\\}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1363,7 +1363,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression. Do not evaluate: $6 \\sin (5x) \\cos (5x)$",
+    "promptLatex": "Simplify the expression. Do not evaluate: $6 \\sin (5x) \\cos (5x)$",
     "answerLatex": "3\\sin (10x)",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },
@@ -1495,7 +1495,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Reduce the equations to powers of one, and then check the answer graphically: ${\\tan }^4x$",
+    "promptLatex": "Reduce the equation to powers of one, and then check the answer graphically: ${\\tan }^4x$",
     "answerLatex": "\\frac{3+\\cos (4x)-4\\cos (2x)}{3+\\cos (4x)+4\\cos (2x)}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51290"
   },

@@ -331,7 +331,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality and write the solution in interval notation: $|x-2| > 10$",
+    "promptLatex": "Solve the inequality and write the solution in interval notation: $|x-2| > 10$",
     "answerLatex": "(-\\infty,-8)\\cup (12,\\infty)",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49314"
   },
@@ -415,7 +415,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality and write the solution in interval notation: $|3x-4|\\leq 8$",
+    "promptLatex": "Solve the inequality and write the solution in interval notation: $|3x-4|\\leq 8$",
     "answerLatex": "[-\\frac{4}{3},4]",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49314"
   },
@@ -475,7 +475,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality and write the solution in interval notation: $|3x-5|\\geq 13$",
+    "promptLatex": "Solve the inequality and write the solution in interval notation: $|3x-5|\\geq 13$",
     "answerLatex": "(-\\infty,-\\frac{8}{3}]\\cup [6,\\infty)",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49314"
   },
@@ -523,7 +523,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each inequality and write the solution in interval notation: $|\\frac{3}{4}x-5|\\geq 7$",
+    "promptLatex": "Solve the inequality and write the solution in interval notation: $|\\frac{3}{4}x-5|\\geq 7$",
     "answerLatex": "(-\\infty,-\\frac{8}{3}]\\cup [16,\\infty)",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49314"
   },

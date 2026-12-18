@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import JSZip from "jszip";
 import { BANK_LESSONS, BANK_LOADERS } from "@/data/bank";
 import { LESSON_INDEX } from "@/data/curriculum";
+import { outOfScope } from "../scripts/lib/gradeRules";
 import { answerToMixed, mathErrors } from "@/lib/renderMath";
 import { DIFFICULTIES, KTCA_CATEGORIES, type MathProblem } from "@/lib/types";
 import { worksheetToDocx, type DocxWorksheet } from "@/lib/exportDocx";
@@ -31,6 +32,13 @@ describe("static problem banks", async () => {
           expect(p.answerLatex.trim().length, p.id).toBeGreaterThan(0);
           if (p.sourceType !== "procedural" && p.sourceType !== "teacher_custom") expect(p.attribution, p.id).toBeTruthy();
           expect(BANK_LESSONS[p.lessonId]).toBe(unitId);
+        }
+      });
+
+      it("items belong to their course and lesson", () => {
+        for (const p of items as MathProblem[]) {
+          const ref = LESSON_INDEX[p.lessonId];
+          expect(outOfScope({ course: ref.course.code, ...ref.lesson }, p.promptLatex, p.answerLatex), `${p.id}: ${p.promptLatex}`).toBeNull();
         }
       });
 
