@@ -245,6 +245,9 @@ describe("validation pipeline", () => {
 
   it("normalizes LaTeX and catches unsupported macros", () => {
     expect(normalizeLatex("\\dfrac{1}{2}\\quad \\lvert x\\rvert")).toBe("\\frac{1}{2}\\ |x|");
+    // A negative numerator moves out of the fraction only when it is a single term.
+    expect(normalizeLatex("\\frac{-3}{4}")).toBe("-\\frac{3}{4}");
+    expect(normalizeLatex("\\frac{-6+6}{8+4}")).toBe("\\frac{-6+6}{8+4}");
     expect(checkPrompt("Find $\\sum_{i=1}^n i$").problems[0]).toMatch(/\\sum/);
   });
 

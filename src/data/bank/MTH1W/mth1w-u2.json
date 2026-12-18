@@ -12,18 +12,6 @@
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg"
   },
   {
-    "id": "webwork:8584d3038aee626a-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u2",
-    "lessonId": "mth1w-d19",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "webwork",
-    "promptLatex": "Simplify $$\\ \\left(\\frac{49}{36}\\right)^{-1/2}$$. Your answer should be a reduced fraction.\n\n$$\\left(\\frac{49}{36}\\right)^{-1/2}$$",
-    "answerLatex": "\\frac{6}{7}",
-    "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/sw1_3_9a.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/sw1_3_9a.pg"
-  },
-  {
     "id": "webwork:c3455e158f7f0511",
     "course": "MTH1W",
     "unitId": "mth1w-u2",
@@ -34,30 +22,6 @@
     "promptLatex": "Find $x $ if $$\\ \\frac{(5.5)^x (5.5)^{7}}{(5.5)^{3}}=(5.5)^{4}$$",
     "answerLatex": "0",
     "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/nsc2s7p1.pg"
-  },
-  {
-    "id": "webwork:79b826256c6fe5f2-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u2",
-    "lessonId": "mth1w-d19",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "webwork",
-    "promptLatex": "Simplify $$\\ \\left(\\frac{81}{64}\\right)^{-1/2}$$. Your answer should be a reduced fraction.\n\n$$\\left(\\frac{81}{64}\\right)^{-1/2}$$",
-    "answerLatex": "\\frac{8}{9}",
-    "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/sw1_3_9a.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/sw1_3_9a.pg"
-  },
-  {
-    "id": "webwork:e7499aaf228b2660-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u2",
-    "lessonId": "mth1w-d18",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "webwork",
-    "promptLatex": "Simplify $$\\ \\left(-\\frac{216}{343}\\right)^{2/3}$$.\n\nYour answer should be a reduced fraction.\n\n$$\\left(-\\frac{216}{343}\\right)^{2/3}$$",
-    "answerLatex": "\\frac{36}{49}",
-    "attribution": "WeBWorK Open Problem Library, Rochester/setAlgebra02ExponentsRadicals/sw1_3_9b.pg, CC BY-NC-SA 3.0. https://github.com/openwebwork/webwork-open-problem-library/blob/main/OpenProblemLibrary/Rochester/setAlgebra02ExponentsRadicals/sw1_3_9b.pg"
   },
   {
     "id": "openstax:c58946cb326d0c09-mth1w",
@@ -103,7 +67,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $m^x\\cdot m^3$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $m^x\\cdot m^3$",
     "answerLatex": "m^{x+3}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81384"
   },
@@ -127,7 +91,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(x^2)}^4\\cdot {(x^3)}^2$",
+    "promptLatex": "Simplify the expression: ${(x^2)}^4\\cdot {(x^3)}^2$",
     "answerLatex": "x^{14}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -180,18 +144,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:b09f527d06d9e74e",
-    "course": "MTH1W",
-    "unitId": "mth1w-u2",
-    "lessonId": "mth1w-d18",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Evaluate the following derivatives: \n\n- $\\frac{d}{dx}(\\frac{e^{x^2}}{e^{5x}})$ \n\n- $\\frac{d}{dt}{(e^{2t})}^3$",
-    "answerLatex": "\\text{- } \\frac{d}{dx}(\\frac{e^{x^2}}{e^{5x}}) = e^{x^2-5x}(2x-5) \\text{ - } \\frac{d}{dt}{(e^{2t})}^3 = 6e^{6t}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53650"
-  },
-  {
     "id": "openstax:4d8b2022fba5cbe8",
     "course": "MTH1W",
     "unitId": "mth1w-u2",
@@ -223,7 +175,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $y^a\\cdot y^b$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $y^a\\cdot y^b$",
     "answerLatex": "y^{a+b}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81384"
   },
@@ -247,7 +199,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(a^2)}^6\\cdot {(a^3)}^8$",
+    "promptLatex": "Simplify the expression: ${(a^2)}^6\\cdot {(a^3)}^8$",
     "answerLatex": "a^{36}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -295,7 +247,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $\\frac{{(-10n^{-2})}^3{(4n^5)}^2}{{(2n^8)}^2}$",
+    "promptLatex": "Simplify the expression: $\\frac{{(-10n^{-2})}^3{(4n^5)}^2}{{(2n^8)}^2}$",
     "answerLatex": "-\\frac{4000}{n^{12}}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81384"
   },
@@ -343,7 +295,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $p^3\\cdot p^{10}$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $p^3\\cdot p^{10}$",
     "answerLatex": "p^{13}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -367,7 +319,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(-2a^3b^2)}^4$",
+    "promptLatex": "Simplify the expression: ${(-2a^3b^2)}^4$",
     "answerLatex": "16a^{12}b^8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -403,7 +355,7 @@
     "difficulty": "spicy",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression by applying several properties: ${(\\frac{3xy^3}{4x^4y^{-2}})}^2{(\\frac{6xy^4}{8x^3y^{-2}})}^{-1}$",
+    "promptLatex": "Simplify the expression by applying several properties: ${(\\frac{3xy^3}{4x^4y^{-2}})}^2{(\\frac{6xy^4}{8x^3y^{-2}})}^{-1}$",
     "answerLatex": "\\frac{3y^4}{4x^4}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -439,7 +391,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(2m^6)}^3$",
+    "promptLatex": "Simplify the expression: ${(2m^6)}^3$",
     "answerLatex": "8m^{18}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -475,7 +427,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $a\\cdot a^2\\cdot a^3$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $a\\cdot a^2\\cdot a^3$",
     "answerLatex": "a^6",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -499,7 +451,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(10p^4)}^3{(5p^6)}^2$",
+    "promptLatex": "Simplify the expression: ${(10p^4)}^3{(5p^6)}^2$",
     "answerLatex": "25000p^{24}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -559,7 +511,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(10x^2y)}^3$",
+    "promptLatex": "Simplify the expression: ${(10x^2y)}^3$",
     "answerLatex": "1000x^6y^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -595,7 +547,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $\\frac{a^6}{a}$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $\\frac{a^6}{a}$",
     "answerLatex": "a^5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -607,7 +559,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(\\frac{1}{2}x^2y^3)}^4{(4x^5y^3)}^2$",
+    "promptLatex": "Simplify the expression: ${(\\frac{1}{2}x^2y^3)}^4{(4x^5y^3)}^2$",
     "answerLatex": "x^{18}y^{18}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -667,7 +619,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Product Property for Exponents: $x^4\\cdot x^2$",
+    "promptLatex": "Simplify the expression using the Product Property for Exponents: $x^4\\cdot x^2$",
     "answerLatex": "x^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -679,7 +631,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(\\frac{2}{3}x^2y)}^3$",
+    "promptLatex": "Simplify the expression: ${(\\frac{2}{3}x^2y)}^3$",
     "answerLatex": "\\frac{8}{27}x^6y^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -715,7 +667,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $\\frac{1}{x^5}$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $\\frac{1}{x^5}$",
     "answerLatex": "\\frac{1}{x^5}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -727,7 +679,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(3m^2n)}^2{(2mn^5)}^4$",
+    "promptLatex": "Simplify the expression: ${(3m^2n)}^2{(2mn^5)}^4$",
     "answerLatex": "144m^8n^{22}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -787,7 +739,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Product Property for Exponents: $q^{27}\\cdot q^{15}$",
+    "promptLatex": "Simplify the expression using the Product Property for Exponents: $q^{27}\\cdot q^{15}$",
     "answerLatex": "q^{42}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -799,7 +751,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(8a^3)}^2{(2a)}^4$",
+    "promptLatex": "Simplify the expression: ${(8a^3)}^2{(2a)}^4$",
     "answerLatex": "1024a^{10}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -835,7 +787,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Power Property: $\\frac{q^4}{q^{20}}$",
+    "promptLatex": "Simplify the expression using the Power Property: $\\frac{q^4}{q^{20}}$",
     "answerLatex": "\\frac{1}{q^{16}}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -888,18 +840,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
   {
-    "id": "openstax:c9f319f7867ee1ac-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u2",
-    "lessonId": "mth1w-d19",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor $2{(5a-1)}^{\\frac{3}{4}}+7a{(5a-1)}^{-\\frac{1}{4}}$",
-    "answerLatex": "{(5a-1)}^{-\\frac{1}{4}}(17a-2)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
-  },
-  {
     "id": "openstax:8312ec10ea98a4a7",
     "course": "MTH1W",
     "unitId": "mth1w-u2",
@@ -907,7 +847,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Product Property for Exponents: $y\\cdot y^3\\cdot y^5$",
+    "promptLatex": "Simplify the expression using the Product Property for Exponents: $y\\cdot y^3\\cdot y^5$",
     "answerLatex": "y^9",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -1003,7 +943,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Product Property for Exponents: $c^5\\cdot c^{11}\\cdot c^2$",
+    "promptLatex": "Simplify the expression using the Product Property for Exponents: $c^5\\cdot c^{11}\\cdot c^2$",
     "answerLatex": "c^{18}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -1099,7 +1039,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Product Property for Exponents: $n^y\\cdot n^2$",
+    "promptLatex": "Simplify the expression using the Product Property for Exponents: $n^y\\cdot n^2$",
     "answerLatex": "n^{y+2}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -1195,7 +1135,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the Product Property for Exponents: $x^p\\cdot x^q$",
+    "promptLatex": "Simplify the expression using the Product Property for Exponents: $x^p\\cdot x^q$",
     "answerLatex": "x^{p+q}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82504"
   },
@@ -1315,7 +1255,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(5^3)}^2$",
+    "promptLatex": "Simplify the expression: ${(5^3)}^2$",
     "answerLatex": "5^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1327,7 +1267,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $5^{-2}$",
+    "promptLatex": "Simplify the expression: $5^{-2}$",
     "answerLatex": "\\frac{1}{25}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1411,7 +1351,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(3^r)}^s$",
+    "promptLatex": "Simplify the expression: ${(3^r)}^s$",
     "answerLatex": "3^{rs}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1423,7 +1363,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $y^0$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $y^0$",
     "answerLatex": "1",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -1495,7 +1435,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $8.3 \\times {10}^2$",
+    "promptLatex": "Convert the number to decimal form: $8.3 \\times {10}^2$",
     "answerLatex": "830",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1507,7 +1447,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(-5y)}^3$",
+    "promptLatex": "Simplify the expression: ${(-5y)}^3$",
     "answerLatex": "-125y^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1519,7 +1459,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression using the properties for exponents: $12a^0-15b^0$",
+    "promptLatex": "Simplify the expression using the properties for exponents: $12a^0-15b^0$",
     "answerLatex": "-3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -1591,7 +1531,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $1.6 \\times {10}^{10}$",
+    "promptLatex": "Convert the number to decimal form: $1.6 \\times {10}^{10}$",
     "answerLatex": "16,000,000,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1603,7 +1543,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(10xyz)}^3$",
+    "promptLatex": "Simplify the expression: ${(10xyz)}^3$",
     "answerLatex": "1000x^3y^3z^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1615,7 +1555,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(-10)}^{-3}$",
+    "promptLatex": "Simplify the expression: ${(-10)}^{-3}$",
     "answerLatex": "-\\frac{1}{1000}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -1651,7 +1591,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(87x^{15}y^3z^{22})}^0$",
+    "promptLatex": "Simplify the expression: ${(87x^{15}y^3z^{22})}^0$",
     "answerLatex": "1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1675,7 +1615,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $3.8 \\times {10}^{-2}$",
+    "promptLatex": "Convert the number to decimal form: $3.8 \\times {10}^{-2}$",
     "answerLatex": "0.038",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1687,7 +1627,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(4a^3b^2)}^3$",
+    "promptLatex": "Simplify the expression: ${(4a^3b^2)}^3$",
     "answerLatex": "64a^9b^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1699,7 +1639,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(8n)}^{-1}$",
+    "promptLatex": "Simplify the expression: ${(8n)}^{-1}$",
     "answerLatex": "\\frac{1}{8n}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -1735,7 +1675,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $q^{-4}\\cdot q^{-5}$",
+    "promptLatex": "Simplify the expression: $q^{-4}\\cdot q^{-5}$",
     "answerLatex": "\\frac{1}{q^9}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1759,7 +1699,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $1.93 \\times {10}^{-5}$",
+    "promptLatex": "Convert the number to decimal form: $1.93 \\times {10}^{-5}$",
     "answerLatex": "0.0000193",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1771,7 +1711,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(2q^3)}^4{(3q)}^2$",
+    "promptLatex": "Simplify the expression: ${(2q^3)}^4{(3q)}^2$",
     "answerLatex": "144q^{14}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1783,7 +1723,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${10}^{-3}$",
+    "promptLatex": "Simplify the expression: ${10}^{-3}$",
     "answerLatex": "\\frac{1}{1000}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -1843,7 +1783,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(\\frac{2}{5}m^2n)}^3$",
+    "promptLatex": "Simplify the expression: ${(\\frac{2}{5}m^2n)}^3$",
     "answerLatex": "\\frac{8}{125}m^6n^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1903,7 +1843,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: ${(-\\frac{2}{5})}^3$",
+    "promptLatex": "Simplify the expression: ${(-\\frac{2}{5})}^3$",
     "answerLatex": "-\\frac{8}{125}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1915,7 +1855,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression by applying several properties: ${(x^2y)}^2{(3xy^5)}^3$",
+    "promptLatex": "Simplify the expression by applying several properties: ${(x^2y)}^2{(3xy^5)}^3$",
     "answerLatex": "27x^7y^{17}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -1987,7 +1927,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $1.5 \\times {10}^{10}$",
+    "promptLatex": "Convert the number to decimal form: $1.5 \\times {10}^{10}$",
     "answerLatex": "15,000,000,000",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1999,7 +1939,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each number to decimal form: $5.5 \\times {10}^{-1}$",
+    "promptLatex": "Convert the number to decimal form: $5.5 \\times {10}^{-1}$",
     "answerLatex": "0.55",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   }

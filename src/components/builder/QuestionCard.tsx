@@ -98,7 +98,8 @@ export function QuestionCard(props: Props) {
                 <button
                   type="button"
                   className="rounded bg-indigo-600 px-4 py-1.5 text-sm font-medium text-white disabled:opacity-50"
-                  disabled={!prompt.trim() || !answer.trim()}
+                  disabled={!prompt.trim() || !answer.trim() || Boolean(promptError || answerError)}
+                  title={promptError || answerError ? "Fix the math in red first, or it will print as code" : undefined}
                   onClick={() => {
                     props.onSave(prompt, answer);
                     setEditing(false);

@@ -223,7 +223,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite each expression such that the argument x is positive: $\\cot (-x)\\cos (-x)+\\sin (-x)$",
+    "promptLatex": "Rewrite the expression such that the argument x is positive: $\\cot (-x)\\cos (-x)+\\sin (-x)$",
     "answerLatex": "-\\cot x\\cos x-\\sin x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49389"
   },

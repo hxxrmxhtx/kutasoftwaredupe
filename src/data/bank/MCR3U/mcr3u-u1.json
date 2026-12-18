@@ -739,7 +739,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the expressions, given functions f,g, and h:: $f(\\frac{7}{3})-h(-2)$",
+    "promptLatex": "Evaluate the expression, given functions f,g, and h:: $f(\\frac{7}{3})-h(-2)$",
     "answerLatex": "20",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51261"
   },
@@ -1654,17 +1654,5 @@
     "promptLatex": "Find the inverse of the functions with a,b,c positive real numbers: $f(x) = \\sqrt[3]{ax+b}$",
     "answerLatex": "f^{-1}(x) = \\frac{x^3-b}{a}",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49352"
-  },
-  {
-    "id": "openstax:02a4d10ab89fa176",
-    "course": "MCR3U",
-    "unitId": "mcr3u-u1",
-    "lessonId": "mcr3u-d7",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the derivative of $g(x) = \\sqrt[5]{x}$ by applying the inverse function theorem.",
-    "answerLatex": "g(x) = \\frac{1}{5}x^{-4/5}",
-    "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53584"
   }
 ]

@@ -367,7 +367,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "The ages of the four students in Ben’s carpool are $25,18,21,\\text{and} 22$ Find the mean age of the students.",
+    "promptLatex": "The ages of the four students in Ben’s carpool are $25,18,21,\\text{ and } 22$ Find the mean age of the students.",
     "answerLatex": "\\text{21.5 years}",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81302"
   },
@@ -523,7 +523,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Yen counted the number of emails she received last week. The numbers were $4,9,15,12,10,12,\\text{and} 8$ Find the mean number of emails.",
+    "promptLatex": "Yen counted the number of emails she received last week. The numbers were $4,9,15,12,10,12,\\text{ and } 8$ Find the mean number of emails.",
     "answerLatex": "10",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81302"
   },
@@ -1483,7 +1483,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Brian is teaching a swim class for $6$ three-year olds. Their ages, in months, are $38,41,45,36,40,\\text{and} 42$ Find the median age.",
+    "promptLatex": "Brian is teaching a swim class for $6$ three-year olds. Their ages, in months, are $38,41,45,36,40,\\text{ and } 42$ Find the median age.",
     "answerLatex": "\\text{40.5 months}",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81302"
   },
@@ -1579,7 +1579,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "The number of clients at Miranda’s beauty salon each weekday last week were $18,7,12,16, \\text{and} 20$ Find the median number of clients.",
+    "promptLatex": "The number of clients at Miranda’s beauty salon each weekday last week were $18,7,12,16, \\text{ and } 20$ Find the median number of clients.",
     "answerLatex": "\\text{16 clients}",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81304"
   },

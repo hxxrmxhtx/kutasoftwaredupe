@@ -355,7 +355,7 @@ export const e9 = lessonGen("mpm2d-e9", "A", {
   spicy: [
     (rng) => {
       const n = rng.int(2, 9);
-      return { ktca: "T", promptLatex: `On the sideways parabola $x = y^2$, find the points where $x = ${n * n}$. Is $x = y^2$ a function of $x$?`, answerLatex: `${P(n * n, n)}, \\ ${P(n * n, -n)}; \\ \\text{no}`, check: eq(`${n}^2`, `${n * n}`) };
+      return { ktca: "T", promptLatex: `On the sideways parabola $x = y^2$, find the points where $x = ${n * n}$. Does $x = y^2$ define $y$ as a function of $x$?`, answerLatex: `${P(n * n, n)}, \\ ${P(n * n, -n)}; \\ \\text{no}`, check: eq(`${n}^2`, `${n * n}`) };
     },
     (rng) => {
       const a = rng.nonZero(-3, 3), h = rng.int(-5, 5), k = rng.int(-5, 5), x = h + rng.nonZero(-4, 4), y = a * Math.abs(x - h) + k;

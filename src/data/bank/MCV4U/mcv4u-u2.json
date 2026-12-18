@@ -175,7 +175,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate each limit using algebraic techniques: $\\lim_{h\\to 0}(\\frac{\\sqrt{h^2+25}-5}{h^2})$",
+    "promptLatex": "Evaluate the limit using algebraic techniques: $\\lim_{h\\to 0}(\\frac{\\sqrt{h^2+25}-5}{h^2})$",
     "answerLatex": "-\\frac{1}{50}",
     "attribution": "Precalculus 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/precalculus-2e/pages/m49455"
   },
@@ -428,7 +428,7 @@
     "ktca": "K",
     "sourceType": "openstax",
     "promptLatex": "Use implicit differentiation to find dydx: $x^3y+xy^3 = -8$",
-    "answerLatex": "\\frac{dy}{dx} = -\\frac{3x^2y-y^3}{x^3+3xy^2}",
+    "answerLatex": "\\frac{dy}{dx} = \\frac{-3x^2y-y^3}{x^3+3xy^2}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53585"
   },
   {

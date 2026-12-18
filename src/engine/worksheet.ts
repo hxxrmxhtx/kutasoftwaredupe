@@ -97,9 +97,11 @@ export function planSlots(config: ModeConfig): Slot[] {
       break;
     case "custom": {
       const allowed = KTCA_CATEGORIES.filter((k) => config.customKtca[k]);
+      // Every category switched off means no questions, not "anything goes".
+      if (!allowed.length) break;
       for (const d of DIFFICULTIES) {
         for (let i = 0; i < config.customCounts[d]; i++) {
-          slots.push({ section: "all", difficulty: d, allowedKtca: allowed.length ? allowed : undefined });
+          slots.push({ section: "all", difficulty: d, allowedKtca: allowed });
         }
       }
       break;
@@ -179,7 +181,7 @@ export function buildWorksheet(
       const problem = generateProblem({ ...request, seed: Math.floor(rng.next() * 2 ** 31), avoid });
       if (problem) {
         avoid.add(problem.id);
-        avoid.add(problem.id.replace(/:C$/, ""));
+        avoid.add(problem.id.replace(/:C$|:as-[KTCA]$/, ""));
         avoid.add(problem.promptLatex);
         avoid.add(skeletonKey(problem.promptLatex));
         items.push({ uid: newUid(), section: slot.section, problem, locked: false, edited: false, request });

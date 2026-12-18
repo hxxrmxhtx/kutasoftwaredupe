@@ -331,7 +331,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Caitlin invested \\$8,200 in an $\\text{18-month}$ certificate of deposit paying $2.7\\%$ interest. How much interest did she earn form this investment?",
+    "promptLatex": "Caitlin invested \\$8,200 in an $\\text{18-month}$ certificate of deposit paying $2.7\\%$ interest. How much interest did she earn from this investment?",
     "answerLatex": "\\text{\\$332.10}",
     "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81308"
   },

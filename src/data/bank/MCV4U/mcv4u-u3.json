@@ -427,7 +427,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 3}\\frac{x^2-9}{x-3}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 3}\\frac{x^2-9}{x-3}$",
     "answerLatex": "6",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -463,7 +463,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{{(1+x)}^{-2}-1}{x}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{{(1+x)}^{-2}-1}{x}$",
     "answerLatex": "-2",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -499,7 +499,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{{(1+x)}^n-1}{x}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{{(1+x)}^n-1}{x}$",
     "answerLatex": "n",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -535,7 +535,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{e^x-x-1}{x^2}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{e^x-x-1}{x^2}$",
     "answerLatex": "\\frac{1}{2}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -571,7 +571,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 1}\\frac{\\sqrt{x}-\\sqrt[3]{x}}{x-1}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 1}\\frac{\\sqrt{x}-\\sqrt[3]{x}}{x-1}$",
     "answerLatex": "\\frac{1}{6}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -595,7 +595,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{1+1/x}{1-1/x}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{1+1/x}{1-1/x}$",
     "answerLatex": "-1",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -619,7 +619,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0^+}x^{1/x}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0^+}x^{1/x}$",
     "answerLatex": "0",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -655,7 +655,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to \\pi }\\frac{x-\\pi }{\\sin x}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to \\pi }\\frac{x-\\pi }{\\sin x}$",
     "answerLatex": "-1",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   },
@@ -679,7 +679,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the limits with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{\\sin x-\\tan x}{x^3}$",
+    "promptLatex": "Evaluate the limit with either L’Hôpital’s rule or previously learned methods: $\\lim_{x\\to 0}\\frac{\\sin x-\\tan x}{x^3}$",
     "answerLatex": "-\\frac{1}{2}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53619"
   }

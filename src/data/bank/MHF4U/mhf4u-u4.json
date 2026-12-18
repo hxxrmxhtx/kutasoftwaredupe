@@ -163,7 +163,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Rewrite each expression such that the argument x is positive: $\\cot (-x)\\cos (-x)+\\sin (-x)$",
+    "promptLatex": "Rewrite the expression such that the argument x is positive: $\\cot (-x)\\cos (-x)+\\sin (-x)$",
     "answerLatex": "-\\cot x\\cos x-\\sin x",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49389"
   },
@@ -175,7 +175,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate ${\\tan }^{-1}(\\tan (\\frac{\\pi }{8})) \\text{and} {\\tan }^{-1}(\\tan (\\frac{11\\pi }{9}))$",
+    "promptLatex": "Evaluate ${\\tan }^{-1}(\\tan (\\frac{\\pi }{8})) \\text{ and } {\\tan }^{-1}(\\tan (\\frac{11\\pi }{9}))$",
     "answerLatex": "\\frac{\\pi }{8};\\frac{2\\pi }{9}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49390"
   },
@@ -547,7 +547,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the expressions: ${\\tan }^{-1}(\\sqrt{3})$",
+    "promptLatex": "Evaluate the expression: ${\\tan }^{-1}(\\sqrt{3})$",
     "answerLatex": "\\frac{\\pi }{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49390"
   },
@@ -571,7 +571,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the expressions: ${\\sin }^{-1}(-\\frac{1}{2})$",
+    "promptLatex": "Evaluate the expression: ${\\sin }^{-1}(-\\frac{1}{2})$",
     "answerLatex": "-\\frac{\\pi }{6}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49390"
   },
@@ -667,7 +667,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the expressions: ${\\cos }^{-1}(-\\frac{\\sqrt{2}}{2})$",
+    "promptLatex": "Evaluate the expression: ${\\cos }^{-1}(-\\frac{\\sqrt{2}}{2})$",
     "answerLatex": "\\frac{3\\pi }{4}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49390"
   },
@@ -763,7 +763,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Evaluate the expressions: ${\\tan }^{-1}(-\\sqrt{3})$",
+    "promptLatex": "Evaluate the expression: ${\\tan }^{-1}(-\\sqrt{3})$",
     "answerLatex": "-\\frac{\\pi }{3}",
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m49390"
   },
@@ -1639,7 +1639,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in degrees to radians. Write the answer as a multiple of π: $240^\\circ$",
+    "promptLatex": "Convert the angle in degrees to radians. Write the answer as a multiple of π: $240^\\circ$",
     "answerLatex": "\\frac{4\\pi }{3} \\text{rad}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1651,7 +1651,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in degrees to radians. Write the answer as a multiple of π: $-60^\\circ$",
+    "promptLatex": "Convert the angle in degrees to radians. Write the answer as a multiple of π: $-60^\\circ$",
     "answerLatex": "-\\frac{\\pi }{3}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1663,7 +1663,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in degrees to radians. Write the answer as a multiple of π: $330^\\circ$",
+    "promptLatex": "Convert the angle in degrees to radians. Write the answer as a multiple of π: $330^\\circ$",
     "answerLatex": "\\frac{11\\pi }{6} \\text{rad}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1675,7 +1675,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in radians to degrees: $\\frac{7\\pi }{6} \\text{rad}$",
+    "promptLatex": "Convert the angle in radians to degrees: $\\frac{7\\pi }{6} \\text{rad}$",
     "answerLatex": "210^\\circ",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1687,7 +1687,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in radians to degrees: $-3\\pi \\text{rad}$",
+    "promptLatex": "Convert the angle in radians to degrees: $-3\\pi \\text{rad}$",
     "answerLatex": "-540^\\circ",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1699,7 +1699,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in radians to degrees: $\\cos (\\frac{4\\pi }{3})$",
+    "promptLatex": "Convert the angle in radians to degrees: $\\cos (\\frac{4\\pi }{3})$",
     "answerLatex": "-0.5",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1711,7 +1711,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in radians to degrees: $\\sin (-\\frac{3\\pi }{4})$",
+    "promptLatex": "Convert the angle in radians to degrees: $\\sin (-\\frac{3\\pi }{4})$",
     "answerLatex": "-\\frac{\\sqrt{2}}{2}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   },
@@ -1723,7 +1723,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Convert each angle in radians to degrees: $\\sin (\\frac{\\pi }{12})$",
+    "promptLatex": "Convert the angle in radians to degrees: $\\sin (\\frac{\\pi }{12})$",
     "answerLatex": "\\frac{\\sqrt{3}-1}{2\\sqrt{2}}",
     "attribution": "Calculus Volume 1, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/calculus-volume-1/pages/m53479"
   }

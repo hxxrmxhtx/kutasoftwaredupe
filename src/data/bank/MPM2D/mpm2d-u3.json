@@ -214,18 +214,6 @@
     "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
   },
   {
-    "id": "openstax:c9f319f7867ee1ac-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d34",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor $2{(5a-1)}^{\\frac{3}{4}}+7a{(5a-1)}^{-\\frac{1}{4}}$",
-    "answerLatex": "{(5a-1)}^{-\\frac{1}{4}}(17a-2)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
-  },
-  {
     "id": "openstax:3094ebc0cf6cf57f-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u3",
@@ -430,18 +418,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82529"
   },
   {
-    "id": "openstax:3ab2db33e375fd63-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d34",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor the polynomials: $3c{(2c+3)}^{-\\frac{1}{4}}-5{(2c+3)}^{\\frac{3}{4}}$",
-    "answerLatex": "{(2c+3)}^{-\\frac{1}{4}}(-7c-15)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
-  },
-  {
     "id": "openstax:63c6eb6eb6af93b4-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u3",
@@ -557,7 +533,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(b+\\frac{6}{7})(b-\\frac{6}{7})$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(b+\\frac{6}{7})(b-\\frac{6}{7})$",
     "answerLatex": "b^2-\\frac{36}{49}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -581,7 +557,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bxy+cy2. If the trinomial cannot be factored, answer “Prime.”: $x^2-2xy-80y^2$",
+    "promptLatex": "Factor the trinomial of the form x2+bxy+cy2. If the trinomial cannot be factored, answer “Prime.”: $x^2-2xy-80y^2$",
     "answerLatex": "(x+8y)(x-10y)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -634,18 +610,6 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81385"
   },
   {
-    "id": "openstax:97b692ad6094dc1a-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d34",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor the polynomials: $14x{(x+2)}^{-\\frac{2}{5}}+5{(x+2)}^{\\frac{3}{5}}$",
-    "answerLatex": "{(x+2)}^{-\\frac{2}{5}}(19x+10)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
-  },
-  {
     "id": "openstax:6a91610fbcb9a425-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u3",
@@ -689,7 +653,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2+4x+3$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2+4x+3$",
     "answerLatex": "(x+1)(x+3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -761,7 +725,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(p+\\frac{4}{5}q)(p-\\frac{4}{5}q)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(p+\\frac{4}{5}q)(p-\\frac{4}{5}q)$",
     "answerLatex": "p^2-\\frac{16}{25}q^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -785,7 +749,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bxy+cy2. If the trinomial cannot be factored, answer “Prime.”: $x^2-3xy-14y^2$",
+    "promptLatex": "Factor the trinomial of the form x2+bxy+cy2. If the trinomial cannot be factored, answer “Prime.”: $x^2-3xy-14y^2$",
     "answerLatex": "\\text{prime}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -833,21 +797,9 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find each product: $(x^2+8y)(8x-y^2)$",
+    "promptLatex": "Find the product: $(x^2+8y)(8x-y^2)$",
     "answerLatex": "8x^3-x^2y^2+64xy-8y^3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81385"
-  },
-  {
-    "id": "openstax:102c01f8bec17b83-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d34",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor the polynomials: $5z{(2z-9)}^{-\\frac{3}{2}}+11{(2z-9)}^{-\\frac{1}{2}}$",
-    "answerLatex": "{(2z-9)}^{-\\frac{3}{2}}(27z-99)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51247"
   },
   {
     "id": "openstax:8dca8e803bc4a9e3-mpm2d",
@@ -893,7 +845,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2-8x+12$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2-8x+12$",
     "answerLatex": "(x-2)(x-6)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -953,7 +905,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(rs-\\frac{2}{7})(rs+\\frac{2}{7})$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(rs-\\frac{2}{7})(rs+\\frac{2}{7})$",
     "answerLatex": "r^2s^2-\\frac{4}{49}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -1061,7 +1013,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2-8x+7$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2-8x+7$",
     "answerLatex": "(x-1)(x-7)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -1121,7 +1073,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(6m^3-4n^5)(6m^3+4n^5)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(6m^3-4n^5)(6m^3+4n^5)$",
     "answerLatex": "36m^6-16n^{10}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -1169,7 +1121,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2+12xy+35y^2$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2+12xy+35y^2$",
     "answerLatex": "(x+5y)(x+7y)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
   },
@@ -1229,7 +1181,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2-x-12$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2-x-12$",
     "answerLatex": "(x-4)(x+3)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -1289,7 +1241,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(15m^2-8n^4)(15m^2+8n^4)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(15m^2-8n^4)(15m^2+8n^4)$",
     "answerLatex": "225m^4-64n^8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -1328,18 +1280,6 @@
     "promptLatex": "Factor: $36a^2-84ab+49b^2$",
     "answerLatex": "{(6a-7b)}^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82530"
-  },
-  {
-    "id": "openstax:af15cf65a1849476-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d30",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve $x^2-16x = -16$ by completing the square.",
-    "answerLatex": "x = 8\\pm 4\\sqrt{3}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82556"
   },
   {
     "id": "openstax:b8705cc36124afeb-mpm2d",
@@ -1397,7 +1337,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2+x+5$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2+x+5$",
     "answerLatex": "\\text{prime}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -1457,7 +1397,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(y+\\frac{2}{5})(y-\\frac{2}{5})$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(y+\\frac{2}{5})(y-\\frac{2}{5})$",
     "answerLatex": "y^2-\\frac{4}{25}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1553,7 +1493,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $8-6x+x^2$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $8-6x+x^2$",
     "answerLatex": "(x-4)(x-2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -1613,7 +1553,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(5p^4-4q^3)(5p^4+4q^3)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(5p^4-4q^3)(5p^4+4q^3)$",
     "answerLatex": "25p^8-16q^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1628,18 +1568,6 @@
     "promptLatex": "Factor the greatest common factor from each polynomial: $12xy^2+18x^2y^2-30y^3$",
     "answerLatex": "6y^2(2x+3x^2-5y)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82564"
-  },
-  {
-    "id": "openstax:e6d94fe9581553d2-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d32",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve $2m^2+16m-8 = 0$ by completing the square.",
-    "answerLatex": "m = -4\\pm 2\\sqrt{5}",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82556"
   },
   {
     "id": "openstax:d6f644aadc3e4856-mpm2d",
@@ -1709,7 +1637,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each trinomial of the form x2+bx+c: $x^2-12-11x$",
+    "promptLatex": "Factor the trinomial of the form x2+bx+c: $x^2-12-11x$",
     "answerLatex": "(x-12)(x+1)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -1769,7 +1697,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find each product: $(a^2+4b)(4a-b^2)$",
+    "promptLatex": "Find the product: $(a^2+4b)(4a-b^2)$",
     "answerLatex": "4a^3-a^2b^2+16ab-4b^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -1784,18 +1712,6 @@
     "promptLatex": "Factor by grouping: $b^2+5b-4b-20$",
     "answerLatex": "(b-4)(b+5)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82564"
-  },
-  {
-    "id": "openstax:39251ebbb5f5bb01-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d32",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve $4n^2-24n-56 = 8$ by completing the square.",
-    "answerLatex": "n = -2,8",
-    "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82556"
   },
   {
     "id": "openstax:e91be58db5b40ec3-mpm2d",
@@ -1865,7 +1781,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor each expression: $x^2-14x-32$",
+    "promptLatex": "Factor the expression: $x^2-14x-32$",
     "answerLatex": "(x+2)(x-16)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82566"
   },
@@ -2324,18 +2240,6 @@
     "promptLatex": "Factor completely: $7b^2+7b-42$",
     "answerLatex": "7(b+3)(b-2)",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82529"
-  },
-  {
-    "id": "openstax:779702b67b64c0c0-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d30",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve by completing the square: $x^2+4x = 5$",
-    "answerLatex": "x = -5,x = 1",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81401"
   },
   {
     "id": "openstax:98e7c292dfb7f3dd-mpm2d",
@@ -2866,18 +2770,6 @@
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81387"
   },
   {
-    "id": "openstax:42ffba5cb7b719b6-mpm2d",
-    "course": "MPM2D",
-    "unitId": "mpm2d-u3",
-    "lessonId": "mpm2d-d34",
-    "difficulty": "medium",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Factor the polynomial: $3p{(p+3)}^{\\frac{1}{3}}-8{(p+3)}^{\\frac{4}{3}}$",
-    "answerLatex": "{(p+3)}^{\\frac{1}{3}}(-5p-24)",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51248"
-  },
-  {
     "id": "openstax:9251b33ed0ace6a1-mpm2d",
     "course": "MPM2D",
     "unitId": "mpm2d-u3",
@@ -3053,7 +2945,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor: $-7a^3+21a^2-14a$",
+    "promptLatex": "Factor out the greatest common factor: $-7a^3+21a^2-14a$",
     "answerLatex": "-7a(a^2-3a+2)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81437"
   },
@@ -3089,7 +2981,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(c-5)(c+5)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(c-5)(c+5)$",
     "answerLatex": "c^2-25",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3137,7 +3029,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(8j+4)(8j-4)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(8j+4)(8j-4)$",
     "answerLatex": "64j^2-16",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3185,7 +3077,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(9c+5)(9c-5)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(9c+5)(9c-5)$",
     "answerLatex": "81c^2-25",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3233,7 +3125,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(13-q)(13+q)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(13-q)(13+q)$",
     "answerLatex": "169-q^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3281,7 +3173,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(4-6y)(4+6y)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(4-6y)(4+6y)$",
     "answerLatex": "16-36y^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3329,7 +3221,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(7w+10x)(7w-10x)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(7w+10x)(7w-10x)$",
     "answerLatex": "49w^2-100x^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3377,7 +3269,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(xy-9)(xy+9)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(xy-9)(xy+9)$",
     "answerLatex": "x^2y^2-81",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3413,7 +3305,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(6-r)(6+r)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(6-r)(6+r)$",
     "answerLatex": "36-r^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -3449,7 +3341,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find each product: $(6a+11)(6a-11)$",
+    "promptLatex": "Find the product: $(6a+11)(6a-11)$",
     "answerLatex": "36a^2-121",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },

@@ -37,7 +37,8 @@ export function normalizeLatex(latex: string): string {
     .replace(/[\u2329\u27e8\u3008]/g, "[").replace(/[\u232a\u27e9\u3009]/g, "]")
     .replace(/\\langle\s*/g, "[").replace(/\s*\\rangle/g, "]")
     .replace(/\{\s*\\(log|ln)\s*\}/g, "\\$1")
-    .replace(/\\frac\{-([^{}]+)\}\{([^{}]+)\}/g, "-\\frac{$1}{$2}")
+    // Only a lone negative numerator moves out: \frac{-6+6}{12} is not -\frac{6+6}{12}.
+    .replace(/\\frac\{-([^{}+-]+)\}\{([^{}]+)\}/g, "-\\frac{$1}{$2}")
     .replace(/\\lbrace/g, "\\{")
     .replace(/\\rbrace/g, "\\}")
     // An unmatched opening brace of a system ("\{x+y=3,\ x-y=1") renders badly: drop it.

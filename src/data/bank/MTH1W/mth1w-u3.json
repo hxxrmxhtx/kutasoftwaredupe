@@ -168,18 +168,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
   {
-    "id": "openstax:7d018e9dd671d8c2-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d31",
-    "difficulty": "spicy",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Solve the rational equation: $\\frac{2}{x-2}+\\frac{1}{x+1} = \\frac{1}{x^2-x-2}$",
-    "answerLatex": "x = \\frac{1}{3}",
-    "attribution": "Algebra and Trigonometry 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/algebra-and-trigonometry-2e/pages/m51253"
-  },
-  {
     "id": "openstax:b25f96b301bea7d1",
     "course": "MTH1W",
     "unitId": "mth1w-u3",
@@ -367,7 +355,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $9x+5-8x+14 = 20$",
+    "promptLatex": "Solve the equation: $9x+5-8x+14 = 20$",
     "answerLatex": "x = 1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -427,7 +415,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $1 = \\frac{1}{5}(15x-10)$",
+    "promptLatex": "Solve the equation with fraction coefficients: $1 = \\frac{1}{5}(15x-10)$",
     "answerLatex": "x = 1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -439,7 +427,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $-6x-11+7x-5 = -16$",
+    "promptLatex": "Solve the equation: $-6x-11+7x-5 = -16$",
     "answerLatex": "x = 0",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -475,7 +463,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $x+24 = 35$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $x+24 = 35$",
     "answerLatex": "x = 11",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -499,7 +487,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.4y-4 = 2$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.4y-4 = 2$",
     "answerLatex": "y = 15",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -511,7 +499,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $5(y-6)-4y = -6$",
+    "promptLatex": "Solve the equation: $5(y-6)-4y = -6$",
     "answerLatex": "y = 24",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -547,7 +535,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $y+45 = -66$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $y+45 = -66$",
     "answerLatex": "y = -111",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -571,7 +559,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $2.1k+3 = 7.2$",
+    "promptLatex": "Solve the equation with decimal coefficients: $2.1k+3 = 7.2$",
     "answerLatex": "k = 2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -583,7 +571,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $6a-5(a-2)+9 = -11$",
+    "promptLatex": "Solve the equation: $6a-5(a-2)+9 = -11$",
     "answerLatex": "a = -30",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -595,7 +583,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables on both sides: $-11r-8 = -7r$",
+    "promptLatex": "Solve the equation with variables on both sides: $-11r-8 = -7r$",
     "answerLatex": "r = -2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -619,7 +607,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $p+2.4 = -9.3$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $p+2.4 = -9.3$",
     "answerLatex": "p = -11.7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -643,7 +631,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.7x+0.4 = 0.6x+2.4$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.7x+0.4 = 0.6x+2.4$",
     "answerLatex": "x = 20",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -655,7 +643,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $-(j+2)+2j-1 = 5$",
+    "promptLatex": "Solve the equation: $-(j+2)+2j-1 = 5$",
     "answerLatex": "j = 8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -667,7 +655,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $8c+7 = -3c-37$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $8c+7 = -3c-37$",
     "answerLatex": "c = -4",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -691,7 +679,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $a-45 = 76$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $a-45 = 76$",
     "answerLatex": "a = 121",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -715,7 +703,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.48x+1.56 = 0.58x-0.64$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.48x+1.56 = 0.58x-0.64$",
     "answerLatex": "x = 22",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -739,7 +727,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $7x-17 = -8x+13$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $7x-17 = -8x+13$",
     "answerLatex": "x = 2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -763,7 +751,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $m-18 = -200$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $m-18 = -200$",
     "answerLatex": "m = -182",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -787,7 +775,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $1.2x-0.91 = 0.8x+2.29$",
+    "promptLatex": "Solve the equation with decimal coefficients: $1.2x-0.91 = 0.8x+2.29$",
     "answerLatex": "x = 8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -811,7 +799,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $\\frac{7}{4}m-7 = \\frac{3}{4}m-13$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $\\frac{7}{4}m-7 = \\frac{3}{4}m-13$",
     "answerLatex": "m = -6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -835,7 +823,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $y-3.8 = 10$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $y-3.8 = 10$",
     "answerLatex": "y = 13.8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -859,7 +847,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.05n+0.10(n+7) = 3.55$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.05n+0.10(n+7) = 3.55$",
     "answerLatex": "n = 19",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -883,7 +871,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $11-\\frac{1}{5}a = \\frac{4}{5}a+4$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $11-\\frac{1}{5}a = \\frac{4}{5}a+4$",
     "answerLatex": "a = 7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -907,7 +895,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $x-165 = -420$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $x-165 = -420$",
     "answerLatex": "x = -255",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -931,7 +919,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.10d+0.25(d+7) = 5.25$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.10d+0.25(d+7) = 5.25$",
     "answerLatex": "d = 10",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -955,7 +943,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $\\frac{5}{4}a+15 = \\frac{3}{4}a-5$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $\\frac{5}{4}a+15 = \\frac{3}{4}a-5$",
     "answerLatex": "a = -40",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -979,7 +967,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Subtraction and Addition Properties of Equality: $z+0.52 = -8.5$",
+    "promptLatex": "Solve the equation using the Subtraction and Addition Properties of Equality: $z+0.52 = -8.5$",
     "answerLatex": "z = -9.02",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -1003,7 +991,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.05(q-8)+0.25q = 4.10$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.05(q-8)+0.25q = 4.10$",
     "answerLatex": "q = 15",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1015,7 +1003,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation requiring simplification: $100-16 = 4p-10p-p$",
+    "promptLatex": "Solve the equation requiring simplification: $100-16 = 4p-10p-p$",
     "answerLatex": "p = -12",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82464"
   },
@@ -1027,7 +1015,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with variables and constants on both sides: $\\frac{3}{5}p+2 = \\frac{4}{5}p-1$",
+    "promptLatex": "Solve the equation with variables and constants on both sides: $\\frac{3}{5}p+2 = \\frac{4}{5}p-1$",
     "answerLatex": "p = 15",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -1051,7 +1039,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $c+31-10 = 46$",
+    "promptLatex": "Solve the equation: $c+31-10 = 46$",
     "answerLatex": "c = 25",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -1075,7 +1063,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.36u+2.55 = 0.41u+6.8$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.36u+2.55 = 0.41u+6.8$",
     "answerLatex": "u = -85",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82470"
   },
@@ -1087,7 +1075,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation requiring simplification: $-10(q-4)-57 = 93$",
+    "promptLatex": "Solve the equation requiring simplification: $-10(q-4)-57 = 93$",
     "answerLatex": "q = -11",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82464"
   },
@@ -1099,7 +1087,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{3}{4}x-\\frac{1}{2} = \\frac{1}{4}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{3}{4}x-\\frac{1}{2} = \\frac{1}{4}$",
     "answerLatex": "x = 1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1111,7 +1099,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $8(u+1.5)-7u = 4.9$",
+    "promptLatex": "Solve the equation: $8(u+1.5)-7u = 4.9$",
     "answerLatex": "u = -7.1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82463"
   },
@@ -1135,7 +1123,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with decimal coefficients: $0.7y+2.5 = 0.95y-9.25$",
+    "promptLatex": "Solve the equation with decimal coefficients: $0.7y+2.5 = 0.95y-9.25$",
     "answerLatex": "y = 47",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82470"
   },
@@ -1147,7 +1135,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation requiring simplification: $-10(x+4)-19 = 85$",
+    "promptLatex": "Solve the equation requiring simplification: $-10(x+4)-19 = 85$",
     "answerLatex": "x = -\\frac{72}{5}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82464"
   },
@@ -1171,7 +1159,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{5}{6}y-\\frac{1}{3} = -\\frac{7}{6}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{5}{6}y-\\frac{1}{3} = -\\frac{7}{6}$",
     "answerLatex": "y = -1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1219,7 +1207,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{5}{8}b+\\frac{1}{2} = -\\frac{3}{4}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{5}{8}b+\\frac{1}{2} = -\\frac{3}{4}$",
     "answerLatex": "b = -2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1243,7 +1231,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $12x-8 = 64$",
+    "promptLatex": "Solve the equation with constants on both sides: $12x-8 = 64$",
     "answerLatex": "x = 6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -1267,7 +1255,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $2 = \\frac{3}{5}x-\\frac{1}{3}x+\\frac{2}{5}x$",
+    "promptLatex": "Solve the equation with fraction coefficients: $2 = \\frac{3}{5}x-\\frac{1}{3}x+\\frac{2}{5}x$",
     "answerLatex": "x = 3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1279,7 +1267,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $7x+10-6x+3 = 5$",
+    "promptLatex": "Solve the equation: $7x+10-6x+3 = 5$",
     "answerLatex": "x = -8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82470"
   },
@@ -1303,7 +1291,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $15y+7 = 97$",
+    "promptLatex": "Solve the equation with constants on both sides: $15y+7 = 97$",
     "answerLatex": "y = 6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -1327,7 +1315,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{5}{6}n-\\frac{1}{4}n-\\frac{1}{2}n = -2$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{5}{6}n-\\frac{1}{4}n-\\frac{1}{2}n = -2$",
     "answerLatex": "n = -24",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1339,7 +1327,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $8(3p+5)-23(p-1) = 35$",
+    "promptLatex": "Solve the equation: $8(3p+5)-23(p-1) = 35$",
     "answerLatex": "p = -28",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82470"
   },
@@ -1363,7 +1351,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve the following equations with constants on both sides: $3m+9 = -15$",
+    "promptLatex": "Solve the equation with constants on both sides: $3m+9 = -15$",
     "answerLatex": "m = -8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82465"
   },
@@ -1387,7 +1375,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $x+\\frac{3}{4} = \\frac{1}{2}x-\\frac{5}{4}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $x+\\frac{3}{4} = \\frac{1}{2}x-\\frac{5}{4}$",
     "answerLatex": "x = -4",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1399,7 +1387,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation requiring simplification: $24x+8x-11x = -7-14$",
+    "promptLatex": "Solve the equation requiring simplification: $24x+8x-11x = -7-14$",
     "answerLatex": "x = -1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82470"
   },
@@ -1411,7 +1399,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation using the Division and Multiplication Properties of Equality and check the solution: $8x = 56$",
+    "promptLatex": "Solve the equation using the Division and Multiplication Properties of Equality and check the solution: $8x = 56$",
     "answerLatex": "x = 7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82464"
   },
@@ -1423,7 +1411,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{3}{2}z+\\frac{1}{3} = z-\\frac{2}{3}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{3}{2}z+\\frac{1}{3} = z-\\frac{2}{3}$",
     "answerLatex": "z = -2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1435,7 +1423,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{1}{2}a-\\frac{1}{4} = \\frac{1}{6}a+\\frac{1}{12}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{1}{2}a-\\frac{1}{4} = \\frac{1}{6}a+\\frac{1}{12}$",
     "answerLatex": "a = 1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1447,7 +1435,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{1}{3}x+\\frac{2}{5} = \\frac{1}{5}x-\\frac{2}{5}$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{1}{3}x+\\frac{2}{5} = \\frac{1}{5}x-\\frac{2}{5}$",
     "answerLatex": "x = -6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1459,7 +1447,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation with fraction coefficients: $\\frac{1}{5}(q+3) = \\frac{1}{2}(q-3)$",
+    "promptLatex": "Solve the equation with fraction coefficients: $\\frac{1}{5}(q+3) = \\frac{1}{2}(q-3)$",
     "answerLatex": "q = 7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82468"
   },
@@ -1738,18 +1726,6 @@
     "promptLatex": "Simplify: $\\frac{{(-2k^3)}^2{(6k^2)}^4}{{(9k^4)}^2}$",
     "answerLatex": "64k^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82509"
-  },
-  {
-    "id": "openstax:479da01fb97face6",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d24",
-    "difficulty": "spicy",
-    "ktca": "T",
-    "sourceType": "openstax",
-    "promptLatex": "Use the divisibility tests to determine whether 180 is divisible by 2, by 3, by 5, by 6, and by 10.",
-    "answerLatex": "\\text{Divisible by } 2,3,5,6,10",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81360"
   },
   {
     "id": "openstax:faacc6c8865580e9",
@@ -2095,7 +2071,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Add or subtract the monomials: ${ 7x}^2+5x^2$",
+    "promptLatex": "Add or subtract the monomials: $7x^2+5x^2$",
     "answerLatex": "12x^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82501"
   },
@@ -2227,7 +2203,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(b+\\frac{6}{7})(b-\\frac{6}{7})$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(b+\\frac{6}{7})(b-\\frac{6}{7})$",
     "answerLatex": "b^2-\\frac{36}{49}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -2491,7 +2467,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(p+\\frac{4}{5}q)(p-\\frac{4}{5}q)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(p+\\frac{4}{5}q)(p-\\frac{4}{5}q)$",
     "answerLatex": "p^2-\\frac{16}{25}q^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -2527,21 +2503,9 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $16-2|3(1-4)-(8-5)|$",
+    "promptLatex": "Simplify the expression: $16-2|3(1-4)-(8-5)|$",
     "answerLatex": "-8",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81360"
-  },
-  {
-    "id": "openstax:66ef20a87ad03d33-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d33",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "The angles in a triangle are such that one angle is twice the smallest angle, while the third angle is three times as large as the smallest angle. Find the measures of all three angles.",
-    "answerLatex": "30^\\circ,60^\\circ,90^\\circ",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81364"
   },
   {
     "id": "openstax:e779cf039350fa42",
@@ -2755,7 +2719,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(rs-\\frac{2}{7})(rs+\\frac{2}{7})$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(rs-\\frac{2}{7})(rs+\\frac{2}{7})$",
     "answerLatex": "r^2s^2-\\frac{4}{49}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -2791,21 +2755,9 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $\\frac{4(-3+2(3-6))}{3(11-3(2+3))}$",
+    "promptLatex": "Simplify the expression: $\\frac{4(-3+2(3-6))}{3(11-3(2+3))}$",
     "answerLatex": "3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81360"
-  },
-  {
-    "id": "openstax:444c75f8b61d0794-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d33",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "The width of the rectangle is 0.7 meters less than the length. The perimeter of a rectangle is 52.6 meters. Find the dimensions of the rectangle.",
-    "answerLatex": "13.5 \\text{ m, } 12.8 \\text{ m}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81364"
   },
   {
     "id": "openstax:d727b5bc005568b5",
@@ -3019,7 +2971,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(6m^3-4n^5)(6m^3+4n^5)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(6m^3-4n^5)(6m^3+4n^5)$",
     "answerLatex": "36m^6-16n^{10}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3058,18 +3010,6 @@
     "promptLatex": "Solve: $-2|x-3|+8 = -4$",
     "answerLatex": "x = 9,x = -3",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81426"
-  },
-  {
-    "id": "openstax:9f02397b6daa18a0-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d33",
-    "difficulty": "medium",
-    "ktca": "A",
-    "sourceType": "openstax",
-    "promptLatex": "A traffic cone has height $75$ centimeters. The radius of the base is $20$ centimeters. Find the volume of the cone. Round to the nearest tenth.",
-    "answerLatex": "\\text{31,400 cubic inches}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81329"
   },
   {
     "id": "openstax:5468ff2fd5cf944a-mth1w",
@@ -3115,7 +3055,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $5^3$",
+    "promptLatex": "Simplify the expression: $5^3$",
     "answerLatex": "125",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82453"
   },
@@ -3283,7 +3223,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(15m^2-8n^4)(15m^2+8n^4)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(15m^2-8n^4)(15m^2+8n^4)$",
     "answerLatex": "225m^4-64n^8",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -3355,7 +3295,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $2^8$",
+    "promptLatex": "Simplify the expression: $2^8$",
     "answerLatex": "256",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82453"
   },
@@ -3535,7 +3475,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(y+\\frac{2}{5})(y-\\frac{2}{5})$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(y+\\frac{2}{5})(y-\\frac{2}{5})$",
     "answerLatex": "y^2-\\frac{4}{25}",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -3763,7 +3703,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(5p^4-4q^3)(5p^4+4q^3)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(5p^4-4q^3)(5p^4+4q^3)$",
     "answerLatex": "25p^8-16q^6",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -3979,7 +3919,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Find each product: $(a^2+4b)(4a-b^2)$",
+    "promptLatex": "Find the product: $(a^2+4b)(4a-b^2)$",
     "answerLatex": "4a^3-a^2b^2+16ab-4b^3",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82514"
   },
@@ -4123,7 +4063,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Divide each polynomial by the binomial: $(a^3-1)\\div (a+1)$",
+    "promptLatex": "Divide the polynomial by the binomial: $(a^3-1)\\div (a+1)$",
     "answerLatex": "a^2-a+1-\\frac{2}{a+1}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81386"
   },
@@ -4135,7 +4075,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify the following expressions by combining like terms: $10a+7+5a-2+7a-4$",
+    "promptLatex": "Simplify the expression by combining like terms: $10a+7+5a-2+7a-4$",
     "answerLatex": "22a+1",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82453"
   },
@@ -4327,7 +4267,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify the following expressions by combining like terms: $3x^2+12x+11+14x^2+8x+5$",
+    "promptLatex": "Simplify the expression by combining like terms: $3x^2+12x+11+14x^2+8x+5$",
     "answerLatex": "17x^2+20x+16",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82453"
   },
@@ -5023,7 +4963,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Factor: $-7a^3+21a^2-14a$",
+    "promptLatex": "Factor out the greatest common factor: $-7a^3+21a^2-14a$",
     "answerLatex": "-7a(a^2-3a+2)",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81437"
   },
@@ -5239,7 +5179,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Solve each equation: $|2x-1| = |4x+3|$",
+    "promptLatex": "Solve the equation: $|2x-1| = |4x+3|$",
     "answerLatex": "x = -2,x = -\\frac{1}{3}",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81426"
   },
@@ -5251,7 +5191,7 @@
     "difficulty": "medium",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Simplify each expression: $8+2[7-2(5-3)]-3^2$",
+    "promptLatex": "Simplify the expression: $8+2[7-2(5-3)]-3^2$",
     "answerLatex": "5",
     "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81422"
   },
@@ -5719,7 +5659,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(c-5)(c+5)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(c-5)(c+5)$",
     "answerLatex": "c^2-25",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -5767,7 +5707,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(8j+4)(8j-4)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(8j+4)(8j-4)$",
     "answerLatex": "64j^2-16",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -5815,7 +5755,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(9c+5)(9c-5)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(9c+5)(9c-5)$",
     "answerLatex": "81c^2-25",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -5863,7 +5803,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(13-q)(13+q)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(13-q)(13+q)$",
     "answerLatex": "169-q^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -5911,7 +5851,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(4-6y)(4+6y)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(4-6y)(4+6y)$",
     "answerLatex": "16-36y^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -5959,7 +5899,7 @@
     "difficulty": "mild",
     "ktca": "K",
     "sourceType": "openstax",
-    "promptLatex": "Multiply each pair of conjugates using the Product of Conjugates Pattern: $(7w+10x)(7w-10x)$",
+    "promptLatex": "Multiply the pair of conjugates using the Product of Conjugates Pattern: $(7w+10x)(7w-10x)$",
     "answerLatex": "49w^2-100x^2",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82508"
   },
@@ -6024,18 +5964,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82460"
   },
   {
-    "id": "openstax:baf9f9d2c5cdd15c-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d33",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "The length of a rectangle is 12 cm more than the width. The perimeter is 74 cm. Find the length and the width.",
-    "answerLatex": "24.5 \\text{ cm, } 12.5 \\text{ cm}",
-    "attribution": "Intermediate Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/intermediate-algebra-2e/pages/m81426"
-  },
-  {
     "id": "openstax:210eff679dd92228",
     "course": "MTH1W",
     "unitId": "mth1w-u3",
@@ -6048,18 +5976,6 @@
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82460"
   },
   {
-    "id": "openstax:1c62e6280f701454-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d33",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "The sum of $13$ and twice a number is $-19$ Find the number.",
-    "answerLatex": "-16",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81329"
-  },
-  {
     "id": "openstax:7039a2a97788d5f7",
     "course": "MTH1W",
     "unitId": "mth1w-u3",
@@ -6070,17 +5986,5 @@
     "promptLatex": "Simplify using the distributive property: $-(3x-7)$",
     "answerLatex": "-3x+7",
     "attribution": "Elementary Algebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/elementary-algebra-2e/pages/m82460"
-  },
-  {
-    "id": "openstax:5bb7bc8fe95f311d-mth1w",
-    "course": "MTH1W",
-    "unitId": "mth1w-u3",
-    "lessonId": "mth1w-d33",
-    "difficulty": "mild",
-    "ktca": "K",
-    "sourceType": "openstax",
-    "promptLatex": "Find the complement of a $52^\\circ$ angle.",
-    "answerLatex": "\\text{38°}",
-    "attribution": "Prealgebra 2e, OpenStax (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). https://openstax.org/books/prealgebra-2e/pages/m81329"
   }
 ]

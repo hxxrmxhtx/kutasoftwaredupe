@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CurriculumTree } from "@/components/CurriculumTree";
 import { MathLatex } from "@/components/MathText";
 import { LESSON_INDEX } from "@/data/curriculum";
-import { ensureBanks } from "@/engine/problemEngine";
+import { ensureBanks, RELABELLED } from "@/engine/problemEngine";
 import {
   buildWorksheet,
   DEFAULT_CONFIG,
@@ -138,6 +138,9 @@ export function BuilderApp() {
     return out;
   }, [sections, items]);
 
+  const relabelled = numbered.flatMap(({ items: its }) =>
+    its.filter(({ item }) => !item.edited && RELABELLED.test(item.problem.id) && /[AT]$/.test(item.problem.id)).map(({ number }) => number),
+  );
   const marksFor = (item: WorksheetItem) => (config.mode === "ktca" ? config.ktcaMarks[item.section as KTCACategory] : undefined);
 
   const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 4 } }), useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }));
@@ -224,6 +227,17 @@ export function BuilderApp() {
 
   const setH = (patch: Partial<Header>) => setHeader((h) => ({ ...h, ...patch }));
 
+  // Phone layout: hide the "View worksheet" shortcut once the sheet is on screen.
+  const sheetRef = useRef<HTMLElement>(null);
+  const [sheetInView, setSheetInView] = useState(false);
+  useEffect(() => {
+    const el = sheetRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const obs = new IntersectionObserver(([e]) => setSheetInView(e.isIntersecting), { threshold: 0.05 });
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
   return (
     <div className="flex min-h-0 flex-1 flex-col lg:flex-row">
       {/* Sidebar */}
@@ -271,7 +285,16 @@ export function BuilderApp() {
       </aside>
 
       {/* Main */}
-      <main className="min-w-0 flex-1 overflow-y-auto bg-slate-100 p-4 lg:h-[calc(100vh-3.5rem)] print:bg-white print:p-0">
+      {/* On a phone the sheet sits below the whole sidebar: a shortcut to it. */}
+      {lessons.length > 0 && !sheetInView && (
+        <a
+          href="#worksheet"
+          className="fixed bottom-4 left-1/2 z-20 -translate-x-1/2 rounded-full bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-lg lg:hidden print:hidden"
+        >
+          View worksheet ({items.length} {items.length === 1 ? "question" : "questions"}) ↓
+        </a>
+      )}
+      <main ref={sheetRef} id="worksheet" className="min-w-0 flex-1 scroll-mt-2 overflow-y-auto bg-slate-100 p-4 lg:h-[calc(100vh-3.5rem)] print:bg-white print:p-0">
         <div className="mx-auto mb-3 flex max-w-[8.5in] flex-wrap items-center gap-2 print:hidden">
           <button
             type="button"
@@ -354,7 +377,20 @@ export function BuilderApp() {
                   have enough different problems yet. Add another lesson or write your own.
                 </p>
               )}
-              {items.length === 0 && <p className="mt-6 text-sm text-slate-500">No questions. Increase the counts in Mode or add your own.</p>}
+              {config.mode === "ktca" && relabelled.length > 0 && (
+                <p className="mt-3 text-sm text-amber-700 print:hidden">
+                  {relabelled.length === 1 ? "1 Thinking or Application question is" : `${relabelled.length} Thinking or Application questions are`} routine
+                  practice ({relabelled.map((n) => `#${n}`).join(", ")}): these lessons have no real-world problems yet. Swap, edit or write your own
+                  for a true application task.
+                </p>
+              )}
+              {items.length === 0 && (
+                <p className="mt-6 text-sm text-slate-500">
+                  {config.mode === "custom" && !Object.values(config.customKtca).some(Boolean)
+                    ? "No questions: turn on at least one of K, T, C or A in Mode."
+                    : "No questions. Increase the counts in Mode or add your own."}
+                </p>
+              )}
             </DndContext>
           )}
         </article>

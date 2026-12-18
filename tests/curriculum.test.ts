@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { CURRICULUM, LESSON_INDEX } from "@/data/curriculum";
 import { GENERATORS } from "@/generators";
 import { LESSON_SOURCES } from "@/generators/lessonSources";
-import { ensureBanks, generateProblem, lessonIsAvailable } from "@/engine/problemEngine";
+import { ensureBanks, generateProblem, lessonIsAvailable, RELABELLED } from "@/engine/problemEngine";
 import { DIFFICULTIES } from "@/lib/types";
 import { buildWorksheet, DEFAULT_CONFIG } from "@/engine/worksheet";
 
@@ -56,6 +56,24 @@ describe("Ontario course outline", () => {
         expect(new Set(prompts).size, `${l.id} ${mode}`).toBe(prompts.length);
       }
     }
+  });
+
+  it("Custom Mix with every KTCA category off makes no questions", () => {
+    const items = buildWorksheet({ ...DEFAULT_CONFIG, mode: "custom", customKtca: { K: false, T: false, C: false, A: false } }, ["mpm2d-d1"], 3);
+    expect(items).toEqual([]);
+  });
+
+  it("KTCA Application questions are real application items when the unit has them", { timeout: 60_000 }, async () => {
+    // MPM2D Day 11 (rates and travel word problems) comes after earlier Unit 1 lessons with real A items.
+    await ensureBanks(["mpm2d-d11", "mpm2d-d10"]);
+    for (let seed = 1; seed <= 10; seed++) {
+      const p = generateProblem({ lessonId: "mpm2d-d11", difficulty: "medium", ktca: "A", seed });
+      expect(p, `seed ${seed}`).not.toBeNull();
+      expect(p!.ktca).toBe("A");
+    }
+    // Day 1 has nothing earlier to borrow from: a routine question is marked as relabelled.
+    const p = generateProblem({ lessonId: "mpm2d-d1", difficulty: "medium", ktca: "A", seed: 5 });
+    expect(p && (RELABELLED.test(p.id) || p.ktca === "A")).toBe(true);
   });
 
   it("generators carry the unit their lesson belongs to", () => {
