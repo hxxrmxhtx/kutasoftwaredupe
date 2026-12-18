@@ -175,8 +175,8 @@ export function BuilderApp() {
         difficulty: config.mode === "tiered" ? (sectionKey as WorksheetItem["problem"]["difficulty"]) : "medium",
         ktca,
         sourceType: "teacher_custom",
-        promptLatex: "Solve for $x$: $2x + 3 = 11$",
-        answerLatex: "x = 4",
+        promptLatex: "",
+        answerLatex: "",
       },
     };
     setItems((prev) => {
