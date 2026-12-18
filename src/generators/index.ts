@@ -40,6 +40,7 @@ import { powerFunctions, solvePolynomials, tangentGraph, logGraphs, changeOfBase
 import { limits, increasingDecreasing, localExtremes, concavity, inflection, derivativeBx, derivativeSinCos, inverseTrigDerivatives, forces, projectionsWork, crossApplications, planeScalar, linePlane, distancePoint } from "./thin/mcv4u";
 import { countingPrinciple, likeObjects, vennDiagrams, conditionalProbability, probabilityCombinations, randomVariables, expectedValue, zScores, workingBackwards, linearRegression, residuals } from "./thin/mdm4u";
 import { permutationRestrictions, combinationConditions, tangentProblems, twoAngles, equationFromZeros, transformLines, numberOfSolutions, areaAmbiguous } from "./thin/extra";
+import { FILL } from "./fill";
 import { uniformDistribution, binomialDistribution, hypergeometricDistribution, normalDistribution } from "./mdm4u/distributions";
 
 /** Every procedural generator, keyed by lessonId. */
@@ -88,5 +89,7 @@ export const GENERATORS: Record<string, CheckedGenerator> = Object.fromEntries(
     permutationRestrictions, combinationConditions, tangentProblems, twoAngles, equationFromZeros, transformLines, numberOfSolutions, areaAmbiguous,
     countingPrinciple, likeObjects, vennDiagrams, conditionalProbability, probabilityCombinations, randomVariables, expectedValue, zScores, workingBackwards, linearRegression, residuals,
     centralTendency,
+    // Fill pass: one generator for every lesson that had no problems.
+    ...FILL,
   ].map((g) => [g.lessonId, g]),
 );
