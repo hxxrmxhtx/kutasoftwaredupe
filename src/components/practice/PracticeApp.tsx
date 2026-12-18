@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MathLatex, MathText } from "@/components/MathText";
 import { CURRICULUM, dayLabel } from "@/data/curriculum";
-import { ensureBanks, generateProblem, lessonIsAvailable } from "@/engine/problemEngine";
+import { ensureBanks, generateProblem, lessonIsAvailable, skeletonKey } from "@/engine/problemEngine";
 import { randomSeed } from "@/lib/rng";
 import { DIFFICULTIES, DIFFICULTY_LABEL, type CourseCode, type Difficulty, type MathProblem } from "@/lib/types";
 
@@ -68,6 +68,7 @@ export function PracticeApp() {
     lessonId ? generateProblem({ lessonId, difficulty, seed: randomSeed() }) : null,
   );
   const [revealed, setRevealed] = useState(false);
+  const [repeating, setRepeating] = useState(false);
   const [showSteps, setShowSteps] = useState(false);
   const [score, setScore] = useState({ right: 0, tried: 0, streak: 0 });
 
@@ -87,11 +88,31 @@ export function PracticeApp() {
     };
   }, [problem, lessonId, difficulty]);
 
+  // Problems seen recently for this lesson and difficulty, newest last, so "next" doesn't
+  // bring one back after a single other problem.
+  const recent = useRef<MathProblem[]>([]);
+  const RECENT = 10;
+
   const next = async (lesson = lessonId, diff = difficulty, previous = problem) => {
     if (!lesson) return;
     await ensureBanks([lesson]);
-    const avoid = new Set(previous ? [previous.id, previous.promptLatex] : []);
-    setProblem(generateProblem({ lessonId: lesson, difficulty: diff, seed: randomSeed(), avoid }));
+    if (!previous) recent.current = [];
+    else recent.current = [...recent.current, previous].slice(-RECENT);
+    const keys = (ps: MathProblem[], skeleton: boolean) =>
+      new Set(ps.flatMap((p) => [p.id, p.promptLatex, ...(skeleton ? [skeletonKey(p.promptLatex)] : [])]));
+    // Widest net first; a lesson with few problems falls back to avoiding fewer of them.
+    const attempts = [keys(recent.current, true), keys(recent.current, false), keys(recent.current.slice(-3), false), keys(recent.current.slice(-1), false)];
+    let fresh: MathProblem | null = null;
+    for (const [i, avoid] of attempts.entries()) {
+      const p = generateProblem({ lessonId: lesson, difficulty: diff, seed: randomSeed(), avoid });
+      if (p && (p.difficulty === diff || i === attempts.length - 1)) {
+        fresh = p;
+        break;
+      }
+      fresh ??= p;
+    }
+    setRepeating(Boolean(fresh && recent.current.some((p) => p.promptLatex === fresh.promptLatex)));
+    setProblem(fresh);
     setRevealed(false);
     setShowSteps(false);
   };
@@ -173,6 +194,12 @@ export function PracticeApp() {
               <p className="mb-3 text-right text-xs text-slate-500">
                 {score.right} of {score.tried} right
                 {score.streak >= 3 ? ` · ${score.streak} in a row` : ""}
+              </p>
+            )}
+            {repeating && (
+              <p className="mb-3 rounded-md bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                You&apos;ve seen every {DIFFICULTY_LABEL[difficulty]} problem in this lesson, so they&apos;re coming round again.
+                {difficulty !== "spicy" ? ` Try ${DIFFICULTY_LABEL[difficulty === "mild" ? "medium" : "spicy"]} for new ones.` : " Try another lesson for new ones."}
               </p>
             )}
             <div className="text-lg leading-relaxed">

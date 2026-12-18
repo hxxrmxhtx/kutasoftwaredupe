@@ -90,6 +90,19 @@ export interface ProblemRequest {
   seed: number;
   /** Problem ids already on the sheet, to avoid duplicates. */
   avoid?: Set<string>;
+  /** Only return a problem whose own category is `ktca` (no relabelling fallback). */
+  strictKtca?: boolean;
+}
+
+/** Suffix on the id of a problem that was given a category it was not written for. */
+export const RELABELLED = /:as-[KTCA]$/;
+
+/** Earlier (already taught) lessons of the same unit, nearest first. */
+function earlierPeers(lessonId: string): string[] {
+  const ref = LESSON_INDEX[lessonId];
+  if (!ref) return [];
+  const ids = ref.unit.lessons.map((l) => l.id);
+  return ids.slice(0, ids.indexOf(lessonId)).reverse().filter((id) => !isReviewDay(id) && ownContent(id));
 }
 
 const DIFFICULTY_FALLBACK: Record<Difficulty, Difficulty[]> = {
@@ -156,6 +169,16 @@ export function generateProblem(req: ProblemRequest): MathProblem | null {
     }
   }
 
+  if (req.strictKtca) return null;
+  // No real Application / Thinking question in this lesson: borrow one from a lesson
+  // the class has already done in this unit before relabelling a routine question.
+  if (req.ktca === "A" || req.ktca === "T") {
+    for (const peer of earlierPeers(req.lessonId).slice(0, 6)) {
+      const p = generateProblem({ ...req, lessonId: peer, strictKtca: true, seed: Math.floor(rng.next() * 2 ** 31) });
+      if (p) return p;
+    }
+  }
+
   // Fallbacks when the requested category is not available for this lesson.
   const wantsC = req.ktca === "C" || (req.allowedKtca?.length === 1 && req.allowedKtca[0] === "C");
   let base: MathProblem | null | undefined = null;
@@ -185,6 +208,6 @@ export function generateProblem(req: ProblemRequest): MathProblem | null {
       promptLatex: `${base.promptLatex}\n\nExplain each step of your solution in words.`,
     };
   }
-  if (req.ktca) return { ...base, ktca: req.ktca };
+  if (req.ktca && base.ktca !== req.ktca) return { ...base, id: `${base.id}:as-${req.ktca}`, ktca: req.ktca };
   return base;
 }

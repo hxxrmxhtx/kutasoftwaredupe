@@ -138,6 +138,9 @@ export function CurriculumTree({ selected, onChange }: Props) {
           </div>
         );
       })}
+      {q && !CURRICULUM.some((c) => c.units.some((u) => u.lessons.some((l) => matches(l.title, l.concepts)))) && (
+        <p className="px-2 py-1 text-sm text-slate-500">No lessons match &ldquo;{query.trim()}&rdquo;. Try a shorter word, such as &ldquo;factor&rdquo;.</p>
+      )}
     </nav>
   );
 }
