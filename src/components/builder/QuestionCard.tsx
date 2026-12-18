@@ -57,45 +57,61 @@ export function QuestionCard(props: Props) {
         <span className="font-semibold tabular-nums">{number}.</span>
         <div className="min-w-0 flex-1">
           {editing ? (
-            <div className="space-y-2 print:hidden">
-              <label className="block text-xs font-medium text-slate-600">
-                Question (Markdown with $…$ LaTeX)
+            <div className="space-y-3 rounded-md border border-indigo-200 bg-indigo-50/40 p-3 print:hidden">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Preview: how it will look on the sheet</p>
+                <div className="mt-1 rounded border border-slate-200 bg-white p-3 text-sm leading-relaxed">
+                  {prompt.trim() ? <MathText text={prompt} /> : <span className="text-slate-400">Your question will appear here.</span>}
+                  <p className="mt-2 border-t border-dashed border-slate-200 pt-2 text-slate-600">
+                    <span className="mr-1 text-xs font-medium text-slate-500">Answer key:</span>
+                    {answer.trim() ? <MathLatex latex={answer} /> : <span className="text-slate-400">Your answer will appear here.</span>}
+                  </p>
+                </div>
+              </div>
+              <label className="block text-sm font-medium text-slate-700">
+                1. Type the question
                 <textarea
-                  className="mt-1 block w-full rounded border border-slate-300 p-2 font-mono text-xs"
+                  className="mt-1 block w-full rounded border border-slate-300 bg-white p-2 text-sm"
                   rows={3}
                   value={prompt}
+                  autoFocus
+                  placeholder="Solve for $x$: $2x + 3 = 11$"
                   onChange={(e) => setPrompt(e.target.value)}
                 />
+                <span className="mt-1 block text-xs font-normal text-slate-500">
+                  Put any math between dollar signs, for example {"$x^2 + 5x + 6$"} or {"$\\frac{3}{4}$"}.
+                </span>
               </label>
-              {promptError && <p className="text-xs text-rose-600">LaTeX error: {promptError}</p>}
-              <label className="block text-xs font-medium text-slate-600">
-                Answer (LaTeX, no $ needed)
+              {promptError && <p className="text-xs text-rose-600">The math in the question can&apos;t be shown: {promptError}</p>}
+              <label className="block text-sm font-medium text-slate-700">
+                2. Type the answer
                 <input
-                  className="mt-1 block w-full rounded border border-slate-300 p-2 font-mono text-xs"
+                  className="mt-1 block w-full rounded border border-slate-300 bg-white p-2 text-sm"
                   value={answer}
+                  placeholder="x = 4"
                   onChange={(e) => setAnswer(e.target.value)}
                 />
+                <span className="mt-1 block text-xs font-normal text-slate-500">No dollar signs needed here. It goes in the answer key.</span>
               </label>
-              {answerError && <p className="text-xs text-rose-600">LaTeX error: {answerError}</p>}
-              <div className="rounded bg-slate-50 p-2 text-sm">
-                <MathText text={prompt} /> <span className="mx-2 text-slate-400">→</span> <MathLatex latex={answer} />
-              </div>
+              {answerError && <p className="text-xs text-rose-600">The math in the answer can&apos;t be shown: {answerError}</p>}
               <div className="flex gap-2">
                 <button
                   type="button"
-                  className="rounded bg-indigo-600 px-3 py-1 text-xs font-medium text-white disabled:opacity-50"
+                  className="rounded bg-indigo-600 px-4 py-1.5 text-sm font-medium text-white disabled:opacity-50"
                   disabled={!prompt.trim() || !answer.trim()}
                   onClick={() => {
                     props.onSave(prompt, answer);
                     setEditing(false);
                   }}
                 >
-                  Save
+                  Save question
                 </button>
                 <button
                   type="button"
-                  className="rounded px-3 py-1 text-xs text-slate-600 hover:bg-slate-100"
+                  className="rounded px-3 py-1.5 text-sm text-slate-600 hover:bg-slate-100"
                   onClick={() => {
+                    // A new question that was never saved is removed instead of left blank.
+                    if (!item.problem.promptLatex.trim()) return props.onDelete();
                     setPrompt(item.problem.promptLatex);
                     setAnswer(item.problem.answerLatex);
                     setEditing(false);
