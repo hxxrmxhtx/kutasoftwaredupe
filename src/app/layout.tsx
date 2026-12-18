@@ -27,6 +27,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </nav>
         </header>
         {children}
+        <footer className="shrink-0 border-t border-slate-200 bg-white px-4 py-3 text-center text-xs text-slate-500 print:hidden">
+          Built by <span className="font-medium text-slate-700">Heer Mehta</span>, University of Waterloo student in
+          Mathematics Teaching and Computing. Contact:{" "}
+          <a href="mailto:hh2mehta@uwaterloo.ca" className="text-indigo-600 hover:underline">
+            hh2mehta@uwaterloo.ca
+          </a>
+        </footer>
       </body>
     </html>
   );
